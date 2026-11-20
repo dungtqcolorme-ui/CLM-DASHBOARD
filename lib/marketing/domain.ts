@@ -25,7 +25,7 @@ function string(value: unknown, field: string, max: number, required = false) {
   if (typeof value !== "string" || value.length > max || (required && !value.trim()) || value.includes("\0")) invalid(field);
   return value.trim();
 }
-function uuid(value: unknown, field: string): string {
+export function marketingUuid(value: unknown, field: string): string {
   if (typeof value !== "string" || !UUID.test(value)) invalid(field);
   return value;
 }
@@ -95,17 +95,17 @@ export function parseMarketingCommand(value: unknown): MarketingCommand {
   if (action === "set_member") {
     keys(input, ["action", "team_id", "user_id", "enabled"]);
     if (typeof input.enabled !== "boolean") invalid("thành viên");
-    return { action, team_id: uuid(input.team_id, "team"), user_id: uuid(input.user_id, "thành viên"), enabled: input.enabled };
+    return { action, team_id: marketingUuid(input.team_id, "team"), user_id: marketingUuid(input.user_id, "thành viên"), enabled: input.enabled };
   }
   if (action === "create_campaign" || action === "update_campaign") {
     keys(input, ["action", "name", "kind", "objective", "audience", "message", "start_date", "end_date", ...(action === "create_campaign" ? ["team_id"] : ["id", "expected_version"])]);
     const start = date(input.start_date), end = date(input.end_date);
     if (start && end && start > end) invalid("ngày kết thúc");
     const fields = { name: string(input.name, "tên Campaign", 180, true), kind: choice(input.kind, ["seasonal", "always_on"], "loại Campaign"), objective: string(input.objective, "mục tiêu", 5000), audience: string(input.audience, "đối tượng", 5000), message: string(input.message, "thông điệp", 5000), start_date: start, end_date: end };
-    return action === "create_campaign" ? { action, ...fields, team_id: uuid(input.team_id, "team") } : { action, ...fields, id: uuid(input.id, "Campaign"), expected_version: version(input.expected_version) };
+    return action === "create_campaign" ? { action, ...fields, team_id: marketingUuid(input.team_id, "team") } : { action, ...fields, id: marketingUuid(input.id, "Campaign"), expected_version: version(input.expected_version) };
   }
   if (action === "propose_kpi_revision" || action === "confirm_kpi_revision") {
-    const base = { id: uuid(input.id, "Campaign"), expected_kpi_version: input.expected_kpi_version as number };
+    const base = { id: marketingUuid(input.id, "Campaign"), expected_kpi_version: input.expected_kpi_version as number };
     if (!Number.isInteger(base.expected_kpi_version) || base.expected_kpi_version < 0 || base.expected_kpi_version > 2147483646) invalid("phiên bản KPI");
     if (action === "propose_kpi_revision") {
       keys(input, ["action", "id", "expected_kpi_version", "reason", "targets"]);
@@ -117,17 +117,17 @@ export function parseMarketingCommand(value: unknown): MarketingCommand {
   }
   if (action === "update_plan") {
     keys(input, ["action", "id", "expected_version", "content_mix", "plan", "kpi_draft"]);
-    return { action, id: uuid(input.id, "Campaign"), expected_version: version(input.expected_version), content_mix: validateContentMix(input.content_mix), plan: string(input.plan, "kế hoạch", 50000), kpi_draft: kpis(input.kpi_draft) };
+    return { action, id: marketingUuid(input.id, "Campaign"), expected_version: version(input.expected_version), content_mix: validateContentMix(input.content_mix), plan: string(input.plan, "kế hoạch", 50000), kpi_draft: kpis(input.kpi_draft) };
   }
   if (action === "create_content" || action === "update_content") {
     keys(input, ["action", "title", "caption", "content_line", "assignee_id", "production_status", "production_due_at", "review_due_at", "proposed_publish_at", ...(action === "create_content" ? ["campaign_id"] : ["id", "expected_version"])]);
-    const fields = { title: string(input.title, "tiêu đề", 180, true), caption: string(input.caption, "caption", 12000), content_line: choice(input.content_line, CONTENT_LINES, "tuyến bài"), assignee_id: input.assignee_id === null ? null : uuid(input.assignee_id, "người phụ trách"), production_status: choice(input.production_status, ["not_started", "writing", "designing", "editing", "ready"], "trạng thái sản xuất"), production_due_at: timestamp(input.production_due_at), review_due_at: timestamp(input.review_due_at), proposed_publish_at: timestamp(input.proposed_publish_at) };
-    return action === "create_content" ? { action, ...fields, campaign_id: uuid(input.campaign_id, "Campaign") } : { action, ...fields, id: uuid(input.id, "nội dung"), expected_version: version(input.expected_version) };
+    const fields = { title: string(input.title, "tiêu đề", 180, true), caption: string(input.caption, "caption", 12000), content_line: choice(input.content_line, CONTENT_LINES, "tuyến bài"), assignee_id: input.assignee_id === null ? null : marketingUuid(input.assignee_id, "người phụ trách"), production_status: choice(input.production_status, ["not_started", "writing", "designing", "editing", "ready"], "trạng thái sản xuất"), production_due_at: timestamp(input.production_due_at), review_due_at: timestamp(input.review_due_at), proposed_publish_at: timestamp(input.proposed_publish_at) };
+    return action === "create_content" ? { action, ...fields, campaign_id: marketingUuid(input.campaign_id, "Campaign") } : { action, ...fields, id: marketingUuid(input.id, "nội dung"), expected_version: version(input.expected_version) };
   }
   const transitions = ["submit_activation", "activate_campaign", "pause_campaign", "resume_campaign", "complete_campaign", "archive_campaign", "emergency_hold", "submit_review", "request_changes"] as const;
   const transition = choice(action, transitions, "thao tác");
   keys(input, ["action", "id", "expected_version", ...(transition === "emergency_hold" || transition === "request_changes" ? ["reason"] : [])]);
-  const base = { id: uuid(input.id, "bản ghi"), expected_version: version(input.expected_version) };
+  const base = { id: marketingUuid(input.id, "bản ghi"), expected_version: version(input.expected_version) };
   if (transition === "emergency_hold") return { action: transition, ...base, reason: string(input.reason, "lý do", 2000, true) };
   if (transition === "request_changes") return { action: transition, ...base, reason: string(input.reason, "lý do chỉnh sửa", 2000, true) };
   return { action: transition, ...base };

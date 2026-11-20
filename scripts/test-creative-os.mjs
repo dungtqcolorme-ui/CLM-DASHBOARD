@@ -30,7 +30,7 @@ async function open(source, width=1440, height=1000) {
     const url = new URL(request.request().url());
     if (url.origin !== 'http://creative-os.test') {results.blockedRequests++;return request.fulfill({status:200,body:''});}
     if (url.pathname === '/') return request.fulfill({contentType:'text/html',body:prepare(source)});
-    if (url.pathname.startsWith('/creative-os/') || url.pathname === '/colorme-logo.png') {
+    if (url.pathname.startsWith('/marketing/') || url.pathname.startsWith('/creative-os/') || url.pathname === '/colorme-logo.png') {
       const allowed = resolve(root, 'public', '.' + url.pathname);
       if (!allowed.startsWith(resolve(root,'public') + '/')) return request.abort();
       try {
@@ -168,14 +168,16 @@ try {
     await current.page.locator('.cos-overview .page-hero').waitFor();
     await current.page.evaluate(`session.role=${JSON.stringify(role)};ui.collapsed=false;render();`);
     const expected = await current.page.evaluate("NAV.filter(n=>n.id&&n.roles.includes(session.role)).map(n=>n.id)");
-    const actual = await current.page.locator('.nav .nav-item').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('onclick').match(/go\('([^']+)'/)[1]));
+    const actual = await current.page.locator('.nav .nav-item:not(.clm-marketing-toggle)').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('onclick').match(/go\('([^']+)'/)[1]));
     assert.deepEqual(actual,expected);
     assert.equal(await current.page.locator('.cos-top-nav button[data-page="phoihop"]').count(),role==='Viewer'?0:1,'New top navigation must preserve role scope');
     assert.equal(await current.page.locator('.cos-overview .btn-primary').count(),role==='Viewer'?0:1);
     for (const route of expected) {
       await current.page.evaluate(`go(${JSON.stringify(route)});`);
-      await current.page.waitForFunction(()=>document.querySelector('main')?.textContent.trim().length>0,{},{timeout:4000});
-      assert.ok((await current.page.locator('main').textContent()).trim().length>0,`${role}/${route} empty`);
+      await current.page.waitForFunction(()=>document.querySelector('#cos-main')?.textContent.trim().length>0,null,{timeout:4000}).catch(error=>{
+        throw new Error(`${role}/${route} did not render: ${results.errors.join(' | ')}`,{cause:error});
+      });
+      assert.ok((await current.page.locator('main#cos-main').textContent()).trim().length>0,`${role}/${route} empty`);
       results.roleRoutes.push(`${role}/${route}`);
     }
     await current.page.evaluate("go('doingoai');");

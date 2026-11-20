@@ -84,3 +84,25 @@ test('KPI revisions use a scoped RPC and require a real manager plus exact confi
   assert.equal((await leader.route.POST(request(confirmation))).status,200);
   assert.deepEqual(leader.calls,[{name:'marketing_campaign_kpi_command',args:{p_command:confirmation}}]);
 });
+
+test('a workspace read skips archived snapshots while the legacy response retains them', async () => {
+  const f = fixture();
+  f.tables.marketing_revisions.push({ id, snapshot: { title: 'Earlier caption' } });
+  const get = query => f.route.GET(new Request('https://clm.example/api/marketing'+query, {headers:{Authorization:'Bearer valid'}}));
+  const response = await get('?view=workspace');
+  assert.equal(response.status, 200);
+  assert.equal(Object.hasOwn(await response.json(), 'revisions'), false);
+  assert.equal(f.calls.some(call => call.table === 'marketing_revisions'), false);
+  assert.deepEqual((await (await get('')).json()).revisions, f.tables.marketing_revisions);
+});
+
+test('history requests require a verified actor, resource type, UUID and valid version cursor', async () => {
+  const f = fixture();
+  const path = 'https://clm.example/api/marketing?view=history&kind=content&id='+id;
+  const headers = { Authorization:'Bearer valid' };
+  assert.equal((await f.route.GET(new Request(path))).status, 401);
+  for(const url of [path+'&before=0', path+'&before=1.5', path+'&before=2147483648', path.replace('kind=content','kind=all'),path.replace(id,'invalid')]){
+    assert.equal((await f.route.GET(new Request(url,{headers}))).status, 400);
+  }
+  assert.deepEqual(f.calls, []);
+});

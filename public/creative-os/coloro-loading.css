@@ -3,9 +3,10 @@
   position: relative;
   display: grid;
   place-items: center;
-  width: 160px;
-  height: 180px;
-  margin: 0 auto 22px;
+  width: clamp(96px, 17dvh, 160px);
+  aspect-ratio: 8 / 9;
+  height: auto;
+  margin: 0 auto clamp(8px, 2dvh, 22px);
   isolation: isolate;
   pointer-events: none;
 }
@@ -55,7 +56,7 @@
   .coloro-loader:is([data-state=checking],[data-state=thinking],[data-state=loading]) .coloro-progress i {
     width: 38%;
     opacity: 1;
-    animation: coloro-progress 1150ms ease-in-out 3;
+    animation: coloro-progress 1050ms ease-in-out 2;
   }
   .coloro-loader[data-state=success] .coloro-mark { animation: coloro-hop 420ms var(--cos-enter, ease-out) both; }
   .coloro-loader[data-state=error] .coloro-mark { animation: coloro-tilt 350ms var(--cos-enter, ease-out) both; }

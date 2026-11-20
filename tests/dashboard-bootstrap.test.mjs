@@ -30,3 +30,16 @@ test('transport retains JSON text so data is parsed in the consuming iframe real
  const wire=JSON.stringify({events:[{ma:'qa',value:0}],roles:['Viewer']});
  assert.equal(await bootstrapModule.loadBootstrapState(new AbortController().signal,{fetcher:async()=>new Response(wire)}),wire);
 });
+
+test('initial state names the expected user and role across simultaneous tabs', async () => {
+  const payload = await bootstrapModule.loadBootstrapState(new AbortController().signal, {
+    scope: {userId: 'sam', role: 'Viewer'},
+    fetcher: async (_path, opts) => {
+      assert.equal(opts.cache, 'no-store');
+      assert.equal(opts.headers['X-CLM-Expected-User'], 'sam');
+      assert.equal(opts.headers['X-CLM-Active-Role'], 'Viewer');
+      return new Response('{"events":[]}');
+    },
+  });
+  assert.equal(payload,'{"events":[]}');
+});

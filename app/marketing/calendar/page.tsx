@@ -108,6 +108,11 @@ function Calendar() {
       <div className="mk-filters">
         <Field label="Tuyến bài"><select value={line} onChange={(event) => setLine(event.target.value)}><option value="">Tất cả tuyến bài</option>{lines.map((value) => <option key={value}>{value}</option>)}</select></Field>
         <Field label="Trạng thái xuất bản"><select value={status} onChange={(event) => setStatus(event.target.value)}><option value="">Tất cả trạng thái</option>{Object.entries(stateLabels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select></Field>
+        {mode !== "list" && <Field label="Ngày đang xem"><input type="date" required value={day} onChange={(event) => {
+          if (/^[1-9]\d{3}-\d{2}-\d{2}$/.test(event.target.value)) setDay(event.target.value);
+        }} /></Field>}
+      </div>
+      <details className="mk-extra-filters"><summary>Bộ lọc bổ sung{assignee || channel ? " · đang áp dụng" : ""}</summary><div className="mk-filters">
         <Field label="Người phụ trách"><select value={assignee} onChange={(event) => setAssignee(event.target.value)}>
           <option value="">Tất cả người phụ trách</option><option value="unassigned">Chưa phân công</option>
           {assignees.map((id) => <option key={id} value={id}>{ownerLabel(id)}</option>)}
@@ -115,10 +120,7 @@ function Calendar() {
         <Field label="Kênh"><select value={channel} onChange={(event) => setChannel(event.target.value)}>
           <option value="">Tất cả kênh</option><option value="facebook">Facebook · có Page trong bản duyệt</option><option value="unassigned">Chưa có Page trong bản duyệt</option>
         </select></Field>
-        {mode !== "list" && <Field label="Ngày đang xem"><input type="date" required value={day} onChange={(event) => {
-          if (/^[1-9]\d{3}-\d{2}-\d{2}$/.test(event.target.value)) setDay(event.target.value);
-        }} /></Field>}
-      </div>
+      </div></details>
       {canWrite && <p id="mk-calendar-reschedule-help" className="mk-muted">Kéo bài nháp/cần chỉnh sửa sang ngày khác để đề xuất giờ mới, rồi bấm lưu trong chi tiết. Bạn cũng có thể mở bài bằng bàn phím hoặc chạm để đổi giờ.</p>}
       {showThumbnails && <p className="mk-muted">Chỉ tải ảnh ở các ô đang nhìn thấy. Ảnh tự ẩn sau tối đa 30 giây; tắt rồi bật lại tùy chọn để kiểm tra quyền và tải lại.</p>}
       {mode === "list" ? <CalendarList rows={sorted} campaignName={campaignName} ownerLabel={ownerLabel} open={open} thumbnail={thumbnail} /> : <>

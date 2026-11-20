@@ -163,7 +163,7 @@ function replace<T extends { id: string; version: number }>(rows: T[], row: T) {
   return rows.some((entry) => entry.id === row.id) ? rows.map((entry) => entry.id === row.id && row.version >= entry.version ? row : entry) : [row, ...rows];
 }
 
-function VideoWorkspaceView({ item, userId, accessVersion }: { item: MarketingContent; userId: string; accessVersion: number }) {
+export default function VideoWorkspaceView({ item, userId, accessVersion }: { item: MarketingContent; userId: string; accessVersion: number }) {
   const { data, canWrite, manager, refresh } = useMarketing();
   const api = usePhaseFive<VideoWorkspace>("video", userId, accessVersion);
   const [projectId, setProjectId] = useState("");
@@ -196,12 +196,4 @@ function VideoWorkspaceView({ item, userId, accessVersion }: { item: MarketingCo
         updateJob={(next) => api.setData((previous) => previous && { ...previous, jobs: replace(previous.jobs, next) })} />
     </>}
   </div>;
-}
-
-export default function VideoWorkbench({ item }: { item: MarketingContent }) {
-  const { data, phaseFiveAccessVersion } = useMarketing();
-  const [open, setOpen] = useState(false);
-  return <Panel title="Video Timeline Studio" action={<button type="button" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? "Đóng Video Studio" : "Mở Video Studio"}</button>}>
-    {open ? <VideoWorkspaceView key={phaseFiveAccessVersion + "/" + item.id} item={item} userId={data.profile.id} accessVersion={phaseFiveAccessVersion} /> : <p className="mk-muted">Tải nguồn riêng tư, duyệt quyền và biên tập timeline cho nội dung này.</p>}
-  </Panel>;
 }

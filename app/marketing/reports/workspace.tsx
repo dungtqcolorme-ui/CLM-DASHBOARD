@@ -241,12 +241,13 @@ export default function ReportsWorkspace({ userId, accessVersion }: { userId: st
     api.retry();
   }
   return <div className="mk-phase mk-stack">
-    <Panel title="Trạng thái nguồn và trợ lý">
+    <div className="mk-columns mk-report-summary"><Panel title="Trạng thái nguồn và trợ lý">
       <p>Đồng bộ Organic tự động · NotConfigured</p>
       <p>Diễn giải AI · NotConfigured</p>
     </Panel>
     {api.error && <p role="alert">{api.error}</p>}
     {!api.error && <OrganicComparison key={"organic-comparison:" + selected} observations={workspace.observations} campaignId={selected} />}
+    </div>
     {canWrite && data.teams.some((team) => phaseFiveCanWriteTeam(data, team.id)) && <BuildReport key={selected} api={api} saved={(next) => { save(next); select(next.campaign_id ?? ""); }} />}
     <Panel title="Báo cáo đã lưu">
       {report ? <Field label="Chọn báo cáo"><select value={report.id} onChange={(e) => setId(e.target.value)}>

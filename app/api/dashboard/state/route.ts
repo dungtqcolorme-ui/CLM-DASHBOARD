@@ -1,25 +1,35 @@
 import { NextResponse } from "next/server";
-import { gunzipSync } from "node:zlib";
 import { getDashboardRequestIdentity, getDashboardSessionIdentity } from "@/lib/dashboardSession";
 import { ApiAuthError } from "@/lib/serverAuth";
 
 const STATE_BUCKET = "clm-dashboard-state";
 const STATE_FILE = "main.json.gz";
 const LEGACY_STATE_FILE = "main.json";
+const privateHeaders = {
+  "Cache-Control": "private, no-store, max-age=0",
+  Vary: "X-CLM-State-Accept",
+};
 
-export async function GET() {
+export async function GET(request: Request) {
   try {
-    const identity = await getDashboardSessionIdentity();
+    const identity = request.headers.has("authorization")
+      ? await getDashboardRequestIdentity(request)
+      : await getDashboardSessionIdentity();
+    const expectedUser = request.headers.get("x-clm-expected-user");
+    if (expectedUser && expectedUser !== identity.profile.id) throw new ApiAuthError("Tài khoản đã thay đổi.", 403);
+    const requestedRole = request.headers.get("x-clm-active-role");
+    if (requestedRole && identity.activeRole !== requestedRole) throw new ApiAuthError("Vai trò đã thay đổi.", 403);
     const { data: compressed, error: compressedError } = await identity.client.storage
       .from(STATE_BUCKET)
       .download(STATE_FILE);
     if (compressed && !compressedError) {
-      const json = gunzipSync(Buffer.from(await compressed.arrayBuffer())).toString("utf8");
-      return new NextResponse(json, {
+      const gzip = request.headers.get("x-clm-state-accept") === "gzip";
+      const body = gzip ? compressed.stream() : compressed.stream().pipeThrough(new DecompressionStream("gzip"));
+      return new NextResponse(body, {
         headers: {
-          "Cache-Control": "private, no-store, max-age=0",
-          "Content-Type": "application/json; charset=utf-8",
-          "X-CLM-State-Format": "json",
+          ...privateHeaders,
+          "Content-Type": gzip ? "application/gzip" : "application/json; charset=utf-8",
+          "X-CLM-State-Format": gzip ? "gzip" : "json",
         },
       });
     }
@@ -27,9 +37,9 @@ export async function GET() {
       .from(STATE_BUCKET)
       .download(LEGACY_STATE_FILE);
     if (legacyError || !legacy) throw compressedError ?? legacyError ?? new Error("Không tìm thấy dữ liệu dashboard.");
-    return new NextResponse(await legacy.text(), {
+    return new NextResponse(legacy.stream(), {
       headers: {
-        "Cache-Control": "private, no-store, max-age=0",
+        ...privateHeaders,
         "Content-Type": "application/json; charset=utf-8",
         "X-CLM-State-Format": "json",
       },
@@ -37,13 +47,15 @@ export async function GET() {
   } catch (error) {
     const status = error instanceof ApiAuthError ? error.status : 500;
     const message = error instanceof Error ? error.message : "Không thể tải dữ liệu dashboard.";
-    return NextResponse.json({ error: message }, { status });
+    return NextResponse.json({ error: message }, { status, headers: privateHeaders });
   }
 }
 
 export async function PUT(request: Request) {
   try {
     const identity = await getDashboardRequestIdentity(request);
+    const requestedRole = request.headers.get("x-clm-active-role");
+    if (requestedRole && identity.activeRole !== requestedRole) throw new ApiAuthError("Vai trò đã thay đổi.", 403);
     if (identity.activeRole === "Viewer") throw new ApiAuthError("Viewer chỉ có quyền xem dữ liệu.", 403);
     const bytes = await request.arrayBuffer();
     if (!bytes.byteLength || bytes.byteLength > 20 * 1024 * 1024) {
@@ -67,6 +79,6 @@ export async function PUT(request: Request) {
   } catch (error) {
     const status = error instanceof ApiAuthError ? error.status : 500;
     const message = error instanceof Error ? error.message : "Không thể lưu dữ liệu dashboard.";
-    return NextResponse.json({ error: message }, { status });
+    return NextResponse.json({ error: message }, { status, headers: privateHeaders });
   }
 }

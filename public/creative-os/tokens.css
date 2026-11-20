@@ -1,5 +1,5 @@
-/* New tokens are scoped; existing operational modules keep their own theme. */
-.cos-shell {
+/* Used by the login document and by the authenticated iframe. */
+:root, .cos-shell {
   --cos-paper: #f1f1f1;
   --cos-surface: #fff;
   --cos-subtle: #f3f3f0;
@@ -45,7 +45,7 @@
   --cos-space-10: 40px;
   --cos-space-12: 48px;
   --cos-space-16: 64px;
-  --cos-type-display: clamp(30px, 3.1vw, 44px);
+  --cos-type-display: clamp(26px, 2.4vw, 34px);
   --cos-type-heading: 18px;
   --cos-type-body: 14px;
   --cos-type-small: 12px;

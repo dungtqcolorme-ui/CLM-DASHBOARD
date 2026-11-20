@@ -15,7 +15,7 @@
    script.onerror=()=>{motionRequest=null;resolve(false);};document.head.append(script);
   });return motionRequest;
  }
- let lastTaskView='',taskRecords=new Map();
+ let lastTaskView='',taskRecords=new Map(),taskFiltersOpen=false;
  function box(className,children=[]){const node=document.createElement('div');node.className=className;node.append(...children.filter(Boolean));return node;}
  function metricLabel(node){return node.querySelector('.cm-label,.metric-label')?.textContent.trim()||'';}
  function metrics(page,key){
@@ -69,14 +69,23 @@
   if(toolbar){
    toolbar.closest('.card')?.classList.add('cw-toolbar-panel');
    const names=['Loại công việc','Trạng thái','Nhân sự','Deadline','Ca làm việc'];
-   [...toolbar.querySelectorAll(':scope > select')].forEach((select,index)=>{
+   const toggle=document.createElement('button');toggle.type='button';toggle.className='cw-filter-toggle btn btn-ghost';
+   const selects=[...toolbar.querySelectorAll(':scope > select')];
+   const count=selects.filter(select=>select.value&&select.value!=='all').length;
+   toggle.textContent=count?'Bộ lọc ('+count+')':'Bộ lọc';
+   toggle.setAttribute('aria-expanded',String(taskFiltersOpen));
+   toggle.setAttribute('aria-controls',selects.map((_,i)=>'clm-task-filter-'+i).join(' '));
+   toolbar.dataset.filtersOpen=String(taskFiltersOpen);
+   toolbar.querySelector('.search')?.after(toggle);
+   selects.forEach((select,index)=>{
+    select.id='clm-task-filter-'+index;
     const label=document.createElement('label');label.className='cw-filter-field';
     const caption=document.createElement('span');caption.textContent=names[index];
     select.before(label);label.append(caption,select);
    });
   }
   const calendar=page.querySelector('.hub-week,.hub-month');
-  if(calendar){const scroll=box('cw-calendar');calendar.before(scroll);scroll.append(calendar);}
+  if(calendar){const scroll=box('cw-calendar');scroll.tabIndex=0;scroll.setAttribute('role','region');scroll.setAttribute('aria-label','Lịch công việc');calendar.before(scroll);scroll.append(calendar);}
   page.querySelector('.hub-list-card')?.classList.add('cw-data-panel');
  }
  // Recolor original marks and legends together; never reconstruct chart values.
@@ -134,6 +143,7 @@
   renderedRoot=root;finishAnimations();hideTooltip();
   if(!root||!key){delete document.body.dataset.cosWorkspace;lastRoute='';lastFilter='';chartValues.clear();positions.clear();lastTaskView='';taskRecords.clear();return;}
   document.body.dataset.cosWorkspace=key;
+  if(reduced.matches)return;
   if(!reduced.matches&&!scope.Motion?.animate)ensureMotion().then(loaded=>{
    if(loaded&&root.isConnected&&document.querySelector('.cos-workspace')===root&&!reduced.matches){renderedRoot=null;lastRoute='';afterRender(route);}
   });
@@ -183,6 +193,13 @@
   tooltip.style.left=Math.max(8,Math.min(event.clientX+14,innerWidth-264))+'px';tooltip.style.top=Math.max(8,Math.min(event.clientY+16,innerHeight-80))+'px';
   motion(tooltip,{opacity:[0,1]},{duration:.12});
  }
+ document.addEventListener('click',event=>{
+  const toggle=event.target.closest?.('.cw-filter-toggle');
+  if(!toggle)return;
+  taskFiltersOpen=!taskFiltersOpen;
+  toggle.closest('.hub-toolbar').dataset.filtersOpen=String(taskFiltersOpen);
+  toggle.setAttribute('aria-expanded',String(taskFiltersOpen));
+ });
  document.addEventListener('pointerover',showTooltip);
  document.addEventListener('pointerout',event=>{if(event.target.closest?.('[data-cw-tip]')&&!event.relatedTarget?.closest?.('[data-cw-tip]'))hideTooltip();});
  document.addEventListener('scroll',hideTooltip,{capture:true,passive:true});

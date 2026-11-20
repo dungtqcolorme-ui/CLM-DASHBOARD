@@ -1,8 +1,9 @@
+import sharp from 'sharp';
 import test from 'node:test';import assert from 'node:assert/strict';import {createHash} from 'node:crypto';import {routeLoader} from './helpers/load-route.mjs';
 const id='11111111-1111-4111-8111-111111111111';
 const png=()=>{const b=Buffer.alloc(45);Buffer.from([137,80,78,71,13,10,26,10]).copy(b);b.writeUInt32BE(13,8);b.write('IHDR',12);b.writeUInt32BE(1080,16);b.writeUInt32BE(1080,20);b[24]=8;b[25]=2;b.write('IEND',37);return b;};
-function fixture({roles=['PR Representative'],assetPatch={},rpcError=null,storageError=null}={}){
- const calls=[],file=png(),asset={id,team_id:id,campaign_id:null,title:'Ảnh',filename:'anh.png',mime_type:'image/png',byte_size:file.length,width:1080,height:1080,reported_sha256:createHash('sha256').update(file).digest('hex'),storage_path:`${id}/${id}/original.png`,status:'pending_upload',rights:'needs_review',valid_until:null,version:1,...assetPatch};
+function fixture({roles=['PR Representative'],assetPatch={},rpcError=null,storageError=null,file=png()}={}){
+ const calls=[],asset={id,team_id:id,campaign_id:null,title:'Ảnh',filename:'anh.png',mime_type:'image/png',byte_size:file.length,width:1080,height:1080,reported_sha256:createHash('sha256').update(file).digest('hex'),storage_path:`${id}/${id}/original.png`,status:'pending_upload',rights:'needs_review',valid_until:null,version:1,...assetPatch};
  const client={from(table){let match=null;const q={select(){return q;},eq(k,v){match=[k,v];return q;},order(){return q;},range(){return q;},maybeSingle(){calls.push(['read',table,match]);return Promise.resolve({data:asset,error:null});},then(resolve){return Promise.resolve({data:[],count:0,error:null}).then(resolve);}};return q;},async rpc(name,args){calls.push(['rpc',name,args.p_command]);return {data:asset,error:rpcError};},storage:{from(bucket){return {async upload(path,bytes,options){calls.push(['upload',bucket,path,bytes.length,options]);return {data:{path},error:storageError};},async download(path){calls.push(['download',bucket,path]);return {data:new Blob([file]),error:storageError};}};}}};
  const load=routeLoader({'@/lib/dashboardSession':{getDashboardRequestIdentity:async request=>{if(request.headers.get('authorization')!=='Bearer valid')throw Object.assign(new Error('private'),{status:401});return {profile:{id,roles,status:'active'},client};}}});
  const route={};for(const name of ['creative','creative/upload','creative/file'])try{route[name]=load(`app/api/marketing/${name}/route.ts`);}catch(e){if(e.code!=='ENOENT')throw e;}
@@ -38,3 +39,27 @@ test('Private file endpoint never redirects or caches and rechecks revocation an
  for(const patch of [{rights:'revoked'},{valid_until:'2000-01-01T00:00:00Z'},{reported_sha256:'b'.repeat(64)},{status:'pending_upload'}]){const bad=fixture({assetPatch:{status:'ready',...patch}});const response=await bad.route['creative/file'].GET(req('/creative/file?id='+id));assert.ok(response.status>=400);}
 });
 test('Revoked and expired private file denial is resource-specific and never downloads bytes',async()=>{for(const patch of [{rights:'revoked'},{valid_until:'2000-01-01T00:00:00Z'}]){const f=fixture({assetPatch:{status:'ready',...patch}});const response=await f.route['creative/file'].GET(req('/creative/file?id='+id));assert.equal(response.status,403);assert.equal((await response.json()).code,'asset_unavailable');assert.equal(f.calls.some(c=>c[0]==='download'),false);}});
+
+test('Gallery and carousel thumbnail uses the same private file gate, returns only a bounded WebP', async () => {
+  const file = await sharp({create:{width:1080,height:1080,channels:3,background:'#37825b'}}).png().toBuffer();
+  const path = '/creative/file?size=thumbnail&id=' + id;
+  const f = fixture({file,assetPatch:{status:'ready'}});
+  const response = await f.route['creative/file'].GET(req(path));
+  assert.equal(response.status,200);
+  assert.match(response.headers.get('cache-control'),/private.*no-store/);
+  assert.equal(response.headers.get('content-type'),'image/webp');
+  const preview = Buffer.from(await response.arrayBuffer());
+  const info = await sharp(preview).metadata();
+  assert.equal(info.format,'webp');
+  assert.equal(info.height,90);
+  assert.ok(preview.length < file.length);
+  for(const assetPatch of [{rights:'revoked'}, {valid_until:'2000-01-01'}, {status:'pending_upload'}]) {
+    const denied = fixture({file,assetPatch:{status:'ready',...assetPatch}});
+    const result = await denied.route['creative/file'].GET(req(path));
+    assert.ok(result.status >= 400);
+    assert.equal(denied.calls.some(([kind])=>kind==='download'),false);
+  }
+  const anonymous = fixture({file,assetPatch:{status:'ready'}});
+  assert.equal((await anonymous.route['creative/file'].GET(new Request('https://clm.example/api/marketing'+path))).status,401);
+  assert.equal(anonymous.calls.length,0);
+});

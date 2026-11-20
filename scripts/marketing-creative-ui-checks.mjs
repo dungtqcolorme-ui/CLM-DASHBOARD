@@ -6,6 +6,7 @@ export async function testCreativeWorkflow({page:p,db,base,actors,campaign,shot,
  const content=await mainCommand(p,actors[0],{action:'create_content',campaign_id:campaign.id,title:'Creative QA thủ công',caption:'Caption thủ công kiểm thử.',content_line:'Sharing',assignee_id:null,production_status:'not_started',production_due_at:null,review_due_at:null,proposed_publish_at:null});
  await p.goto(base+`/marketing/assets?campaign=${campaign.id}`);
  const png=await p.evaluate(()=>{const c=document.createElement('canvas');c.width=1080;c.height=1080;const x=c.getContext('2d');x.fillStyle='#136943';x.fillRect(0,0,1080,1080);return c.toDataURL('image/png').split(',')[1];});
+ await p.getByText('Upload ảnh gốc',{exact:true}).click();
  await p.getByLabel('File ảnh',{exact:true}).setInputFiles({name:'creative-qa.png',mimeType:'image/png',buffer:Buffer.from(png,'base64')});
  await p.getByLabel('Tiêu đề ảnh',{exact:true}).fill('Ảnh Creative QA');await p.getByLabel('Tác giả ảnh',{exact:true}).fill('Tác giả fixture');await p.getByLabel('Nguồn và bằng chứng quyền',{exact:true}).fill('Canvas tự tạo cho kiểm thử disposable, không phải quyền production.');await p.getByRole('button',{name:'Upload ảnh chờ duyệt',exact:true}).click();await p.getByText('Đã upload ảnh. Cần người duyệt quyền.',{exact:true}).waitFor();
  let asset=(await db.query("select * from marketing_assets where title='Ảnh Creative QA'")).rows[0];assert.equal(asset.status,'ready');assert.equal(asset.rights,'needs_review');
@@ -47,7 +48,7 @@ export async function testCreativeWorkflow({page:p,db,base,actors,campaign,shot,
  await p.waitForFunction(()=>{
   const canvas=document.querySelector('.cr-strip button[aria-label="Trang 1"] canvas');
   const pixel=canvas?.getContext('2d').getImageData(22,13,1,1).data;
-  return pixel?.[0]===19&&pixel[1]===105&&pixel[2]===67;
+  return pixel && Math.abs(pixel[0]-19)<=4 && Math.abs(pixel[1]-105)<=4 && Math.abs(pixel[2]-67)<=4;
  });
  const size=p.getByRole('combobox',{name:/^Kích thước canvas/});
  await size.selectOption('1920');

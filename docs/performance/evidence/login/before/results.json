@@ -1,0 +1,115 @@
+[
+  {
+    "width": 320,
+    "height": 600,
+    "pageWidth": 320,
+    "pageHeight": 600,
+    "submitBottom": 501
+  },
+  {
+    "width": 360,
+    "height": 700,
+    "pageWidth": 360,
+    "pageHeight": 700,
+    "submitBottom": 551
+  },
+  {
+    "width": 375,
+    "height": 768,
+    "pageWidth": 375,
+    "pageHeight": 768,
+    "submitBottom": 585
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "pageWidth": 390,
+    "pageHeight": 844,
+    "submitBottom": 623,
+    "image": "390x844.png",
+    "violations": []
+  },
+  {
+    "width": 430,
+    "height": 900,
+    "pageWidth": 430,
+    "pageHeight": 900,
+    "submitBottom": 651
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "pageWidth": 768,
+    "pageHeight": 1024,
+    "submitBottom": 774,
+    "image": "768x1024.png"
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "pageWidth": 820,
+    "pageHeight": 1180,
+    "submitBottom": 852
+  },
+  {
+    "width": 1024,
+    "height": 600,
+    "pageWidth": 1024,
+    "pageHeight": 600,
+    "submitBottom": 500
+  },
+  {
+    "width": 1280,
+    "height": 700,
+    "pageWidth": 1280,
+    "pageHeight": 700,
+    "submitBottom": 550,
+    "image": "1280x700.png"
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "pageWidth": 1366,
+    "pageHeight": 863,
+    "submitBottom": 685,
+    "image": "1366x768.png"
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "pageWidth": 1440,
+    "pageHeight": 900,
+    "submitBottom": 705,
+    "image": "1440x900.png",
+    "violations": []
+  },
+  {
+    "width": 1536,
+    "height": 900,
+    "pageWidth": 1536,
+    "pageHeight": 900,
+    "submitBottom": 706
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "pageWidth": 1920,
+    "pageHeight": 1080,
+    "submitBottom": 796,
+    "image": "1920x1080.png"
+  },
+  {
+    "width": 2560,
+    "height": 1080,
+    "pageWidth": 2560,
+    "pageHeight": 1080,
+    "submitBottom": 796
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "pageWidth": 844,
+    "pageHeight": 723,
+    "submitBottom": 623
+  }
+]

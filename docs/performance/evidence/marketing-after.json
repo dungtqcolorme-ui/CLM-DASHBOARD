@@ -1,0 +1,1007 @@
+{
+  "browser": "157.0.8103.80",
+  "samples": [
+    {
+      "width": 1366,
+      "height": 768,
+      "trial": 0,
+      "visit": "new-context",
+      "disclosureMs": 18,
+      "interactionMs": 72,
+      "usableMs": 808,
+      "navSamples": [
+        133,
+        79,
+        72
+      ],
+      "browserMetrics": {
+        "ttfb": 110.5,
+        "jsBytes": 793189,
+        "transfer": 280118,
+        "lcp": 356,
+        "cls": 0.013405190740698066,
+        "longTasks": [
+          71,
+          109
+        ],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 432,
+        "cls": 0.00012015159582853688,
+        "longTasks": [
+          71,
+          109
+        ],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "trial": 0,
+      "visit": "reload",
+      "disclosureMs": 8,
+      "interactionMs": 16,
+      "usableMs": 932,
+      "navSamples": [
+        48,
+        63,
+        64
+      ],
+      "browserMetrics": {
+        "ttfb": 8.5,
+        "jsBytes": 826764,
+        "transfer": 293367,
+        "lcp": 328,
+        "cls": 0.013405190740698066,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 176,
+        "cls": 0.00012005128559658784,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "trial": 1,
+      "visit": "new-context",
+      "disclosureMs": 7,
+      "interactionMs": 32,
+      "usableMs": 985,
+      "navSamples": [
+        79,
+        58,
+        50
+      ],
+      "browserMetrics": {
+        "ttfb": 8.400000095367432,
+        "jsBytes": 826764,
+        "transfer": 292297,
+        "lcp": 352,
+        "cls": 0.013405190740698066,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 236,
+        "cls": 0.00011946948625128353,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 19
+      }
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "trial": 1,
+      "visit": "reload",
+      "disclosureMs": 7,
+      "interactionMs": 16,
+      "usableMs": 876,
+      "navSamples": [
+        50,
+        68,
+        62
+      ],
+      "browserMetrics": {
+        "ttfb": 3.399999976158142,
+        "jsBytes": 826764,
+        "transfer": 293367,
+        "lcp": 312,
+        "cls": 0.013405190740698066,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 156,
+        "cls": 0.00011993091331824902,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "trial": 2,
+      "visit": "new-context",
+      "disclosureMs": 6,
+      "interactionMs": 32,
+      "usableMs": 966,
+      "navSamples": [
+        80,
+        63,
+        88
+      ],
+      "browserMetrics": {
+        "ttfb": 5.200000047683716,
+        "jsBytes": 826764,
+        "transfer": 292296,
+        "lcp": 340,
+        "cls": 0.013405190740698066,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 204,
+        "cls": 0.00011997103741102863,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 19
+      }
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "trial": 2,
+      "visit": "reload",
+      "disclosureMs": 8,
+      "interactionMs": 16,
+      "usableMs": 838,
+      "navSamples": [
+        71,
+        61,
+        51
+      ],
+      "browserMetrics": {
+        "ttfb": 5,
+        "jsBytes": 826764,
+        "transfer": 293367,
+        "lcp": 328,
+        "cls": 0.013405190740698066,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 140,
+        "cls": 0.00012017165787492668,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "trial": 3,
+      "visit": "new-context",
+      "disclosureMs": 8,
+      "interactionMs": 32,
+      "usableMs": 956,
+      "navSamples": [
+        123,
+        72,
+        63
+      ],
+      "browserMetrics": {
+        "ttfb": 12,
+        "jsBytes": 826764,
+        "transfer": 292295,
+        "lcp": 348,
+        "cls": 0.013405190740698066,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 216,
+        "cls": 0.00011975035490074079,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 19
+      }
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "trial": 3,
+      "visit": "reload",
+      "disclosureMs": 9,
+      "interactionMs": 16,
+      "usableMs": 826,
+      "navSamples": [
+        43,
+        50,
+        51
+      ],
+      "browserMetrics": {
+        "ttfb": 4.700000047683716,
+        "jsBytes": 826764,
+        "transfer": 293366,
+        "lcp": 312,
+        "cls": 0.013405190740698066,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 156,
+        "cls": 0.00012005128559658784,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "trial": 0,
+      "visit": "new-context",
+      "disclosureMs": 24,
+      "interactionMs": 40,
+      "usableMs": 914,
+      "navSamples": [
+        89,
+        73,
+        65
+      ],
+      "browserMetrics": {
+        "ttfb": 7.799999952316284,
+        "jsBytes": 826764,
+        "transfer": 292297,
+        "lcp": 412,
+        "cls": 0.011437355324074075,
+        "longTasks": [
+          120,
+          136
+        ],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 480,
+        "cls": 0.0014111584656850138,
+        "longTasks": [
+          120,
+          136
+        ],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "trial": 0,
+      "visit": "reload",
+      "disclosureMs": 9,
+      "interactionMs": 16,
+      "usableMs": 883,
+      "navSamples": [
+        68,
+        95,
+        75
+      ],
+      "browserMetrics": {
+        "ttfb": 19.800000071525574,
+        "jsBytes": 826764,
+        "transfer": 293366,
+        "lcp": 320,
+        "cls": 0.011437355324074075,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 180,
+        "cls": 0.0014123231068887175,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "trial": 1,
+      "visit": "new-context",
+      "disclosureMs": 8,
+      "interactionMs": 32,
+      "usableMs": 972,
+      "navSamples": [
+        110,
+        77,
+        87
+      ],
+      "browserMetrics": {
+        "ttfb": 13.5,
+        "jsBytes": 826764,
+        "transfer": 292296,
+        "lcp": 348,
+        "cls": 0.011437355324074075,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 228,
+        "cls": 0.0014130379131301442,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 19
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "trial": 1,
+      "visit": "reload",
+      "disclosureMs": 10,
+      "interactionMs": 16,
+      "usableMs": 910,
+      "navSamples": [
+        78,
+        64,
+        57
+      ],
+      "browserMetrics": {
+        "ttfb": 10.399999976158142,
+        "jsBytes": 826764,
+        "transfer": 293367,
+        "lcp": 336,
+        "cls": 0.011437355324074075,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 212,
+        "cls": 0.0014165965390303499,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "trial": 2,
+      "visit": "new-context",
+      "disclosureMs": 22,
+      "interactionMs": 32,
+      "usableMs": 907,
+      "navSamples": [
+        96,
+        121,
+        93
+      ],
+      "browserMetrics": {
+        "ttfb": 11.799999952316284,
+        "jsBytes": 826764,
+        "transfer": 292296,
+        "lcp": 348,
+        "cls": 0.011437355324074075,
+        "longTasks": [
+          51
+        ],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 252,
+        "cls": 0.0014146831999099793,
+        "longTasks": [
+          51
+        ],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "trial": 2,
+      "visit": "reload",
+      "disclosureMs": 8,
+      "interactionMs": null,
+      "usableMs": 908,
+      "navSamples": [
+        68,
+        68,
+        57
+      ],
+      "browserMetrics": {
+        "ttfb": 11.100000023841858,
+        "jsBytes": 826764,
+        "transfer": 293367,
+        "lcp": 316,
+        "cls": 0.011437355324074075,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 196,
+        "cls": 0.001413671071244856,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "trial": 3,
+      "visit": "new-context",
+      "disclosureMs": 7,
+      "interactionMs": 32,
+      "usableMs": 992,
+      "navSamples": [
+        55,
+        107,
+        78
+      ],
+      "browserMetrics": {
+        "ttfb": 9.800000071525574,
+        "jsBytes": 826764,
+        "transfer": 292295,
+        "lcp": 356,
+        "cls": 0.011437355324074075,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 256,
+        "cls": 0.0014107456034593623,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "trial": 3,
+      "visit": "reload",
+      "disclosureMs": 8,
+      "interactionMs": 16,
+      "usableMs": 915,
+      "navSamples": [
+        88,
+        120,
+        71
+      ],
+      "browserMetrics": {
+        "ttfb": 4.100000023841858,
+        "jsBytes": 826764,
+        "transfer": 293366,
+        "lcp": 316,
+        "cls": 0.011437355324074075,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 160,
+        "cls": 0.0014144598229595337,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "trial": 0,
+      "visit": "new-context",
+      "disclosureMs": 7,
+      "interactionMs": 64,
+      "usableMs": 559,
+      "navSamples": [
+        101,
+        64,
+        64
+      ],
+      "browserMetrics": {
+        "ttfb": 20.199999928474426,
+        "jsBytes": 793189,
+        "transfer": 275447,
+        "lcp": 352,
+        "cls": 0.005599538544077932,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 244,
+        "cls": 0.001363035319763937,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "trial": 0,
+      "visit": "reload",
+      "disclosureMs": 6,
+      "interactionMs": 16,
+      "usableMs": 889,
+      "navSamples": [
+        47,
+        67,
+        63
+      ],
+      "browserMetrics": {
+        "ttfb": 5.600000023841858,
+        "jsBytes": 929504,
+        "transfer": 336747,
+        "lcp": 320,
+        "cls": 0.005599538544077932,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 132,
+        "cls": 0.0014046282042201163,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 19
+      }
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "trial": 1,
+      "visit": "new-context",
+      "disclosureMs": 8,
+      "interactionMs": 32,
+      "usableMs": 959,
+      "navSamples": [
+        78,
+        63,
+        50
+      ],
+      "browserMetrics": {
+        "ttfb": 10.400000095367432,
+        "jsBytes": 929504,
+        "transfer": 335180,
+        "lcp": 340,
+        "cls": 0.005599538544077932,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 204,
+        "cls": 0.0014016111711415732,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "trial": 1,
+      "visit": "reload",
+      "disclosureMs": 6,
+      "interactionMs": 24,
+      "usableMs": 833,
+      "navSamples": [
+        61,
+        65,
+        60
+      ],
+      "browserMetrics": {
+        "ttfb": 3.200000047683716,
+        "jsBytes": 929504,
+        "transfer": 336749,
+        "lcp": 320,
+        "cls": 0.005599538544077932,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 132,
+        "cls": 0.001400618973092287,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "trial": 2,
+      "visit": "new-context",
+      "disclosureMs": 9,
+      "interactionMs": 32,
+      "usableMs": 958,
+      "navSamples": [
+        75,
+        67,
+        74
+      ],
+      "browserMetrics": {
+        "ttfb": 6,
+        "jsBytes": 929504,
+        "transfer": 335180,
+        "lcp": 352,
+        "cls": 0.005599538544077932,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 224,
+        "cls": 0.0014049546041606385,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "trial": 2,
+      "visit": "reload",
+      "disclosureMs": 7,
+      "interactionMs": 16,
+      "usableMs": 877,
+      "navSamples": [
+        39,
+        66,
+        49
+      ],
+      "browserMetrics": {
+        "ttfb": 6.900000095367432,
+        "jsBytes": 929504,
+        "transfer": 336748,
+        "lcp": 320,
+        "cls": 0.005599538544077932,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 148,
+        "cls": 0.0014011497340575168,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "trial": 3,
+      "visit": "new-context",
+      "disclosureMs": 6,
+      "interactionMs": 32,
+      "usableMs": 890,
+      "navSamples": [
+        78,
+        62,
+        68
+      ],
+      "browserMetrics": {
+        "ttfb": 3.100000023841858,
+        "jsBytes": 929504,
+        "transfer": 335181,
+        "lcp": 356,
+        "cls": 0.005599538544077932,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 212,
+        "cls": 0.001400431943037873,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "trial": 3,
+      "visit": "reload",
+      "disclosureMs": 7,
+      "interactionMs": 16,
+      "usableMs": 824,
+      "navSamples": [
+        43,
+        57,
+        57
+      ],
+      "browserMetrics": {
+        "ttfb": 3,
+        "jsBytes": 929504,
+        "transfer": 336748,
+        "lcp": 320,
+        "cls": 0.005599538544077932,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 148,
+        "cls": 0.0014016126153890977,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "trial": 0,
+      "visit": "new-context",
+      "disclosureMs": null,
+      "interactionMs": null,
+      "usableMs": 878,
+      "navSamples": [],
+      "browserMetrics": {
+        "ttfb": 5.200000047683716,
+        "jsBytes": 826764,
+        "transfer": 292295,
+        "lcp": 340,
+        "cls": 0.032448662317379466,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 228,
+        "cls": 0,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "trial": 0,
+      "visit": "reload",
+      "disclosureMs": null,
+      "interactionMs": null,
+      "usableMs": 863,
+      "navSamples": [],
+      "browserMetrics": {
+        "ttfb": 5.799999952316284,
+        "jsBytes": 826764,
+        "transfer": 293366,
+        "lcp": 312,
+        "cls": 0.032448662317379466,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 560,
+        "cls": 0,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "trial": 1,
+      "visit": "new-context",
+      "disclosureMs": null,
+      "interactionMs": null,
+      "usableMs": 880,
+      "navSamples": [],
+      "browserMetrics": {
+        "ttfb": 9.299999952316284,
+        "jsBytes": 826764,
+        "transfer": 292296,
+        "lcp": 344,
+        "cls": 0.032448662317379466,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 560,
+        "cls": 0,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "trial": 1,
+      "visit": "reload",
+      "disclosureMs": null,
+      "interactionMs": null,
+      "usableMs": 889,
+      "navSamples": [],
+      "browserMetrics": {
+        "ttfb": 4.200000047683716,
+        "jsBytes": 826764,
+        "transfer": 293365,
+        "lcp": 312,
+        "cls": 0.032448662317379466,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 584,
+        "cls": 0,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 19
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "trial": 2,
+      "visit": "new-context",
+      "disclosureMs": null,
+      "interactionMs": null,
+      "usableMs": 963,
+      "navSamples": [],
+      "browserMetrics": {
+        "ttfb": 7.799999952316284,
+        "jsBytes": 826764,
+        "transfer": 292297,
+        "lcp": 336,
+        "cls": 0.032448662317379466,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 648,
+        "cls": 0,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 19
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "trial": 2,
+      "visit": "reload",
+      "disclosureMs": null,
+      "interactionMs": null,
+      "usableMs": 860,
+      "navSamples": [],
+      "browserMetrics": {
+        "ttfb": 2.5,
+        "jsBytes": 826764,
+        "transfer": 293366,
+        "lcp": 312,
+        "cls": 0.032448662317379466,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 0,
+        "cls": 0,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "trial": 3,
+      "visit": "new-context",
+      "disclosureMs": null,
+      "interactionMs": null,
+      "usableMs": 839,
+      "navSamples": [],
+      "browserMetrics": {
+        "ttfb": 7.199999928474426,
+        "jsBytes": 826764,
+        "transfer": 292298,
+        "lcp": 348,
+        "cls": 0.032448662317379466,
+        "longTasks": [
+          50
+        ],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 188,
+        "cls": 0,
+        "longTasks": [
+          50
+        ],
+        "interaction": 0,
+        "resources": 20
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "trial": 3,
+      "visit": "reload",
+      "disclosureMs": null,
+      "interactionMs": null,
+      "usableMs": 888,
+      "navSamples": [],
+      "browserMetrics": {
+        "ttfb": 5.199999928474426,
+        "jsBytes": 826764,
+        "transfer": 293367,
+        "lcp": 316,
+        "cls": 0.032448662317379466,
+        "longTasks": [],
+        "interaction": 0
+      },
+      "frameMetrics": {
+        "lcp": 584,
+        "cls": 0,
+        "longTasks": [],
+        "interaction": 0,
+        "resources": 19
+      }
+    }
+  ],
+  "apiSamples": [
+    {
+      "ms": 30.531708999999864,
+      "bytes": 3148
+    },
+    {
+      "ms": 14.715208999999959,
+      "bytes": 3148
+    },
+    {
+      "ms": 9.593332999999802,
+      "bytes": 3148
+    },
+    {
+      "ms": 12.694416000000274,
+      "bytes": 3148
+    },
+    {
+      "ms": 9.773541999999907,
+      "bytes": 3148
+    },
+    {
+      "ms": 12.301792000000205,
+      "bytes": 3148
+    },
+    {
+      "ms": 11.666917000000467,
+      "bytes": 3148
+    },
+    {
+      "ms": 10.497417000000496,
+      "bytes": 3148
+    },
+    {
+      "ms": 26.285542000000532,
+      "bytes": 3148
+    },
+    {
+      "ms": 11.94708399999945,
+      "bytes": 3148
+    },
+    {
+      "ms": 8.719040999999379,
+      "bytes": 3148
+    },
+    {
+      "ms": 7.069666999999754,
+      "bytes": 3148
+    }
+  ],
+  "fixture": {
+    "extraRevisions": 600
+  },
+  "network": "loopback, intercepted APIs & synthetic session, Playwright routing disables HTTP cache; router stays mounted on SPA navigation"
+}

@@ -10,9 +10,9 @@ const root=process.cwd(),art=resolve('tmp/workspaces');await mkdir(art,{recursiv
 const runtime=createRequire(process.env.CLM_QA_RUNTIME||'/Users/chandung/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/package.json');
 const {chromium}=runtime('playwright');
 const browser=await chromium.launch({headless:true,channel:process.env.CLM_QA_BROWSER||'chrome'});
-const baseline=execFileSync('git',['show','38da3a834d6109d963dc466119abe9b3e8dcbf41:dashboard/clm-dashboard-private-34.html'],{encoding:'utf8',maxBuffer:16000000});
+const previousRelease='7454aac89ea4ebc00b8192e9d2ed5072e8f46601';
+const baseline=execFileSync('git',['show',previousRelease+':dashboard/clm-dashboard-private-34.html'],{encoding:'utf8',maxBuffer:16000000});
 const current=await readFile('dashboard/clm-dashboard-private-34.html','utf8');
-const allowStatusFix=process.argv.includes('--status-chart-hotfix');
 const stats={errors:[],screenshots:[],parity:[],geometry:[],interactions:[]};
 const routes=['truyenthong','anpham','hocbong','phoihop'];
 async function open(source){
@@ -23,22 +23,26 @@ async function open(source){
   const u=new URL(route.request().url());
   if(u.origin!=='http://workspaces.test')return route.fulfill({body:''});
   if(u.pathname==='/')return route.fulfill({contentType:'text/html',body:source.replace(/\nclmBoot\(\);\s*\n/,'\n')});
-  if(u.pathname.startsWith('/creative-os/')||u.pathname==='/colorme-logo.png'){
-   try{if(source===baseline&&u.pathname==='/creative-os/creative-os.css')return route.fulfill({contentType:'text/css',body:execFileSync('git',['show','38da3a8:public/creative-os/creative-os.css'])});return route.fulfill({contentType:{'.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.png':'image/png'}[extname(u.pathname)],body:await readFile(resolve(root,'public','.'+u.pathname))});}catch{return route.fulfill({status:404,body:''});}
+  if(u.pathname.startsWith('/creative-os/')||u.pathname.startsWith('/marketing/')||u.pathname==='/colorme-logo.png'){
+   try{
+    const path='public'+u.pathname;
+    const body=source===baseline?execFileSync('git',['show',previousRelease+':'+path],{maxBuffer:16e6}):await readFile(resolve(root,path));
+    return route.fulfill({contentType:{'.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.png':'image/png','.woff2':'font/woff2'}[extname(u.pathname)],body});
+   }catch{return route.fulfill({status:404,body:''});}
   }
   return route.fulfill({contentType:'application/json',body:'{}'});
  });
  await page.goto('http://workspaces.test');await page.evaluate(workspacesFixture);
  return {context,page};
 }
-async function go(page,route){await page.evaluate(`go(${JSON.stringify(route)});`);await page.waitForFunction(()=>!document.querySelector('.content .sk')&&document.querySelector('.content h2'));}
+async function go(page,route){await page.evaluate(`go(${JSON.stringify(route)});`);await page.waitForFunction(()=>!document.querySelector('#cos-main .sk')&&document.querySelector('#cos-main h2'));}
 async function shot(page,name){await page.bringToFront();await page.mouse.move(0,0);const path=resolve(art,name+'.png');await page.screenshot({path,fullPage:false,animations:'disabled'});stats.screenshots.push(path);}
-async function signature(page){return page.locator('.content').evaluate(root=>{
+async function signature(page){return page.locator('#cos-main').evaluate(root=>{
  const clean=s=>s?.replace(/\s+/g,' ').trim()||'';
  return {
   metrics:[...root.querySelectorAll('.compact-metric,.metric-card')].map(e=>clean(e.textContent)).sort(),
   tables:[...root.querySelectorAll('table')].map(t=>({heads:[...t.querySelectorAll('th')].map(e=>clean(e.textContent)),rows:[...t.querySelectorAll('tbody tr')].map(r=>[...r.children].map(e=>clean(e.textContent)))})).sort((a,b)=>a.heads.join().localeCompare(b.heads.join())),
-  controls:[...root.querySelectorAll('button,input,select,textarea,a,summary,[onclick]')].map(e=>JSON.stringify({tag:e.tagName,text:e.matches('input,select,textarea')?'':clean(e.textContent),handler:['onclick','onchange','oninput','onkeyup','ondrop','ondragstart'].map(a=>e.getAttribute(a)),href:e.getAttribute('href'),disabled:e.hasAttribute('disabled'),value:e.matches('input,select,textarea')?e.value:undefined,options:e.tagName==='SELECT'?[...e.options].map(o=>[o.value,o.textContent,o.selected]):undefined})).sort(),
+  controls:[...root.querySelectorAll('button,input,select,textarea,a,summary,[onclick]')].filter(e=>!e.matches('.cw-filter-toggle')).map(e=>JSON.stringify({tag:e.tagName,text:e.matches('input,select,textarea')?'':clean(e.textContent),handler:['onclick','onchange','oninput','onkeyup','ondrop','ondragstart'].map(a=>e.getAttribute(a)),href:e.getAttribute('href'),disabled:e.hasAttribute('disabled'),value:e.matches('input,select,textarea')?e.value:undefined,options:e.tagName==='SELECT'?[...e.options].map(o=>[o.value,o.textContent,o.selected]):undefined})).sort(),
   chartText:[...root.querySelectorAll('.dash-panel-body svg text,.mini-bar')].map(e=>clean(e.textContent)||e.getAttribute('title')).sort(),
   tasks:[...root.querySelectorAll('[data-record-id]')].map(e=>e.dataset.recordId).sort(),
  };
@@ -58,7 +62,7 @@ try{
   await go(old.page,route);
   for(const [width,height] of [[1920,1080],[1440,900],[1366,768],[1280,800]]){
    await old.page.setViewportSize({width,height});await shot(old.page,`before-${route}-${width}`);
-   stats.geometry.push(await old.page.locator('.content').evaluate((el,arg)=>{const child=el.firstElementChild;return {phase:'before',route:arg,viewport:innerWidth,content:el.getBoundingClientRect().toJSON(),page:child.getBoundingClientRect().toJSON(),width:getComputedStyle(child).width,maxWidth:getComputedStyle(child).maxWidth,display:getComputedStyle(el).display,transform:getComputedStyle(child).transform,zoom:getComputedStyle(child).zoom};},route));
+   stats.geometry.push(await old.page.locator('#cos-main').evaluate((el,arg)=>{const child=el.firstElementChild;return {phase:'before',route:arg,viewport:innerWidth,content:el.getBoundingClientRect().toJSON(),page:child.getBoundingClientRect().toJSON(),width:getComputedStyle(child).width,maxWidth:getComputedStyle(child).maxWidth,display:getComputedStyle(el).display,transform:getComputedStyle(child).transform,zoom:getComputedStyle(child).zoom};},route));
   }
  }
  if(!process.argv.includes('--quick'))await writeFile(resolve(art,'before-audit.json'),JSON.stringify(stats,null,2));
@@ -122,45 +126,31 @@ try{
   await old.page.setViewportSize({width:1440,height:900});await now.page.setViewportSize({width:1440,height:900});
   for(const p of [old.page,now.page]){await p.evaluate(workspacesFixture);await go(p,'doingoai');await p.locator('.cos-mascot svg [data-layer]').first().waitFor({state:'attached'});}
   await parity(old.page,now.page,'overview after returning from four workspaces');
-  // Equal fresh viewport history avoids comparing an SVG background raster
-  // cached through four prior viewport sizes with one first painted at1440.
+  // Layout and density changed intentionally. Compare the overview's business
+  // content above and enforce the visual requirements of the current release.
   const overviewOld=await open(baseline),overviewNow=await open(current);
-  for(const p of [overviewOld.page,overviewNow.page]){await go(p,'doingoai');await p.locator('.cos-mascot svg [data-layer]').first().waitFor({state:'attached'});await p.waitForLoadState('networkidle');}
-  const overviewPaint=[];
-  const overviewImage=async p=>{
-   await p.bringToFront();await p.mouse.move(0,0);await p.evaluate('window.scrollTo(0,0)');
-   await p.waitForFunction(()=>document.fonts.status==='loaded'&&document.querySelector('.cos-companion')?.dataset.presence==='1'&&document.querySelector('.cos-companion')?.dataset.paused==='true'&&!document.getAnimations().length);
-   await p.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
-   let previous=await p.screenshot({animations:'disabled'}),stable=null;
-   for(let attempt=0;attempt<3;attempt++){const next=await p.screenshot({animations:'disabled'});if(previous.equals(next)){stable=next;break;}previous=next;}
-   assert.ok(stable,'Overview paint did not settle within four captures');
-   overviewPaint.push(await p.evaluate(()=>{
-    const properties=['display','position','width','height','overflow','visibility','opacity','transform','filter','clip-path','mask-image','font-family','font-size','font-weight','line-height','letter-spacing','color','background','border','border-radius','box-shadow','fill','stroke','stroke-width','content'];
-    const style=(element,pseudo)=>{const s=getComputedStyle(element,pseudo);return Object.fromEntries(properties.map(name=>[name,s.getPropertyValue(name)]));};
-    return {bodyClass:document.body.className,bodyWorkspace:document.body.dataset.cosWorkspace,html:document.querySelector('#app').outerHTML,tree:[document.body,...document.querySelectorAll('#app,#app *')].map(element=>({statusLegend:Boolean(element.closest('.cos-status .status-legend')),tag:element.tagName,class:element.getAttribute('class'),rect:Object.fromEntries(Object.entries(element.getBoundingClientRect().toJSON()).map(([key,value])=>[key,Math.round(value*1000)/1000])),style:style(element),before:style(element,'::before'),after:style(element,'::after')}))};
-   }));return stable;
-  };
-  const oldImage=await overviewImage(overviewOld.page),newImage=await overviewImage(overviewNow.page);
-  const protectedPaint=paint=>allowStatusFix?{...paint,tree:paint.tree.filter(node=>!node.statusLegend)}:paint;
-  assert.deepEqual(protectedPaint(overviewPaint[1]),protectedPaint(overviewPaint[0]),'Approved overview/shell DOM, computed styles, pseudo-elements or geometry changed outside allowed legend');
-  for(const asset of ['tokens.css','creative-os.css','creative-os.js','mascot-controller.js','coloro.svg','studio-canvas.svg']){
-   const normalize=text=>allowStatusFix&&asset==='creative-os.css'?text.replace(/^\.cos-status \.(?:status-legend|status-row(?: b| strong| em)?)\{[^\n]*\}$/gm,''):text;
-   assert.equal(normalize(await readFile('public/creative-os/'+asset,'utf8')),normalize(execFileSync('git',['show','38da3a8:public/creative-os/'+asset],{encoding:'utf8'})),'Approved overview asset changed outside status legend: '+asset);
+  for(const item of [overviewOld,overviewNow]){
+   await go(item.page,'doingoai');
+   await item.page.locator('.cos-mascot svg [data-layer]').first().waitFor({state:'attached'});
   }
-  await writeFile(resolve(art,'overview-baseline.png'),oldImage);await writeFile(resolve(art,'overview-protected.png'),newImage);
-  await writeFile(resolve(art,'overview-debug.json'),JSON.stringify(await Promise.all([old.page,now.page].map(p=>p.evaluate(()=>({scrollX,scrollY,focus:document.activeElement?.outerHTML.slice(0,180),workspace:document.body.dataset.cosWorkspace,overview:document.querySelector('.cos-overview').getBoundingClientRect().toJSON()})))),null,2));
-  // Chrome's rasterizer can differ by one RGB level at a handful of SVG/text
-  // edge pixels even with identical DOM, styles and geometry. Do not mask the
-  // mascot or allow any meaningful visual/layout difference.
-  const sharp=runtime('sharp'),a=await sharp(oldImage).raw().toBuffer({resolveWithObject:true}),b=await sharp(newImage).raw().toBuffer();
-  assert.equal(a.data.length,b.length);let differentPixels=0,maxDelta=0,outsideLegendPixels=0;
-  const legendBounds=await overviewNow.page.locator('.cos-status .status-legend').boundingBox();
-  for(let index=0;index<a.data.length;index+=a.info.channels){let differs=false;for(let channel=0;channel<a.info.channels;channel++){const delta=Math.abs(a.data[index+channel]-b[index+channel]);if(delta)differs=true;maxDelta=Math.max(maxDelta,delta);}if(differs){differentPixels++;const pixel=index/a.info.channels,x=pixel%a.info.width,y=Math.floor(pixel/a.info.width);if(x<legendBounds.x-1||x>legendBounds.x+legendBounds.width+1||y<legendBounds.y-1||y>legendBounds.y+legendBounds.height+1)outsideLegendPixels++;}}
-  stats.overview={domIdentical:true,computedStylesAndGeometryIdentical:!allowStatusFix,protectedStylesAndGeometryIdentical:true,approvedAssetsIdentical:!allowStatusFix,protectedAssetsIdentical:true,outsideLegendPixels,differentPixels,maxDelta,pixels:a.info.width*a.info.height};
-  await writeFile(resolve(art,'overview-paint.json'),JSON.stringify({overviewPaint,raster:stats.overview},null,2));
-  // Evidence-sized bound: observed 103/1,296,000 one-level edge differences.
-  assert.ok(allowStatusFix?outsideLegendPixels===0:differentPixels<=128&&maxDelta<=1,`Approved overview screenshot changed outside allowed legend: ${JSON.stringify(stats.overview)}`);
-  await overviewOld.context.close();await overviewNow.context.close();
+  const overviewGeometry=p=>p.locator('.cos-overview').evaluate(el=>({
+   height:el.getBoundingClientRect().height,overflow:document.documentElement.scrollWidth-innerWidth,
+   layers:el.querySelectorAll('.cos-mascot svg [data-layer]').length,
+   metrics:[...el.querySelectorAll('.cm-value')].map(n=>n.textContent),
+   panels:[...el.querySelectorAll('.dash-panel h3')].map(n=>n.textContent)
+  }));
+  const previous=await overviewGeometry(overviewOld.page),updated=await overviewGeometry(overviewNow.page);
+  assert.equal(updated.overflow,0);assert.ok(updated.height<=previous.height,'Overview must stay compact on a laptop');
+  assert.deepEqual(updated.metrics,previous.metrics);assert.deepEqual(updated.panels,previous.panels);
+  assert.equal(updated.layers,previous.layers);assert.ok(updated.layers>0);
+  for(const asset of ['coloro.svg','studio-canvas.svg']){
+   assert.deepEqual(await readFile('public/creative-os/'+asset),execFileSync('git',['show',previousRelease+':public/creative-os/'+asset]));
+  }
+  for(const [label,item] of [['baseline',overviewOld],['current',overviewNow]]){
+   await item.page.screenshot({path:resolve(art,'overview-'+label+'.png'),animations:'disabled'});
+   await item.context.close();
+  }
+  stats.overview={previous,updated};
   for(const route of routes){await now.page.evaluate(workspacesFixture);await go(now.page,route);for(const [width,height] of [[1920,1080],[1440,900],[1366,768],[1280,800],[1024,768],[768,1000],[390,844]]){
    await now.page.setViewportSize({width,height});
    const geometry=await now.page.locator('.cos-workspace').evaluate(e=>({width:innerWidth,scroll:document.documentElement.scrollWidth,page:e.getBoundingClientRect().toJSON(),content:e.parentElement.getBoundingClientRect().toJSON(),title:e.querySelector('h2').getBoundingClientRect().toJSON(),zoom:getComputedStyle(e).zoom}));

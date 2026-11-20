@@ -1,0 +1,5264 @@
+{
+  "revision": "7454aac89ea4ebc00b8192e9d2ed5072e8f46601",
+  "browser": "157.0.8103.80",
+  "reducedMotion": true,
+  "rows": [
+    {
+      "route": "doingoai",
+      "width": 320,
+      "height": 600,
+      "zoom": 1,
+      "cssWidth": 320,
+      "cssHeight": 600,
+      "scrollHeight": 2186,
+      "visibleContent": 536,
+      "overflow": 0,
+      "internal": [
+        "div.heatmap-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 320,
+      "height": 600,
+      "zoom": 1,
+      "cssWidth": 320,
+      "cssHeight": 600,
+      "scrollHeight": 4161,
+      "visibleContent": 536,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 320,
+      "height": 600,
+      "zoom": 1,
+      "cssWidth": 320,
+      "cssHeight": 600,
+      "scrollHeight": 2855,
+      "visibleContent": 536,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 320,
+      "height": 600,
+      "zoom": 1,
+      "cssWidth": 320,
+      "cssHeight": 600,
+      "scrollHeight": 2835,
+      "visibleContent": 536,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 320,
+      "height": 600,
+      "zoom": 1,
+      "cssWidth": 320,
+      "cssHeight": 600,
+      "scrollHeight": 844,
+      "visibleContent": 536,
+      "overflow": 0,
+      "internal": [
+        "div.performance-tabs-v6"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 320,
+      "height": 600,
+      "zoom": 1,
+      "cssWidth": 320,
+      "cssHeight": 600,
+      "scrollHeight": 3202,
+      "visibleContent": 536,
+      "overflow": 0,
+      "internal": [
+        "div.hub-view-switch",
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 1497,
+      "boardWidth": 1816,
+      "calendarClient": 292,
+      "firstTaskTop": 1586,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 320,
+      "height": 600,
+      "zoom": 1,
+      "cssWidth": 320,
+      "cssHeight": 600,
+      "scrollHeight": 1465,
+      "visibleContent": 536,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 320,
+      "height": 600,
+      "zoom": 1,
+      "cssWidth": 320,
+      "cssHeight": 600,
+      "scrollHeight": 600,
+      "visibleContent": 536,
+      "overflow": 0,
+      "internal": [
+        "div.tabs",
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 360,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 360,
+      "cssHeight": 700,
+      "scrollHeight": 2143,
+      "visibleContent": 636,
+      "overflow": 0,
+      "internal": [
+        "div.heatmap-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 360,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 360,
+      "cssHeight": 700,
+      "scrollHeight": 4017,
+      "visibleContent": 636,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 360,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 360,
+      "cssHeight": 700,
+      "scrollHeight": 2815,
+      "visibleContent": 636,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 360,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 360,
+      "cssHeight": 700,
+      "scrollHeight": 2704,
+      "visibleContent": 636,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 360,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 360,
+      "cssHeight": 700,
+      "scrollHeight": 844,
+      "visibleContent": 636,
+      "overflow": 0,
+      "internal": [
+        "div.performance-tabs-v6"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 360,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 360,
+      "cssHeight": 700,
+      "scrollHeight": 3170,
+      "visibleContent": 636,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 1485,
+      "boardWidth": 1856,
+      "calendarClient": 332,
+      "firstTaskTop": 1575,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 360,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 360,
+      "cssHeight": 700,
+      "scrollHeight": 1465,
+      "visibleContent": 636,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 360,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 360,
+      "cssHeight": 700,
+      "scrollHeight": 700,
+      "visibleContent": 636,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 375,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 375,
+      "cssHeight": 768,
+      "scrollHeight": 2120,
+      "visibleContent": 704,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 375,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 375,
+      "cssHeight": 768,
+      "scrollHeight": 4017,
+      "visibleContent": 704,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 375,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 375,
+      "cssHeight": 768,
+      "scrollHeight": 2806,
+      "visibleContent": 704,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 375,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 375,
+      "cssHeight": 768,
+      "scrollHeight": 2704,
+      "visibleContent": 704,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 375,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 375,
+      "cssHeight": 768,
+      "scrollHeight": 770,
+      "visibleContent": 704,
+      "overflow": 0,
+      "internal": [
+        "div.performance-tabs-v6"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 375,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 375,
+      "cssHeight": 768,
+      "scrollHeight": 3122,
+      "visibleContent": 704,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 1485,
+      "boardWidth": 1871,
+      "calendarClient": 347,
+      "firstTaskTop": 1575,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 375,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 375,
+      "cssHeight": 768,
+      "scrollHeight": 1467,
+      "visibleContent": 704,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 375,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 375,
+      "cssHeight": 768,
+      "scrollHeight": 768,
+      "visibleContent": 704,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 390,
+      "height": 844,
+      "zoom": 1,
+      "cssWidth": 390,
+      "cssHeight": 844,
+      "scrollHeight": 2120,
+      "visibleContent": 780,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "doingoai-390x844.jpg"
+    },
+    {
+      "route": "truyenthong",
+      "width": 390,
+      "height": 844,
+      "zoom": 1,
+      "cssWidth": 390,
+      "cssHeight": 844,
+      "scrollHeight": 3990,
+      "visibleContent": 780,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "truyenthong-390x844.jpg"
+    },
+    {
+      "route": "anpham",
+      "width": 390,
+      "height": 844,
+      "zoom": 1,
+      "cssWidth": 390,
+      "cssHeight": 844,
+      "scrollHeight": 2806,
+      "visibleContent": 780,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "anpham-390x844.jpg"
+    },
+    {
+      "route": "hocbong",
+      "width": 390,
+      "height": 844,
+      "zoom": 1,
+      "cssWidth": 390,
+      "cssHeight": 844,
+      "scrollHeight": 2704,
+      "visibleContent": 780,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "hocbong-390x844.jpg"
+    },
+    {
+      "route": "baocao",
+      "width": 390,
+      "height": 844,
+      "zoom": 1,
+      "cssWidth": 390,
+      "cssHeight": 844,
+      "scrollHeight": 844,
+      "visibleContent": 780,
+      "overflow": 0,
+      "internal": [
+        "div.performance-tabs-v6"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "baocao-390x844.jpg"
+    },
+    {
+      "route": "phoihop",
+      "width": 390,
+      "height": 844,
+      "zoom": 1,
+      "cssWidth": 390,
+      "cssHeight": 844,
+      "scrollHeight": 3122,
+      "visibleContent": 780,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 1485,
+      "boardWidth": 1886,
+      "calendarClient": 362,
+      "firstTaskTop": 1575,
+      "shot": "phoihop-390x844.jpg"
+    },
+    {
+      "route": "tailieu",
+      "width": 390,
+      "height": 844,
+      "zoom": 1,
+      "cssWidth": 390,
+      "cssHeight": 844,
+      "scrollHeight": 1467,
+      "visibleContent": 780,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "tailieu-390x844.jpg"
+    },
+    {
+      "route": "taikhoan",
+      "width": 390,
+      "height": 844,
+      "zoom": 1,
+      "cssWidth": 390,
+      "cssHeight": 844,
+      "scrollHeight": 844,
+      "visibleContent": 780,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "taikhoan-390x844.jpg"
+    },
+    {
+      "route": "doingoai",
+      "width": 430,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 430,
+      "cssHeight": 900,
+      "scrollHeight": 2033,
+      "visibleContent": 836,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 430,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 430,
+      "cssHeight": 900,
+      "scrollHeight": 3912,
+      "visibleContent": 836,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 430,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 430,
+      "cssHeight": 900,
+      "scrollHeight": 2806,
+      "visibleContent": 836,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 430,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 430,
+      "cssHeight": 900,
+      "scrollHeight": 2704,
+      "visibleContent": 836,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 430,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 430,
+      "cssHeight": 900,
+      "scrollHeight": 900,
+      "visibleContent": 836,
+      "overflow": 0,
+      "internal": [
+        "div.performance-tabs-v6"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 430,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 430,
+      "cssHeight": 900,
+      "scrollHeight": 3103,
+      "visibleContent": 836,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 1466,
+      "boardWidth": 1926,
+      "calendarClient": 402,
+      "firstTaskTop": 1556,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 430,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 430,
+      "cssHeight": 900,
+      "scrollHeight": 1266,
+      "visibleContent": 836,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 430,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 430,
+      "cssHeight": 900,
+      "scrollHeight": 900,
+      "visibleContent": 836,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 768,
+      "height": 1024,
+      "zoom": 1,
+      "cssWidth": 768,
+      "cssHeight": 1024,
+      "scrollHeight": 1771,
+      "visibleContent": 960,
+      "overflow": 0,
+      "internal": [
+        "div.dash-panel-body"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "doingoai-768x1024.jpg"
+    },
+    {
+      "route": "truyenthong",
+      "width": 768,
+      "height": 1024,
+      "zoom": 1,
+      "cssWidth": 768,
+      "cssHeight": 1024,
+      "scrollHeight": 3716,
+      "visibleContent": 960,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "truyenthong-768x1024.jpg"
+    },
+    {
+      "route": "anpham",
+      "width": 768,
+      "height": 1024,
+      "zoom": 1,
+      "cssWidth": 768,
+      "cssHeight": 1024,
+      "scrollHeight": 2850,
+      "visibleContent": 960,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "anpham-768x1024.jpg"
+    },
+    {
+      "route": "hocbong",
+      "width": 768,
+      "height": 1024,
+      "zoom": 1,
+      "cssWidth": 768,
+      "cssHeight": 1024,
+      "scrollHeight": 2452,
+      "visibleContent": 960,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "hocbong-768x1024.jpg"
+    },
+    {
+      "route": "baocao",
+      "width": 768,
+      "height": 1024,
+      "zoom": 1,
+      "cssWidth": 768,
+      "cssHeight": 1024,
+      "scrollHeight": 1024,
+      "visibleContent": 960,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "baocao-768x1024.jpg"
+    },
+    {
+      "route": "phoihop",
+      "width": 768,
+      "height": 1024,
+      "zoom": 1,
+      "cssWidth": 768,
+      "cssHeight": 1024,
+      "scrollHeight": 2627,
+      "visibleContent": 960,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 1106,
+      "boardWidth": 2264,
+      "calendarClient": 740,
+      "firstTaskTop": 1196,
+      "shot": "phoihop-768x1024.jpg"
+    },
+    {
+      "route": "tailieu",
+      "width": 768,
+      "height": 1024,
+      "zoom": 1,
+      "cssWidth": 768,
+      "cssHeight": 1024,
+      "scrollHeight": 1261,
+      "visibleContent": 960,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "tailieu-768x1024.jpg"
+    },
+    {
+      "route": "taikhoan",
+      "width": 768,
+      "height": 1024,
+      "zoom": 1,
+      "cssWidth": 768,
+      "cssHeight": 1024,
+      "scrollHeight": 1024,
+      "visibleContent": 960,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "taikhoan-768x1024.jpg"
+    },
+    {
+      "route": "doingoai",
+      "width": 820,
+      "height": 1180,
+      "zoom": 1,
+      "cssWidth": 820,
+      "cssHeight": 1180,
+      "scrollHeight": 1771,
+      "visibleContent": 1116,
+      "overflow": 0,
+      "internal": [
+        "div.dash-panel-body"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 820,
+      "height": 1180,
+      "zoom": 1,
+      "cssWidth": 820,
+      "cssHeight": 1180,
+      "scrollHeight": 3716,
+      "visibleContent": 1116,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 820,
+      "height": 1180,
+      "zoom": 1,
+      "cssWidth": 820,
+      "cssHeight": 1180,
+      "scrollHeight": 2850,
+      "visibleContent": 1116,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 820,
+      "height": 1180,
+      "zoom": 1,
+      "cssWidth": 820,
+      "cssHeight": 1180,
+      "scrollHeight": 2452,
+      "visibleContent": 1116,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 820,
+      "height": 1180,
+      "zoom": 1,
+      "cssWidth": 820,
+      "cssHeight": 1180,
+      "scrollHeight": 1180,
+      "visibleContent": 1116,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 820,
+      "height": 1180,
+      "zoom": 1,
+      "cssWidth": 820,
+      "cssHeight": 1180,
+      "scrollHeight": 2627,
+      "visibleContent": 1116,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 1106,
+      "boardWidth": 2316,
+      "calendarClient": 792,
+      "firstTaskTop": 1196,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 820,
+      "height": 1180,
+      "zoom": 1,
+      "cssWidth": 820,
+      "cssHeight": 1180,
+      "scrollHeight": 1261,
+      "visibleContent": 1116,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 820,
+      "height": 1180,
+      "zoom": 1,
+      "cssWidth": 820,
+      "cssHeight": 1180,
+      "scrollHeight": 1180,
+      "visibleContent": 1116,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 844,
+      "height": 390,
+      "zoom": 1,
+      "cssWidth": 844,
+      "cssHeight": 390,
+      "scrollHeight": 1135,
+      "visibleContent": 314,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 844,
+      "height": 390,
+      "zoom": 1,
+      "cssWidth": 844,
+      "cssHeight": 390,
+      "scrollHeight": 3230,
+      "visibleContent": 314,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 844,
+      "height": 390,
+      "zoom": 1,
+      "cssWidth": 844,
+      "cssHeight": 390,
+      "scrollHeight": 2597,
+      "visibleContent": 314,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 844,
+      "height": 390,
+      "zoom": 1,
+      "cssWidth": 844,
+      "cssHeight": 390,
+      "scrollHeight": 2279,
+      "visibleContent": 314,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 844,
+      "height": 390,
+      "zoom": 1,
+      "cssWidth": 844,
+      "cssHeight": 390,
+      "scrollHeight": 704,
+      "visibleContent": 314,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 844,
+      "height": 390,
+      "zoom": 1,
+      "cssWidth": 844,
+      "cssHeight": 390,
+      "scrollHeight": 2379,
+      "visibleContent": 314,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 916,
+      "boardWidth": 1792,
+      "calendarClient": 732,
+      "firstTaskTop": 1004,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 844,
+      "height": 390,
+      "zoom": 1,
+      "cssWidth": 844,
+      "cssHeight": 390,
+      "scrollHeight": 1116,
+      "visibleContent": 314,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 844,
+      "height": 390,
+      "zoom": 1,
+      "cssWidth": 844,
+      "cssHeight": 390,
+      "scrollHeight": 545,
+      "visibleContent": 314,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 1024,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1024,
+      "cssHeight": 768,
+      "scrollHeight": 1083,
+      "visibleContent": 692,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 1024,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1024,
+      "cssHeight": 768,
+      "scrollHeight": 3009,
+      "visibleContent": 692,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 1024,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1024,
+      "cssHeight": 768,
+      "scrollHeight": 2090,
+      "visibleContent": 692,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 1024,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1024,
+      "cssHeight": 768,
+      "scrollHeight": 1794,
+      "visibleContent": 692,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 1024,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1024,
+      "cssHeight": 768,
+      "scrollHeight": 768,
+      "visibleContent": 692,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 1024,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1024,
+      "cssHeight": 768,
+      "scrollHeight": 2133,
+      "visibleContent": 692,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 670,
+      "boardWidth": 1792,
+      "calendarClient": 912,
+      "firstTaskTop": 758,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 1024,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1024,
+      "cssHeight": 768,
+      "scrollHeight": 1116,
+      "visibleContent": 692,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 1024,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1024,
+      "cssHeight": 768,
+      "scrollHeight": 768,
+      "visibleContent": 692,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 1280,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 1280,
+      "cssHeight": 700,
+      "scrollHeight": 966,
+      "visibleContent": 624,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "doingoai-1280x700.jpg"
+    },
+    {
+      "route": "truyenthong",
+      "width": 1280,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 1280,
+      "cssHeight": 700,
+      "scrollHeight": 2610,
+      "visibleContent": 624,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "truyenthong-1280x700.jpg"
+    },
+    {
+      "route": "anpham",
+      "width": 1280,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 1280,
+      "cssHeight": 700,
+      "scrollHeight": 2070,
+      "visibleContent": 624,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "anpham-1280x700.jpg"
+    },
+    {
+      "route": "hocbong",
+      "width": 1280,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 1280,
+      "cssHeight": 700,
+      "scrollHeight": 1794,
+      "visibleContent": 624,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "hocbong-1280x700.jpg"
+    },
+    {
+      "route": "baocao",
+      "width": 1280,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 1280,
+      "cssHeight": 700,
+      "scrollHeight": 700,
+      "visibleContent": 624,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "baocao-1280x700.jpg"
+    },
+    {
+      "route": "phoihop",
+      "width": 1280,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 1280,
+      "cssHeight": 700,
+      "scrollHeight": 2133,
+      "visibleContent": 624,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 670,
+      "boardWidth": 1792,
+      "calendarClient": 1168,
+      "firstTaskTop": 758,
+      "shot": "phoihop-1280x700.jpg"
+    },
+    {
+      "route": "tailieu",
+      "width": 1280,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 1280,
+      "cssHeight": 700,
+      "scrollHeight": 1056,
+      "visibleContent": 624,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "tailieu-1280x700.jpg"
+    },
+    {
+      "route": "taikhoan",
+      "width": 1280,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 1280,
+      "cssHeight": 700,
+      "scrollHeight": 700,
+      "visibleContent": 624,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "taikhoan-1280x700.jpg"
+    },
+    {
+      "route": "doingoai",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1366,
+      "cssHeight": 768,
+      "scrollHeight": 966,
+      "visibleContent": 692,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "doingoai-1366x768.jpg"
+    },
+    {
+      "route": "truyenthong",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1366,
+      "cssHeight": 768,
+      "scrollHeight": 2577,
+      "visibleContent": 692,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "truyenthong-1366x768.jpg"
+    },
+    {
+      "route": "anpham",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1366,
+      "cssHeight": 768,
+      "scrollHeight": 2070,
+      "visibleContent": 692,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "anpham-1366x768.jpg"
+    },
+    {
+      "route": "hocbong",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1366,
+      "cssHeight": 768,
+      "scrollHeight": 1794,
+      "visibleContent": 692,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "hocbong-1366x768.jpg"
+    },
+    {
+      "route": "baocao",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1366,
+      "cssHeight": 768,
+      "scrollHeight": 768,
+      "visibleContent": 692,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "baocao-1366x768.jpg"
+    },
+    {
+      "route": "phoihop",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1366,
+      "cssHeight": 768,
+      "scrollHeight": 2133,
+      "visibleContent": 692,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 670,
+      "boardWidth": 1792,
+      "calendarClient": 1254,
+      "firstTaskTop": 758,
+      "shot": "phoihop-1366x768.jpg"
+    },
+    {
+      "route": "tailieu",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1366,
+      "cssHeight": 768,
+      "scrollHeight": 1056,
+      "visibleContent": 692,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "tailieu-1366x768.jpg"
+    },
+    {
+      "route": "taikhoan",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1366,
+      "cssHeight": 768,
+      "scrollHeight": 768,
+      "visibleContent": 692,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "taikhoan-1366x768.jpg"
+    },
+    {
+      "route": "doingoai",
+      "width": 1440,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "scrollHeight": 966,
+      "visibleContent": 824,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "doingoai-1440x900.jpg"
+    },
+    {
+      "route": "truyenthong",
+      "width": 1440,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "scrollHeight": 2589,
+      "visibleContent": 824,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "truyenthong-1440x900.jpg"
+    },
+    {
+      "route": "anpham",
+      "width": 1440,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "scrollHeight": 2070,
+      "visibleContent": 824,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "anpham-1440x900.jpg"
+    },
+    {
+      "route": "hocbong",
+      "width": 1440,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "scrollHeight": 1794,
+      "visibleContent": 824,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "hocbong-1440x900.jpg"
+    },
+    {
+      "route": "baocao",
+      "width": 1440,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "scrollHeight": 900,
+      "visibleContent": 824,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "baocao-1440x900.jpg"
+    },
+    {
+      "route": "phoihop",
+      "width": 1440,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "scrollHeight": 2133,
+      "visibleContent": 824,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 670,
+      "boardWidth": 1792,
+      "calendarClient": 1328,
+      "firstTaskTop": 758,
+      "shot": "phoihop-1440x900.jpg"
+    },
+    {
+      "route": "tailieu",
+      "width": 1440,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "scrollHeight": 1056,
+      "visibleContent": 824,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "tailieu-1440x900.jpg"
+    },
+    {
+      "route": "taikhoan",
+      "width": 1440,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "scrollHeight": 900,
+      "visibleContent": 824,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "taikhoan-1440x900.jpg"
+    },
+    {
+      "route": "doingoai",
+      "width": 1536,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1536,
+      "cssHeight": 900,
+      "scrollHeight": 951,
+      "visibleContent": 824,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 1536,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1536,
+      "cssHeight": 900,
+      "scrollHeight": 2605,
+      "visibleContent": 824,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 1536,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1536,
+      "cssHeight": 900,
+      "scrollHeight": 2070,
+      "visibleContent": 824,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 1536,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1536,
+      "cssHeight": 900,
+      "scrollHeight": 1794,
+      "visibleContent": 824,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 1536,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1536,
+      "cssHeight": 900,
+      "scrollHeight": 900,
+      "visibleContent": 824,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 1536,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1536,
+      "cssHeight": 900,
+      "scrollHeight": 2133,
+      "visibleContent": 824,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 670,
+      "boardWidth": 1792,
+      "calendarClient": 1424,
+      "firstTaskTop": 758,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 1536,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1536,
+      "cssHeight": 900,
+      "scrollHeight": 1056,
+      "visibleContent": 824,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 1536,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1536,
+      "cssHeight": 900,
+      "scrollHeight": 900,
+      "visibleContent": 824,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 1920,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 1920,
+      "cssHeight": 1080,
+      "scrollHeight": 1080,
+      "visibleContent": 1004,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "doingoai-1920x1080.jpg"
+    },
+    {
+      "route": "truyenthong",
+      "width": 1920,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 1920,
+      "cssHeight": 1080,
+      "scrollHeight": 2633,
+      "visibleContent": 1004,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "truyenthong-1920x1080.jpg"
+    },
+    {
+      "route": "anpham",
+      "width": 1920,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 1920,
+      "cssHeight": 1080,
+      "scrollHeight": 2070,
+      "visibleContent": 1004,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "anpham-1920x1080.jpg"
+    },
+    {
+      "route": "hocbong",
+      "width": 1920,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 1920,
+      "cssHeight": 1080,
+      "scrollHeight": 1794,
+      "visibleContent": 1004,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "hocbong-1920x1080.jpg"
+    },
+    {
+      "route": "baocao",
+      "width": 1920,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 1920,
+      "cssHeight": 1080,
+      "scrollHeight": 1080,
+      "visibleContent": 1004,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "baocao-1920x1080.jpg"
+    },
+    {
+      "route": "phoihop",
+      "width": 1920,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 1920,
+      "cssHeight": 1080,
+      "scrollHeight": 2133,
+      "visibleContent": 1004,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 670,
+      "boardWidth": 1808,
+      "calendarClient": 1808,
+      "firstTaskTop": 758,
+      "shot": "phoihop-1920x1080.jpg"
+    },
+    {
+      "route": "tailieu",
+      "width": 1920,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 1920,
+      "cssHeight": 1080,
+      "scrollHeight": 1080,
+      "visibleContent": 1004,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "tailieu-1920x1080.jpg"
+    },
+    {
+      "route": "taikhoan",
+      "width": 1920,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 1920,
+      "cssHeight": 1080,
+      "scrollHeight": 1080,
+      "visibleContent": 1004,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "taikhoan-1920x1080.jpg"
+    },
+    {
+      "route": "doingoai",
+      "width": 2560,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 2560,
+      "cssHeight": 1080,
+      "scrollHeight": 1080,
+      "visibleContent": 1004,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 2560,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 2560,
+      "cssHeight": 1080,
+      "scrollHeight": 2633,
+      "visibleContent": 1004,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 2560,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 2560,
+      "cssHeight": 1080,
+      "scrollHeight": 2070,
+      "visibleContent": 1004,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 2560,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 2560,
+      "cssHeight": 1080,
+      "scrollHeight": 1794,
+      "visibleContent": 1004,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 2560,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 2560,
+      "cssHeight": 1080,
+      "scrollHeight": 1080,
+      "visibleContent": 1004,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 2560,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 2560,
+      "cssHeight": 1080,
+      "scrollHeight": 2043,
+      "visibleContent": 1004,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 670,
+      "boardWidth": 2448,
+      "calendarClient": 2448,
+      "firstTaskTop": 758,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 2560,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 2560,
+      "cssHeight": 1080,
+      "scrollHeight": 1080,
+      "visibleContent": 1004,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 2560,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 2560,
+      "cssHeight": 1080,
+      "scrollHeight": 1080,
+      "visibleContent": 1004,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.25,
+      "cssWidth": 1093,
+      "cssHeight": 614,
+      "scrollHeight": 1052,
+      "visibleContent": 538,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.25,
+      "cssWidth": 1093,
+      "cssHeight": 614,
+      "scrollHeight": 3004,
+      "visibleContent": 538,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.25,
+      "cssWidth": 1093,
+      "cssHeight": 614,
+      "scrollHeight": 2066,
+      "visibleContent": 538,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.25,
+      "cssWidth": 1093,
+      "cssHeight": 614,
+      "scrollHeight": 1791,
+      "visibleContent": 538,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.25,
+      "cssWidth": 1093,
+      "cssHeight": 614,
+      "scrollHeight": 614,
+      "visibleContent": 538,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.25,
+      "cssWidth": 1093,
+      "cssHeight": 614,
+      "scrollHeight": 2128,
+      "visibleContent": 538,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 669,
+      "boardWidth": 1792,
+      "calendarClient": 981,
+      "firstTaskTop": 757,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.25,
+      "cssWidth": 1093,
+      "cssHeight": 614,
+      "scrollHeight": 1112,
+      "visibleContent": 538,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.25,
+      "cssWidth": 1093,
+      "cssHeight": 614,
+      "scrollHeight": 614,
+      "visibleContent": 538,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.5,
+      "cssWidth": 911,
+      "cssHeight": 512,
+      "scrollHeight": 1083,
+      "visibleContent": 436,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.5,
+      "cssWidth": 911,
+      "cssHeight": 512,
+      "scrollHeight": 3189,
+      "visibleContent": 436,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.5,
+      "cssWidth": 911,
+      "cssHeight": 512,
+      "scrollHeight": 2577,
+      "visibleContent": 436,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.5,
+      "cssWidth": 911,
+      "cssHeight": 512,
+      "scrollHeight": 2273,
+      "visibleContent": 436,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.5,
+      "cssWidth": 911,
+      "cssHeight": 512,
+      "scrollHeight": 599,
+      "visibleContent": 436,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.5,
+      "cssWidth": 911,
+      "cssHeight": 512,
+      "scrollHeight": 2369,
+      "visibleContent": 436,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 913,
+      "boardWidth": 1792,
+      "calendarClient": 799,
+      "firstTaskTop": 1000,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.5,
+      "cssWidth": 911,
+      "cssHeight": 512,
+      "scrollHeight": 1110,
+      "visibleContent": 436,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.5,
+      "cssWidth": 911,
+      "cssHeight": 512,
+      "scrollHeight": 543,
+      "visibleContent": 436,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 1366,
+      "height": 768,
+      "zoom": 2,
+      "cssWidth": 683,
+      "cssHeight": 384,
+      "scrollHeight": 1770,
+      "visibleContent": 320,
+      "overflow": 0,
+      "internal": [
+        "div.dash-panel-body"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 1366,
+      "height": 768,
+      "zoom": 2,
+      "cssWidth": 683,
+      "cssHeight": 384,
+      "scrollHeight": 3695,
+      "visibleContent": 320,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 1366,
+      "height": 768,
+      "zoom": 2,
+      "cssWidth": 683,
+      "cssHeight": 384,
+      "scrollHeight": 2867,
+      "visibleContent": 320,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 1366,
+      "height": 768,
+      "zoom": 2,
+      "cssWidth": 683,
+      "cssHeight": 384,
+      "scrollHeight": 2451,
+      "visibleContent": 320,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 1366,
+      "height": 768,
+      "zoom": 2,
+      "cssWidth": 683,
+      "cssHeight": 384,
+      "scrollHeight": 751,
+      "visibleContent": 320,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 1366,
+      "height": 768,
+      "zoom": 2,
+      "cssWidth": 683,
+      "cssHeight": 384,
+      "scrollHeight": 2646,
+      "visibleContent": 320,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 1106,
+      "boardWidth": 2179,
+      "calendarClient": 655,
+      "firstTaskTop": 1196,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 1366,
+      "height": 768,
+      "zoom": 2,
+      "cssWidth": 683,
+      "cssHeight": 384,
+      "scrollHeight": 1233,
+      "visibleContent": 320,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 1366,
+      "height": 768,
+      "zoom": 2,
+      "cssWidth": 683,
+      "cssHeight": 384,
+      "scrollHeight": 581,
+      "visibleContent": 320,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    }
+  ],
+  "interaction": [
+    {
+      "check": "drawerFocusInside",
+      "pass": false
+    },
+    {
+      "check": "marketingMobileDisclosure",
+      "pass": true
+    },
+    {
+      "check": "mobileDisclosurePreservesDesktopRail",
+      "pass": false
+    },
+    {
+      "check": "drawerTrapsTab",
+      "pass": false
+    },
+    {
+      "check": "drawerRestoresFocus",
+      "pass": false
+    },
+    {
+      "check": "namedTaskDialog",
+      "pass": false
+    },
+    {
+      "check": "dialogTrapsTab",
+      "pass": true
+    },
+    {
+      "check": "dialogRestoresFocus",
+      "pass": true
+    },
+    {
+      "check": "rapidNavigationShowsMedia",
+      "pass": false
+    }
+  ],
+  "accessibility": [
+    {
+      "route": "doingoai",
+      "width": 390,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cos-header-profile > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(1) > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #686864, background color: #e8bcae, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".cos-companion > small"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.87 (foreground color: #695953, background color: #e8bcae, font size: 4.1pt (5.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > .active[aria-label=\"Đối ngoại\"][aria-current=\"page\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[onclick=\"go('truyenthong')\"][aria-label=\"Truyền thông\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[aria-label=\"Công việc\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[aria-label=\"Tài liệu\"][onclick=\"go('tailieu')\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[aria-label=\"Mở thêm chức năng\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "truyenthong",
+      "width": 390,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cos-header-profile > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[aria-label=\"Đối ngoại\"][onclick=\"go('doingoai')\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > .active[onclick=\"go('truyenthong')\"][aria-label=\"Truyền thông\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[aria-label=\"Công việc\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[aria-label=\"Tài liệu\"][onclick=\"go('tailieu')\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[aria-label=\"Mở thêm chức năng\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cw-data-panel.dash-panel:nth-child(6) > .tbl-wrap.cw-table-scroll"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            },
+            {
+              "target": [
+                ".cw-data-panel.dash-panel:nth-child(7) > .tbl-wrap.cw-table-scroll"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "anpham",
+      "width": 390,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cos-header-profile > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[aria-label=\"Đối ngoại\"][onclick=\"go('doingoai')\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[onclick=\"go('truyenthong')\"][aria-label=\"Truyền thông\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[aria-label=\"Công việc\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[aria-label=\"Tài liệu\"][onclick=\"go('tailieu')\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[aria-label=\"Mở thêm chức năng\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".mini-bars"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            },
+            {
+              "target": [
+                ".compact-table.cw-data-panel.dash-panel:nth-child(5) > .tbl-wrap.cw-table-scroll"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            },
+            {
+              "target": [
+                ".compact-table.cw-data-panel.dash-panel:nth-child(6) > .tbl-wrap.cw-table-scroll"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "hocbong",
+      "width": 390,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cos-header-profile > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[aria-label=\"Đối ngoại\"][onclick=\"go('doingoai')\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[onclick=\"go('truyenthong')\"][aria-label=\"Truyền thông\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[aria-label=\"Công việc\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[aria-label=\"Tài liệu\"][onclick=\"go('tailieu')\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[aria-label=\"Mở thêm chức năng\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cw-tier-panel > .tbl-wrap.cw-table-scroll"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            },
+            {
+              "target": [
+                ".cw-data-panel > .tbl-wrap.cw-table-scroll"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "baocao",
+      "width": 390,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cos-header-profile > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.28 (foreground color: #98a2b3, background color: #f1f1f1, font size: 7.9pt (10.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".desc"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #667085, background color: #f1f1f1, font size: 9.4pt (12.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div > b"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.57 (foreground color: #98a2b3, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".empty > div > small"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.57 (foreground color: #98a2b3, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[aria-label=\"Đối ngoại\"][onclick=\"go('doingoai')\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[onclick=\"go('truyenthong')\"][aria-label=\"Truyền thông\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[aria-label=\"Công việc\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[aria-label=\"Tài liệu\"][onclick=\"go('tailieu')\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[aria-label=\"Mở thêm chức năng\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "phoihop",
+      "width": 390,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cos-header-profile > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div[data-date=\"2026-11-02\"] > .week-add"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #8a775c, background color: #f7f2e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div[data-date=\"2026-11-03\"] > .week-add"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #8a775c, background color: #f7f2e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".today > .week-add"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #8a775c, background color: #f7f2e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div[data-date=\"2026-11-05\"] > .week-add"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #8a775c, background color: #f7f2e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div[data-date=\"2026-11-06\"] > .week-add"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #8a775c, background color: #f7f2e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div[data-date=\"2026-11-07\"] > .week-add"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #8a775c, background color: #f7f2e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div[data-date=\"2026-11-08\"] > .week-add"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #8a775c, background color: #f7f2e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[aria-label=\"Đối ngoại\"][onclick=\"go('doingoai')\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[onclick=\"go('truyenthong')\"][aria-label=\"Truyền thông\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[aria-label=\"Công việc\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[aria-label=\"Tài liệu\"][onclick=\"go('tailieu')\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[aria-label=\"Mở thêm chức năng\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "tailieu",
+      "width": 390,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cos-header-profile > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.28 (foreground color: #98a2b3, background color: #f1f1f1, font size: 7.9pt (10.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".desc"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #667085, background color: #f1f1f1, font size: 9.4pt (12.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[aria-label=\"Đối ngoại\"][onclick=\"go('doingoai')\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[onclick=\"go('truyenthong')\"][aria-label=\"Truyền thông\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[aria-label=\"Công việc\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > .active[aria-label=\"Tài liệu\"][onclick=\"go('tailieu')\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[aria-label=\"Mở thêm chức năng\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "taikhoan",
+      "width": 390,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cos-header-profile > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.28 (foreground color: #98a2b3, background color: #f1f1f1, font size: 7.9pt (10.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "th:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.07 (foreground color: #737b8c, background color: #fbfaf9, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "th:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.14 (foreground color: #737b8c, background color: #fcfcfd, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "th:nth-child(3)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.14 (foreground color: #737b8c, background color: #fcfcfd, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[aria-label=\"Đối ngoại\"][onclick=\"go('doingoai')\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[onclick=\"go('truyenthong')\"][aria-label=\"Truyền thông\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[aria-label=\"Công việc\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mobile-bottom-nav > button[aria-label=\"Tài liệu\"][onclick=\"go('tailieu')\"][aria-current=\"false\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[aria-label=\"Mở thêm chức năng\"] > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #7b8492, background color: #ffffff, font size: 7.1pt (9.5px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".tbl-wrap"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "doingoai",
+      "width": 1366,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".me > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".cos-header-profile > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(1) > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #686864, background color: #e8bcae, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".cos-companion > small"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.87 (foreground color: #695953, background color: #e8bcae, font size: 4.5pt (6px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "truyenthong",
+      "width": 1366,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".me > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".cos-header-profile > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "anpham",
+      "width": 1366,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".me > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".cos-header-profile > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".mini-bars"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            },
+            {
+              "target": [
+                ".compact-table.cw-data-panel.dash-panel:nth-child(5) > .tbl-wrap.cw-table-scroll"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "hocbong",
+      "width": 1366,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".me > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".cos-header-profile > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cw-data-panel > .tbl-wrap.cw-table-scroll"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "baocao",
+      "width": 1366,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".me > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".cos-header-profile > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.28 (foreground color: #98a2b3, background color: #f1f1f1, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".desc"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #667085, background color: #f1f1f1, font size: 10.1pt (13.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div > b"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.57 (foreground color: #98a2b3, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".empty > div > small"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.57 (foreground color: #98a2b3, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "phoihop",
+      "width": 1366,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".me > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".cos-header-profile > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div[data-date=\"2026-11-02\"] > .week-add"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #8a775c, background color: #f7f2e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div[data-date=\"2026-11-03\"] > .week-add"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #8a775c, background color: #f7f2e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".today > .week-add"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #8a775c, background color: #f7f2e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div[data-date=\"2026-11-05\"] > .week-add"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #8a775c, background color: #f7f2e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div[data-date=\"2026-11-06\"] > .week-add"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #8a775c, background color: #f7f2e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div[data-date=\"2026-11-07\"] > .week-add"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #8a775c, background color: #f7f2e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div[data-date=\"2026-11-08\"] > .week-add"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.86 (foreground color: #8a775c, background color: #f7f2e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "tailieu",
+      "width": 1366,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".me > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".cos-header-profile > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.28 (foreground color: #98a2b3, background color: #f1f1f1, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".desc"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #667085, background color: #f1f1f1, font size: 10.1pt (13.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "taikhoan",
+      "width": 1366,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".me > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".cos-header-profile > .avatar"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #e11b22, background color: #fcebe9, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.28 (foreground color: #98a2b3, background color: #f1f1f1, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "th:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.14 (foreground color: #737b8c, background color: #fcfcfd, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "th:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.14 (foreground color: #737b8c, background color: #fcfcfd, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "th:nth-child(3)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.14 (foreground color: #737b8c, background color: #fcfcfd, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "th:nth-child(4)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.14 (foreground color: #737b8c, background color: #fcfcfd, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "th:nth-child(5)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.14 (foreground color: #737b8c, background color: #fcfcfd, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "th:nth-child(6)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.14 (foreground color: #737b8c, background color: #fcfcfd, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "thead > tr > .right"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.14 (foreground color: #737b8c, background color: #fcfcfd, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "flows": [
+    {
+      "label": "media course 390",
+      "overflow": 0
+    },
+    {
+      "label": "media reset 390",
+      "overflow": 0
+    },
+    {
+      "label": "inventory course 390",
+      "overflow": 0
+    },
+    {
+      "label": "scholar search 390",
+      "overflow": 0
+    },
+    {
+      "label": "performance So sánh nhân sự 390",
+      "overflow": 0
+    },
+    {
+      "label": "performance Vinh danh 390",
+      "overflow": 0
+    },
+    {
+      "label": "performance Điểm nhân sự 390",
+      "overflow": 0
+    },
+    {
+      "label": "task view Tháng 390",
+      "overflow": 0
+    },
+    {
+      "label": "task view Danh sách 390",
+      "overflow": 0
+    },
+    {
+      "label": "task view Tuần 390",
+      "overflow": 0
+    },
+    {
+      "label": "task week 7 ngày sau 390",
+      "overflow": 0
+    },
+    {
+      "label": "task week 7 ngày trước 390",
+      "overflow": 0
+    },
+    {
+      "label": "task detail 390",
+      "overflow": 0
+    },
+    {
+      "label": "document category 390",
+      "overflow": 0
+    },
+    {
+      "label": "document form 390",
+      "overflow": 0
+    },
+    {
+      "label": "account requests 390",
+      "overflow": 0
+    },
+    {
+      "label": "account directory 390",
+      "overflow": 0
+    },
+    {
+      "label": "notifications 390",
+      "overflow": 0
+    },
+    {
+      "label": "profile 390",
+      "overflow": 0
+    },
+    {
+      "label": "media course 1366",
+      "overflow": 0
+    },
+    {
+      "label": "media reset 1366",
+      "overflow": 0
+    },
+    {
+      "label": "inventory course 1366",
+      "overflow": 0
+    },
+    {
+      "label": "scholar search 1366",
+      "overflow": 0
+    },
+    {
+      "label": "performance So sánh nhân sự 1366",
+      "overflow": 0
+    },
+    {
+      "label": "performance Vinh danh 1366",
+      "overflow": 0
+    },
+    {
+      "label": "performance Điểm nhân sự 1366",
+      "overflow": 0
+    },
+    {
+      "label": "task view Tháng 1366",
+      "overflow": 0
+    },
+    {
+      "label": "task view Danh sách 1366",
+      "overflow": 0
+    },
+    {
+      "label": "task view Tuần 1366",
+      "overflow": 0
+    },
+    {
+      "label": "task week 7 ngày sau 1366",
+      "overflow": 0
+    },
+    {
+      "label": "task week 7 ngày trước 1366",
+      "overflow": 0
+    },
+    {
+      "label": "task detail 1366",
+      "overflow": 0
+    },
+    {
+      "label": "document category 1366",
+      "overflow": 0
+    },
+    {
+      "label": "document form 1366",
+      "overflow": 0
+    },
+    {
+      "label": "account requests 1366",
+      "overflow": 0
+    },
+    {
+      "label": "account directory 1366",
+      "overflow": 0
+    },
+    {
+      "label": "notifications 1366",
+      "overflow": 0
+    },
+    {
+      "label": "profile 1366",
+      "overflow": 0
+    }
+  ],
+  "errors": []
+}

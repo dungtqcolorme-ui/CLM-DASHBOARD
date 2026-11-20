@@ -21,8 +21,8 @@ export function CarouselStrip({ scene, pageId, assets, teamId, campaignId, reque
   const sources = (assets ?? []).filter(asset =>
     referenced.has(asset.id) && asset.team_id === teamId && (!asset.campaign_id || asset.campaign_id === campaignId) &&
     asset.status === "ready" && asset.rights !== "revoked");
-  // Use the authorized metadata to downsample in one decode and keep layout edits from reloading photos.
-  const imageKey = JSON.stringify(sources.map(({ id, width, height, version }) => [id, width, height, version]));
+  // Layout-only changes do not affect the authorized raster identity.
+  const imageKey = JSON.stringify(sources.map(({ id, version }) => [id, version]));
 
   useEffect(() => {
     const node = strip.current;
@@ -41,21 +41,16 @@ export function CarouselStrip({ scene, pageId, assets, teamId, campaignId, reque
     if (!seen) return;
     const abort = new AbortController();
     const cache = images.current;
-    const entries = JSON.parse(imageKey) as [string, number, number, number][];
+    const entries = JSON.parse(imageKey) as [string, number][];
     const load = async () => {
       setImageEpoch(epoch => epoch + 1);
-      // Keep only one original in flight; bitmaps for previews have a 144px maximum edge.
-      for (const [id, width, height] of entries) {
+      // Fetch small, authenticated derivatives in series.
+      for (const [id] of entries) {
         if (abort.signal.aborted) break;
         try {
-          const response = await request(`/api/marketing/creative/file?id=${id}`, { signal: abort.signal });
+          const response = await request(`/api/marketing/creative/file?size=thumbnail&id=${id}`, { signal: abort.signal });
           const blob = await response.blob();
-          const factor = Math.min(1, 144 / Math.max(width, height, 1));
-          const bitmap = await createImageBitmap(blob, {
-            resizeWidth: Math.max(1, Math.round(width * factor)),
-            resizeHeight: Math.max(1, Math.round(height * factor)),
-            resizeQuality: "high",
-          });
+          const bitmap = await createImageBitmap(blob);
           if (abort.signal.aborted) { bitmap.close(); break; }
           cache.set(id, bitmap);
           setImageEpoch(epoch => epoch + 1);

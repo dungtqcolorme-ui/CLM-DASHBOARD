@@ -38,6 +38,19 @@ function clearSession(response: NextResponse) {
 export async function POST(request: Request) {
   try {
     const identity = await getDashboardRequestIdentity(request);
+    const bootstrap = request.headers.get("x-clm-bootstrap") === "1";
+    const requestedRole = request.headers.get("x-clm-active-role");
+    if (bootstrap && identity.profile.roles.length > 1 && requestedRole !== identity.activeRole) {
+      // Wait for an explicit, currently assigned role before issuing any credentials.
+      const response = NextResponse.json({ profile: identity.profile, activeRole: null }, {
+        headers: { "Cache-Control": "private, no-store" },
+      });
+      clearSession(response);
+      return response;
+    }
+    if (!bootstrap && requestedRole && requestedRole !== identity.activeRole) {
+      throw new ApiAuthError("Vai trò không thuộc tài khoản này.", 403);
+    }
     const appLoadId = (request.headers.get("x-clm-app-load") ?? "").trim().slice(0, 120);
     const previousLoadId = (request.headers.get("cookie") ?? "")
       .split(";")
@@ -63,9 +76,10 @@ export async function POST(request: Request) {
       : identity.profile;
     const response = NextResponse.json({
       ok: true,
+      ...(bootstrap ? { profile: sessionProfile } : {}),
       activeRole: identity.activeRole,
       lastSeenAt: lastSeenAt ?? sessionProfile.lastSeenAt ?? null,
-    });
+    }, { headers: { "Cache-Control": "private, no-store" } });
     response.cookies.set(
       DASHBOARD_TOKEN_COOKIE,
       identity.token.slice(0, TOKEN_CHUNK_SIZE),
@@ -93,7 +107,7 @@ export async function POST(request: Request) {
   } catch (error) {
     const status = error instanceof ApiAuthError ? error.status : 500;
     const message = error instanceof Error ? error.message : "Không thể tạo phiên dashboard.";
-    return NextResponse.json({ error: message }, { status });
+    return NextResponse.json({ error: message }, { status, headers: { "Cache-Control": "private, no-store" } });
   }
 }
 

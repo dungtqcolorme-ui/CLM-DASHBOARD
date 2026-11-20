@@ -4518,7 +4518,8 @@ function toast(title,desc,type='success'){
   wrap.appendChild(el);
   setTimeout(()=>{el.classList.add('out');setTimeout(()=>el.remove(),250);},3200);
 }
-let lastFocus=null,searchTimer=null;
+let lastFocus=null,searchTimer=null,dialogSequence=0;
+const dialogTriggers=new WeakMap();
 function modal(html,size=''){
   lastFocus=document.activeElement;
   const bg=document.createElement('div');bg.className='modal-bg';
@@ -4526,14 +4527,20 @@ function modal(html,size=''){
   bg.innerHTML=`<div class="modal ${size}" role="dialog" aria-modal="true" tabindex="-1">${html}</div>`;
   bg.addEventListener('mousedown',e=>{if(e.target===bg)closeModal();});
   let host=$('#modal-root');if(!host){host=document.createElement('div');host.id='modal-root';document.body.appendChild(host);}host.appendChild(bg);
-  bg.querySelector('.modal').focus();enhanceA11y(bg);
+  const dialog=bg.querySelector('.modal'),heading=dialog.querySelector('.modal-h h3,.modal-h h2,h2,h3');
+  if(heading){heading.id=heading.id||'clm-dialog-title-'+(++dialogSequence);dialog.setAttribute('aria-labelledby',heading.id);}
+  else dialog.setAttribute('aria-label','Hộp thoại công việc');
+  dialogTriggers.set(bg,lastFocus);dialog.focus();enhanceA11y(bg);
   return bg;
 }
 function closeModal(layer){
   if(layer?.classList?.contains('modal-bg')){
     const wasVisible=layer.isConnected&&!layer.hidden;
-    layer.remove();
-    if(!wasVisible||document.querySelector('#modal-root .modal-bg:not([hidden])'))return;
+    const opener=dialogTriggers.get(layer);layer.remove();
+    if(!wasVisible)return;
+    if(opener?.isConnected){opener.focus();return;}
+    const remaining=[...document.querySelectorAll('#modal-root .modal-bg:not([hidden]) .modal')].at(-1);
+    if(remaining){remaining.focus();return;}
   }else document.querySelectorAll('#modal-root .modal-bg:not([hidden])').forEach(dialog=>dialog.remove());
   if(lastFocus&&document.contains(lastFocus))lastFocus.focus();lastFocus=null;
 }
@@ -4547,7 +4554,20 @@ function fieldError(id,msg){
 }
 function clearErrors(root=document){root.querySelectorAll('.has-error').forEach(x=>x.classList.remove('has-error'));root.querySelectorAll('[aria-invalid]').forEach(x=>x.removeAttribute('aria-invalid'));}
 function focusFirstError(root=document){const el=root.querySelector('.has-error input,.has-error select,.has-error textarea');if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.focus();}}
-function debounceRender(scope,key,value){ui[scope][key]=value;clearTimeout(searchTimer);searchTimer=setTimeout(render,320);}
+function debounceRender(scope,key,value){
+  ui[scope][key]=value;clearTimeout(searchTimer);
+  const input=document.activeElement,page=route.page;
+  searchTimer=setTimeout(()=>{
+    if(route.page!==page)return;
+    const retain=input instanceof HTMLInputElement&&document.activeElement===input;
+    const start=retain?input.selectionStart:null,end=retain?input.selectionEnd:null;
+    render();
+    if(!retain)return;
+    const replacement=[...document.querySelectorAll('#cos-main input')].find(el=>el.getAttribute('oninput')===input.getAttribute('oninput')&&el.value===input.value);
+    replacement?.focus({preventScroll:true});
+    if(replacement&&start!=null&&end!=null)replacement.setSelectionRange(start,end);
+  },320);
+}
 function notify(text,opts={}){
   DB.notifications.unshift({id:'N'+Date.now()+Math.floor(Math.random()*99),text,t:nowStr(),read:false,type:opts.type||'info',ev:opts.ev||''});
   if(DB.notifications.length>40)DB.notifications.length=40;
@@ -4788,7 +4808,7 @@ function render(preserveContent=false){
     if(outlet)root.querySelector('#clm-marketing-content').replaceWith(outlet);
     legacyNeedsRender=false;
   }
-  marketing?.sync();
+  syncMobileDrawer();marketing?.sync();
   window.__clmPerf=window.__clmPerf||{};window.__clmPerf.lastFullRenderMs=Math.round((performance.now()-renderStarted)*10)/10;
   requestAnimationFrame(()=>{setupTips();enhanceA11y(root);window.CLMCreativeOS?.afterRender(route.page,{sourceState:syncState.badgeState});window.CLMWorkspaces?.afterRender(route.page);marketing?.sync();});
 }
@@ -4805,8 +4825,7 @@ function renderPageInPlace(explicitNavigation=false){
     const active=id===route.page||(id==='hoso'&&route.page==='chitiet');
     btn.classList.toggle('active',active);btn.setAttribute('aria-current',active?'page':'false');
   });
-  document.querySelector('.sidebar')?.classList.toggle('mobile-open',Boolean(ui.mobileNav));
-  document.querySelector('.sidebar-overlay')?.classList.toggle('show',Boolean(ui.mobileNav));
+  syncMobileDrawer();
   window.clmMarketingNavigation?.sync();
   requestAnimationFrame(()=>{setupTips();enhanceA11y(content);window.CLMCreativeOS?.afterRender(route.page,{sourceState:syncState.badgeState});window.CLMWorkspaces?.afterRender(route.page);window.clmMarketingNavigation?.sync();});
   window.__clmPerf=window.__clmPerf||{};window.__clmPerf.lastPageRenderMs=Math.round((performance.now()-started)*10)/10;
@@ -4822,13 +4841,14 @@ function go(page,params){
   route={page,params:params||{}};ui.notifOpen=false;ui.roleOpen=false;ui.mobileNav=false;document.body.style.overflow='';
   window.scrollTo(0,0);
   document.querySelectorAll('.header .popover').forEach(x=>x.remove());
-  if(HEAVY_PAGES.has(page)){
-    // Bước 1: vẽ khung + skeleton ngay (phản hồi tức thì)
-    _pendingHeavy=true;renderPageInPlace(true);
-    // Bước 2: render nội dung thật ở frame kế tiếp (không chặn UI)
-    requestAnimationFrame(()=>requestAnimationFrame(()=>{_pendingHeavy=false;if(route.page===page)renderPageInPlace(true);}));
-  }else{
-    renderPageInPlace(true);
+  const destination=route;
+  _pendingHeavy=HEAVY_PAGES.has(page)&&!renderedHeavyPages.has(page);
+  renderPageInPlace(true);
+  if(_pendingHeavy){
+    requestAnimationFrame(()=>requestAnimationFrame(()=>{
+      if(route!==destination)return;
+      _pendingHeavy=false;renderPageInPlace(true);renderedHeavyPages.add(page);
+    }));
   }
   window.clmMarketingNavigation?.leave(page);
 }
@@ -4838,14 +4858,31 @@ window.clmShowLegacyPage=page=>{
   else renderLegacyNavState();
 };
 window.clmCurrentLegacyPage=()=>route.page;
+let mobileMenuOpener=null;
+function syncMobileDrawer(){
+  const open=Boolean(ui.mobileNav),sidebar=document.querySelector('.sidebar');
+  if(!sidebar)return;
+  sidebar.classList.toggle('mobile-open',open);
+  if(open){sidebar.setAttribute('role','dialog');sidebar.setAttribute('aria-modal','true');}
+  else{sidebar.removeAttribute('role');sidebar.removeAttribute('aria-modal');}
+  document.querySelectorAll('#app > .main,#app > .mobile-bottom-nav').forEach(region=>{region.inert=open;});
+  document.querySelector('.sidebar-overlay')?.classList.toggle('show',open);
+  document.querySelectorAll('[aria-controls="clm-sidebar"]').forEach(button=>button.setAttribute('aria-expanded',String(open)));
+  document.querySelector('.mobile-bottom-nav [aria-controls="clm-sidebar"]')?.classList.toggle('active',open);
+  const control=sidebar.querySelector('.sidebar-head button');
+  if(control){
+    const label=open?'Đóng menu':ui.collapsed?'Mở rộng sidebar':'Thu gọn sidebar';
+    if(control.getAttribute('aria-label')!==label){
+      control.setAttribute('aria-label',label);control.title=label;
+      control.innerHTML=ic(open?'x':ui.collapsed?'chevR':'chevL');
+    }
+  }
+}
 window.clmCloseMobileNav=()=>{
   if(!ui.mobileNav)return;
-  ui.mobileNav=false;document.body.style.overflow='';
-  document.querySelector('.sidebar')?.classList.remove('mobile-open');
-  document.querySelector('.sidebar-overlay')?.classList.remove('show');
-  document.querySelector('.menu-toggle')?.setAttribute('aria-expanded','false');
-  document.querySelector('.mobile-bottom-nav button[aria-label="Mở thêm chức năng"]')?.classList.remove('active');
+  ui.mobileNav=false;document.body.style.overflow='';syncMobileDrawer();window.clmMarketingNavigation?.sync();
 };
+matchMedia('(max-width:820px)').addEventListener('change',event=>{if(!event.matches)window.clmCloseMobileNav();});
 function renderLegacyNavState(){
   document.querySelectorAll('.nav-item:not(.clm-marketing-toggle)').forEach(button=>{
     const id=(button.getAttribute('onclick')||'').match(/go\('([^']+)'/)?.[1];
@@ -4864,8 +4901,21 @@ function toggleNotif(){
   }
 }
 function toggleRole(){ui.roleOpen=!ui.roleOpen;ui.notifOpen=false;render();}
-function toggleSidebar(){ui.collapsed=!ui.collapsed;render(true);}
-function toggleMobileNav(){ui.mobileNav=!ui.mobileNav;document.body.style.overflow=ui.mobileNav?'hidden':'';render(true);}
+function toggleSidebar(){
+  const button=document.querySelector('.sidebar-head button'),retain=document.activeElement===button;
+  ui.collapsed=!ui.collapsed;render(true);
+  if(retain)document.querySelector('.sidebar-head button')?.focus({preventScroll:true});
+}
+function toggleMobileNav(){
+  if(ui.mobileNav){
+    window.clmCloseMobileNav();
+    const opener=mobileMenuOpener?.isConnected?mobileMenuOpener:document.querySelector('.menu-toggle');
+    opener?.focus({preventScroll:true});mobileMenuOpener=null;return;
+  }
+  mobileMenuOpener=document.activeElement;
+  ui.mobileNav=true;document.body.style.overflow='hidden';syncMobileDrawer();window.clmMarketingNavigation?.sync();
+  document.querySelector('.sidebar-head button')?.focus({preventScroll:true});
+}
 function markAllRead(){DB.notifications.forEach(n=>n.read=true);save();document.querySelector('.header .unread')?.remove();ui.notifOpen=false;document.querySelectorAll('.header .popover').forEach(x=>x.remove());}
 function setupTips(){
   $$('.tip').forEach(t=>{
@@ -4907,10 +4957,10 @@ function renderShell(preserveLegacy=false){
   return `
   <div id="app" class="cos-shell">
     <a class="cos-skip" href="#cos-main">Đi đến nội dung chính</a>
-    <button class="sidebar-overlay ${ui.mobileNav?'show':''}" onclick="toggleMobileNav()" aria-label="Đóng menu"></button>
-    <aside class="sidebar ${ui.collapsed?'collapsed':''} ${ui.mobileNav?'mobile-open':''}">
+    <button tabindex="-1" class="sidebar-overlay ${ui.mobileNav?'show':''}" onclick="toggleMobileNav()" aria-label="Đóng menu"></button>
+    <aside id="clm-sidebar" aria-label="Điều hướng" class="sidebar ${ui.collapsed?'collapsed':''} ${ui.mobileNav?'mobile-open':''}">
       <div class="sidebar-head">${logoMark()}<div class="name">ColorME<small>PR Sponsorship</small></div>
-        <button class="icon-btn" style="margin-left:auto" onclick="${ui.mobileNav?'toggleMobileNav()':'toggleSidebar()'}" title="${ui.mobileNav?'Đóng menu':ui.collapsed?'Mở rộng':'Thu gọn'}" aria-label="${ui.mobileNav?'Đóng menu':ui.collapsed?'Mở rộng sidebar':'Thu gọn sidebar'}">${ic(ui.mobileNav?'x':ui.collapsed?'chevR':'chevL')}</button></div>
+        <button class="icon-btn" style="margin-left:auto" onclick="ui.mobileNav?toggleMobileNav():toggleSidebar()" title="${ui.mobileNav?'Đóng menu':ui.collapsed?'Mở rộng':'Thu gọn'}" aria-label="${ui.mobileNav?'Đóng menu':ui.collapsed?'Mở rộng sidebar':'Thu gọn sidebar'}">${ic(ui.mobileNav?'x':ui.collapsed?'chevR':'chevL')}</button></div>
       <nav class="nav" aria-label="Điều hướng chính">${navHtml}</nav>
       <div class="sidebar-foot">
         <button class="me profile-trigger" onclick="openPersonalProfile()" title="Mở hồ sơ cá nhân">${sessionAvatarMarkup()}<span class="info"><span class="nm">${esc(session.ten)}</span><span class="rl">${roleLabel(session.role)}</span></span>${ic('chevR')}</button>
@@ -4919,7 +4969,7 @@ function renderShell(preserveLegacy=false){
     </aside>
     <div class="main ${ui.collapsed?'wide':''}">
       <header class="header">
-        <button class="icon-btn menu-toggle" onclick="toggleMobileNav()" aria-label="Mở menu">${ic('menu')}</button>
+        <button class="icon-btn menu-toggle" onclick="toggleMobileNav()" aria-expanded="${Boolean(ui.mobileNav)}" aria-controls="clm-sidebar" aria-label="Mở menu">${ic('menu')}</button>
         <button class="cos-wordmark" onclick="go('doingoai')" aria-label="ColorME — Tổng quan">${logoMark()}<span>ColorME<small>CREATIVE OS</small></span></button>
         <nav class="cos-top-nav" aria-label="Không gian làm việc"><button data-page="doingoai" onclick="go('doingoai')">Tổng quan</button>${session.role!=='Viewer'?`<button data-page="phoihop" onclick="go('phoihop')">Công việc</button>`:''}<button data-page="baocao" onclick="go('baocao')">Hiệu suất</button><button data-page="tailieu" onclick="go('tailieu')">Tài liệu</button></nav>
         <div class="search global-search">${ic('search')}<input aria-label="Tìm kiếm toàn cục" placeholder="Tìm sự kiện, mã, đối tác..." value="${esc(ui.globalQuery||'')}" oninput="ui.globalQuery=this.value;if(!this.value.trim())clearGlobalEventCode()" onkeyup="if(event.key==='Enter')globalSearch(this.value)">${ui.globalQuery?`<button class="search-clear" onclick="clearGlobalEventCode()" aria-label="Xóa mã sự kiện">${ic('x')}</button>`:''}</div>
@@ -4934,7 +4984,7 @@ function renderShell(preserveLegacy=false){
     </div>
     <nav class="mobile-bottom-nav" aria-label="Điều hướng nhanh">
       ${mobileBottomNav}
-      <button class="${ui.mobileNav?'active':''}" onclick="toggleMobileNav()" aria-label="Mở thêm chức năng">${ic('menu')}<span>Thêm</span></button>
+      <button class="${ui.mobileNav?'active':''}" onclick="toggleMobileNav()" aria-expanded="${Boolean(ui.mobileNav)}" aria-controls="clm-sidebar" aria-label="Mở thêm chức năng">${ic('menu')}<span>Thêm</span></button>
     </nav>
   </div>`;
 }
@@ -4962,6 +5012,7 @@ async function saveChangedPassword(){const currentPassword=$('#pw-current')?.val
 // Trang nặng (nhiều biểu đồ/bảng lớn): lần đầu vào hiện skeleton ngay để UI không bị "đơ",
 // rồi render nội dung thật ở frame kế tiếp.
 const HEAVY_PAGES=new Set(['doingoai','hoso','hocbong','baocao']);
+const renderedHeavyPages=new Set();
 let _pendingHeavy=false;
 function renderPageContent(){
   const fn=PAGES[route.page];
@@ -9304,24 +9355,30 @@ function scheduleBackgroundSheetSync({delay=700,showOverlay=false}={}){
   },Math.max(0,Number(delay)||0));
 }
 function enhanceA11y(root=document){
+  root.querySelectorAll('.tbl-wrap,.mini-bars,.heatmap-table-scroll').forEach(region=>{
+    region.tabIndex=0;
+    const title=region.closest('.dash-panel,.card')?.querySelector('h3')?.textContent.trim();
+    if(title){region.setAttribute('role','region');region.setAttribute('aria-label',title);}
+  });
   root.querySelectorAll('.field').forEach(f=>{const label=f.querySelector('label'),control=f.querySelector('input,select,textarea');if(label&&control?.id&&!label.htmlFor)label.htmlFor=control.id;});
   root.querySelectorAll('input,select,textarea').forEach(el=>{if(!el.getAttribute('aria-label')&&!el.labels?.length)el.setAttribute('aria-label',el.placeholder||el.options?.[0]?.text||'Trường nhập liệu');});
-  root.querySelectorAll('button').forEach(b=>{if(!b.getAttribute('aria-label')&&!b.innerText.trim()){const label=b.title||(b.closest('.modal-h')?'Đóng':'');if(label)b.setAttribute('aria-label',label);}});
+  root.querySelectorAll('button').forEach(b=>{if(!b.getAttribute('aria-label')&&!b.textContent.trim()){const label=b.title||(b.closest('.modal-h')?'Đóng':'');if(label)b.setAttribute('aria-label',label);}});
 }
 document.addEventListener('click',e=>{if(!e.target.closest('.tip'))$$('.tip.open').forEach(t=>t.classList.remove('open'));});
 document.addEventListener('input',e=>{const content=e.target.closest?.('#cos-main');if(content)content.dataset.clmEdited='true';});
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'){
-    if($('#modal-root .modal-bg:not([hidden])')){closeModal();return;}
+    const topDialog=[...document.querySelectorAll('#modal-root .modal-bg:not([hidden])')].at(-1);
+    if(topDialog){closeModal(topDialog);return;}
     if(ui.mobileNav){toggleMobileNav();return;}
     if(ui.notifOpen||ui.roleOpen){ui.notifOpen=false;ui.roleOpen=false;render();return;}
     $$('.tip.open').forEach(t=>t.classList.remove('open'));
   }
   if(e.key==='Tab'){
-    const m=$('#modal-root .modal-bg:not([hidden]) .modal');if(!m)return;
-    const fs=$$('button,input,select,textarea,a[href],[tabindex]:not([tabindex="-1"])',m).filter(x=>!x.disabled);
+    const m=[...document.querySelectorAll('#modal-root .modal-bg:not([hidden]) .modal')].at(-1)||(ui.mobileNav&&document.querySelector('.sidebar'));if(!m)return;
+    const fs=$$('button,input,select,textarea,a[href],[tabindex]:not([tabindex="-1"])',m).filter(x=>!x.disabled&&x.getClientRects().length&&!x.closest('[inert]'));
     if(!fs.length)return;const first=fs[0],last=fs[fs.length-1];
-    if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+    if(e.shiftKey&&(document.activeElement===first||document.activeElement===m)){e.preventDefault();last.focus();}
     else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
   }
 });

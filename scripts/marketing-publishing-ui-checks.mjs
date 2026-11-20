@@ -5,6 +5,7 @@ export async function testPublishingWorkflow({page:p,db,base,actors,team,campaig
  await mainCommand(p,actors[1],{action:'submit_review',id:content.id,expected_version:content.version});
  const connection=await serviceCommand({action:'save_connection',actor_id:actors[0].id,team_id:team.id,page_id:'987654321',page_name:'Page kiểm thử nội bộ',graph_version:'fixture-only',capabilities:{read_posts:true,read_comments:false,organic_metrics:false,upload_media:true,publish:true,schedule:true,cancel:true},verified_at:new Date().toISOString(),expires_at:null,credential_ciphertext:'fixture-not-a-real-secret',verification_reference:'isolated-browser-fixture'});
  await p.goto(base+`/marketing/studio?content=${content.id}&campaign=${campaign.id}`);
+ await p.locator('summary').filter({hasText:'Chuẩn bị bản duyệt xuất bản'}).click();
  await p.getByLabel('Kết nối Page đã xác minh').selectOption(connection.id);
  const scheduled=new Date(Date.now()+86400000);const vietnam=new Date(scheduled.getTime()+7*3600000).toISOString().slice(0,16);
  await p.getByLabel('Giờ đăng Việt Nam').fill(vietnam);

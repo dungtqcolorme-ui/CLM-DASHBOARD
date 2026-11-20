@@ -48,7 +48,7 @@ export type MarketingRevision = {
 export type MarketingCapability = { status: "not_connected" | "not_configured"; label: string; detail: string };
 export type MarketingWorkspace = {
   profile: AuthProfile; teams: MarketingTeam[]; memberships: MarketingMembership[];
-  campaigns: MarketingCampaign[]; contentItems: MarketingContent[]; revisions: MarketingRevision[];
+  campaigns: MarketingCampaign[]; contentItems: MarketingContent[]; revisions?: MarketingRevision[];
   studioCodexAvailable?: boolean;
   capabilities: Record<"meta" | "drive" | "agent" | "render", MarketingCapability>;
 };

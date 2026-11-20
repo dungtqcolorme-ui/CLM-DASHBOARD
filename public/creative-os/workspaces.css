@@ -344,3 +344,86 @@ body[data-cos-workspace] .cw-workspace-dialog input,body[data-cos-workspace] .cw
 .cos-workspace.cw-tasks .hub-list-card th:nth-child(6){width:180px}
 .cos-workspace.cw-tasks .hub-list-card th:nth-child(7){width:140px}
 .cos-workspace.cw-tasks .hub-list-card th:nth-child(8){width:140px}
+
+/* Work planning and reporting share a compact header and predictable gutters. */
+#cos-main .cos-workspace {
+  gap: var(--cos-space-3);
+  container-type: inline-size;
+}
+#cos-main .cos-workspace .page-hero { min-height: 0; padding: 4px 0; gap: 12px; }
+#cos-main .cos-workspace .cw-metric-region,
+#cos-main .cos-workspace .cw-supporting-metrics { gap: 10px; }
+#cos-main .cos-workspace :is(.metric-card,.compact-metric) {
+  min-height: 0 !important;
+  padding: 14px 16px !important;
+  border-radius: 14px;
+}
+#cos-main .cos-workspace :is(.cw-primary-metric,.cw-secondary-metric) { justify-content: center; }
+#cos-main .cos-workspace :is(.cm-value,.metric-value) { margin-block: 8px 5px; line-height: 1.1; }
+#cos-main .cos-workspace .cw-primary-metric :is(.cm-value,.metric-value) { font-size: clamp(26px,2.5vw,38px); }
+#cos-main .cos-workspace :is(.kpi-ic,.metric-icon) { top: 12px; right: 12px; width: 26px; height: 26px; }
+#cos-main .cos-workspace .cw-primary-metric :is(.cm-sub,.metric-sub) { padding-top: 6px; }
+#cos-main .cos-workspace :is(.media-filter-compact,.scholar-toolbar,.hub-toolbar) { padding: 12px 14px !important; gap: 9px !important; }
+#cos-main .cos-workspace :is(.cw-data-panel,.cw-chart-panel) .dash-panel-head { padding: 12px 16px; min-height: 0; }
+#cos-main .cos-workspace .cw-table :is(td,th) { padding-block: 10px; }
+#cos-main .cos-workspace :is(.media-pager,.pagination-row) { min-height: 0; padding: 10px 14px; }
+#cos-main .cw-tasks .cw-metric-region { grid-template-columns: repeat(4,minmax(0,1fr)); }
+#cos-main .cw-tasks .cw-supporting-metrics { display: contents; }
+#cos-main .cw-tasks .compact-metric { grid-column: auto; }
+#cos-main .cw-tasks .cm-label { margin-top: 0; }
+#cos-main .cw-tasks .cm-value { font-size: 28px; }
+#cos-main .cw-tasks .cw-primary-metric .cm-sub { border: 0; padding: 0; }
+#cos-main .cw-tasks .cw-toolbar-panel { margin: 0 !important; }
+#cos-main .cw-tasks .hub-toolbar select { min-width: 0; }
+#cos-main .cw-tasks .hub-view-switch button { padding-inline: 10px; min-width: 0; }
+#cos-main .cw-tasks .cw-calendar > :is(.hub-week,.hub-month) {
+  grid-template-columns: repeat(7,minmax(0,1fr));
+  min-width: 72rem;
+  gap: 6px;
+}
+#cos-main .cw-tasks .cw-calendar .hub-day { min-width: 0 !important; min-height: 12rem; padding: 6px; }
+#cos-main .cw-tasks .hub-day-head { margin: 0 0 7px; padding: 4px 2px 7px; }
+#cos-main .cw-tasks .hub-day-head b { font-size: 20px; }
+#cos-main .cw-tasks .hub-task-card { margin-bottom: 6px; }
+#cos-main .cw-tasks .task-card-header { padding: 8px; gap: 4px; }
+#cos-main .cw-tasks .task-card-shift-icon { display: none; } /* Shift is also written in the card footer. */
+#cos-main .cw-tasks .hub-item-title { line-height: 1.35; }
+#cos-main .cw-tasks .task-card-body { padding: 7px 8px; gap: 4px; }
+#cos-main .cw-tasks :is(.task-card-person,.task-card-info) { gap: 4px; line-height: 1.4; }
+#cos-main .cw-tasks .task-card-footer { margin: 0 8px; padding: 5px 0 7px; }
+#cos-main .cw-tasks .task-shift-badge { padding: 4px 6px; }
+#cos-main .cw-tasks .meeting-hub-section { padding: 16px; }
+@container (min-width: 70rem) {
+  .cw-tasks .hub-toolbar {
+    grid-template-columns: minmax(12rem,1.5fr) repeat(4,minmax(7rem,1fr)) auto;
+    align-items: end;
+  }
+  .cw-tasks .hub-toolbar > :is(.search,.cw-filter-field,.hub-view-switch) { grid-column: auto; grid-row: auto; }
+}
+@media (max-width: 820px) {
+  #cos-main .cos-workspace .cw-metric-region { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  #cos-main .cos-workspace .cw-supporting-metrics { display: contents; }
+  #cos-main .cos-workspace .cw-secondary-metric { grid-column: auto; }
+  #cos-main .cos-workspace .cw-primary-metric { grid-column: 1 / -1; }
+  #cos-main :is(.cw-tasks,.cw-scholar) .cw-primary-metric { grid-column: auto; }
+  #cos-main .cos-workspace :is(.metric-card,.compact-metric) { align-items: flex-start; padding: 12px !important; }
+  #cos-main .cos-workspace .cm-label { padding-right: 0; }
+  #cos-main .cos-workspace .cw-metric-region :is(.kpi-ic,.metric-icon) { display: none; }
+  #cos-main .cos-workspace .cw-metric-region .metric-top { padding-right: 0; }
+  #cos-main .cos-workspace .cw-calendar > .hub-week { min-width: 90rem; scroll-snap-type: none; }
+  #cos-main .cw-tasks .hub-toolbar { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  #cos-main .cw-tasks .hub-toolbar > :is(.cw-filter-field,.search,.hub-view-switch) { grid-column: auto; grid-row: auto; }
+  #cos-main .cw-tasks .hub-toolbar > :is(.search,.hub-view-switch) { grid-column: 1 / -1; width: 100%; }
+  #cos-main .cw-tasks .hub-view-switch button { flex: 1; }
+  #cos-main .cos-workspace .scholar-toolbar { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  #cos-main .cos-workspace .media-filter-compact { grid-template-columns: repeat(2,minmax(0,1fr)) !important; }
+  #cos-main .cos-workspace .media-filter-compact label { min-width: 0; }
+}
+#cos-main .cw-filter-toggle { display: none; }
+@media (max-width: 820px) {
+  #cos-main .cw-tasks .hub-toolbar { grid-template-columns: repeat(2,minmax(0,1fr)) !important; }
+  #cos-main .cw-tasks .cw-filter-toggle { display: inline-flex; grid-column: 2; grid-row: 1; justify-self: end; min-height: 44px; }
+  #cos-main .cw-tasks .hub-toolbar > .search { grid-column: 1; grid-row: 1; min-width: 0; }
+  #cos-main .cw-tasks .hub-toolbar[data-filters-open="false"] .cw-filter-field { display: none; }
+  #cos-main .cw-tasks .hub-toolbar > .hub-view-switch { justify-self: stretch; }
+}

@@ -1,0 +1,27 @@
+{
+  "chrome": "157.0.8103.80",
+  "results": [
+    {
+      "case": "Session service error followed by retry",
+      "authorizedDownloads": 1
+    },
+    {
+      "case": "Multi-role chooser issues the selected role",
+      "role": "Viewer"
+    },
+    {
+      "case": "Reloading the iframe authorizes and fetches state again",
+      "additionalReads": 1
+    },
+    {
+      "case": "Wrong actor, wrong role, revoked role, locked account",
+      "statuses": [
+        403,
+        403,
+        403,
+        403
+      ],
+      "additionalReads": 0
+    }
+  ]
+}

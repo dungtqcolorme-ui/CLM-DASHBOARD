@@ -96,5 +96,7 @@ export async function getDashboardSessionIdentity() {
   const activeRole = cookieStore.get(DASHBOARD_ROLE_COOKIE)?.value ?? "";
   // A cookie snapshot cannot prove that an account still has access.
   // Recheck Auth, status and roles for every private shell/state request.
-  return getDashboardIdentity(token, activeRole);
+  const identity = await getDashboardIdentity(token, activeRole);
+  if (activeRole && identity.activeRole !== activeRole) throw new ApiAuthError("Vai trò đã thay đổi.", 403);
+  return identity;
 }

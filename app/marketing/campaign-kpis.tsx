@@ -3,6 +3,7 @@
 import { useState } from "react";
 import type { KpiDraft, KpiRevisionProposal, MarketingCampaign } from "@/lib/marketing/types";
 import { dateTime, Field, Panel } from "./components";
+import { RevisionHistory } from "./revision-history";
 import { MarketingError, useMarketing } from "./workspace";
 
 function Targets({ values }: { values: KpiDraft[] }) {
@@ -22,8 +23,7 @@ export function OfficialKpis({ campaign, showRevision = false }: { campaign: Mar
   const hasScope = admin || data.memberships.some((member) => member.team_id === campaign.team_id && member.user_id === data.profile.id);
   const version = campaign.kpi_revision_version;
   const editable = showRevision && campaign.status === "active" && version !== undefined && hasScope;
-  const confirmedHistory = showRevision ? data.revisions.filter((entry) => entry.entity_type === "campaign_kpi"
-    && entry.campaign_id === campaign.id && entry.action === "confirm_kpi_revision") : [];
+
 
   return <Panel title={effective ? `KPI chính thức · v${effective.version}` : "KPI chính thức · mốc kích hoạt"}>
     {current ? <>
@@ -50,13 +50,14 @@ export function OfficialKpis({ campaign, showRevision = false }: { campaign: Mar
         revisionVersion={version} current={current} hasProposal={Boolean(proposal)} onSaved={() => setEditing(false)} />}
     </>}
     {showRevision && campaign.status === "active" && version === undefined && <p className="mk-muted">Admin cần áp dụng migration KPI để mở luồng điều chỉnh.</p>}
-    {confirmedHistory.length > 0 && <details className="mk-details"><summary>Lịch sử xác nhận KPI ({confirmedHistory.length})</summary>
-      <ol>{[...confirmedHistory].sort((a, b) => b.version - a.version).map((entry) => <li key={entry.id}>
+    {showRevision && effective && <RevisionHistory kind="campaign_kpi" id={campaign.id}
+      version={version ?? effective.version} label="Lịch sử xác nhận KPI">
+      {entry => <>
         <p>v{entry.version} · {dateTime(entry.created_at)} · {entry.actor_id}</p>
         <p>{typeof entry.snapshot.reason === "string" ? entry.snapshot.reason : ""}</p>
         {Array.isArray(entry.snapshot.targets) && <Targets values={entry.snapshot.targets as KpiDraft[]} />}
-      </li>)}</ol>
-    </details>}
+      </>}
+    </RevisionHistory>}
   </Panel>;
 }
 

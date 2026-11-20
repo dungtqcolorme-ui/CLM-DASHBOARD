@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState, type ReactNode } from "react";
-import type { ContentInput, MarketingCampaign, MarketingContent, MarketingCommand, MarketingRevision } from "@/lib/marketing/types";
+import type { ContentInput, MarketingCampaign, MarketingContent, MarketingCommand } from "@/lib/marketing/types";
 import { Icon, MarketingError, useMarketing } from "./workspace";
 import { canAdoptServerDraft } from "./knowledge/draft-refresh";
 import { discardDraftIfUnchanged, readDraft, useMountedEditor } from "./draft-cache";
@@ -21,15 +21,23 @@ export const utcDateTime = vietnamLocalToUtc;
 
 export function CampaignRows({ campaigns }: { campaigns: MarketingCampaign[] }) {
   const { data, href } = useMarketing();
+  const byCampaign = new Map<string, { total: number; ready: number }>();
+  for (const item of data.contentItems) {
+    const counts = byCampaign.get(item.campaign_id) ?? { total: 0, ready: 0 };
+    counts.total += 1;
+    if (item.production_status === "ready") counts.ready += 1;
+    byCampaign.set(item.campaign_id, counts);
+  }
+  const teamNames = new Map(data.teams.map(team => [team.id, team.name]));
   if (!campaigns.length) return <Empty title="Chưa có Campaign phù hợp">Tạo Campaign đầu tiên hoặc thay đổi bộ lọc để xem công việc của team.</Empty>;
-  return <div className="mk-table-wrap"><table className="mk-table"><thead><tr><th>Campaign</th><th>Team / Loại</th><th>Trạng thái</th><th>Nội dung</th><th>Thời gian</th></tr></thead><tbody>{campaigns.map((c) => { const items = data.contentItems.filter((i) => i.campaign_id === c.id); return <tr key={c.id}><td><Link className="mk-title-link" href={href(`/marketing/campaigns/${c.id}`)}>{c.name}</Link><small>{c.objective || "Chưa ghi mục tiêu"}</small></td><td>{data.teams.find((t) => t.id === c.team_id)?.name || "Team"}<small>{labels[c.kind]}</small></td><td><Badge status={c.status} /></td><td>{items.length} bài<small>{items.filter((i) => i.production_status === "ready").length} sẵn sàng sản xuất</small></td><td>{c.start_date || "Chưa đặt"}<small>đến {c.end_date || "chưa đặt"}</small></td></tr>; })}</tbody></table></div>;
+  return <div className="mk-table-wrap"><table className="mk-table"><thead><tr><th>Campaign</th><th>Team / Loại</th><th>Trạng thái</th><th>Nội dung</th><th>Thời gian</th></tr></thead><tbody>{campaigns.map((c) => { const counts = byCampaign.get(c.id); return <tr key={c.id}><td><Link className="mk-title-link" href={href(`/marketing/campaigns/${c.id}`)}>{c.name}</Link><small>{c.objective || "Chưa ghi mục tiêu"}</small></td><td>{teamNames.get(c.team_id) || "Team"}<small>{labels[c.kind]}</small></td><td><Badge status={c.status} /></td><td>{counts?.total ?? 0} bài<small>{counts?.ready ?? 0} sẵn sàng sản xuất</small></td><td>{c.start_date || "Chưa đặt"}<small>đến {c.end_date || "chưa đặt"}</small></td></tr>; })}</tbody></table></div>;
 }
 
-export function ContentRows({ items }: { items: MarketingContent[] }) { const { data, href } = useMarketing(); if (!items.length) return <Empty title="Chưa có nội dung">Bản nháp được tạo trong Campaign hoặc Creative Studio sẽ xuất hiện tại đây.</Empty>; return <div className="mk-table-wrap"><table className="mk-table"><thead><tr><th>Nội dung</th><th>Sản xuất</th><th>Xuất bản</th><th>Lịch đề xuất · giờ VN</th></tr></thead><tbody>{items.map((i) => <tr key={i.id}><td><Link className="mk-title-link" href={href(`/marketing/studio?content=${i.id}&campaign=${i.campaign_id}`)}>{i.title}</Link><small>{i.content_line} · {data.campaigns.find((c) => c.id === i.campaign_id)?.name || "Campaign"}</small></td><td><Badge status={i.production_status} /></td><td><Badge status={i.publishing_status} /></td><td>{dateTime(i.proposed_publish_at)}<small>Chỉ là kế hoạch trong ứng dụng</small></td></tr>)}</tbody></table></div>; }
+export function ContentRows({ items }: { items: MarketingContent[] }) { const { data, href } = useMarketing(); const names = new Map(data.campaigns.map(c => [c.id,c.name])); if (!items.length) return <Empty title="Chưa có nội dung">Bản nháp được tạo trong Campaign hoặc Creative Studio sẽ xuất hiện tại đây.</Empty>; return <div className="mk-table-wrap"><table className="mk-table"><thead><tr><th>Nội dung</th><th>Sản xuất</th><th>Xuất bản</th><th>Lịch đề xuất · giờ VN</th></tr></thead><tbody>{items.map((i) => <tr key={i.id}><td><Link className="mk-title-link" href={href(`/marketing/studio?content=${i.id}&campaign=${i.campaign_id}`)}>{i.title}</Link><small>{i.content_line} · {names.get(i.campaign_id) || "Campaign"}</small></td><td><Badge status={i.production_status} /></td><td><Badge status={i.publishing_status} /></td><td>{dateTime(i.proposed_publish_at)}<small>Chỉ là kế hoạch trong ứng dụng</small></td></tr>)}</tbody></table></div>; }
 
 export function CommandButton({ command, children, primary = false }: { command: MarketingCommand; children: ReactNode; primary?: boolean }) { const { command: run, data } = useMarketing(); const [pending, setPending] = useState(false); const [error, setError] = useState(""); return <div className="mk-inline-action"><button type="button" className={primary ? "mk-primary" : ""} disabled={pending} onClick={async () => { setPending(true); setError(""); try { if (["submit_activation", "activate_campaign"].includes(command.action) && "id" in command && sessionStorage.getItem(`clm-marketing-plan-${data.profile.id}-${command.id}`)) throw new Error("Content Plan còn thay đổi chưa lưu. Mở Content Plan để lưu hoặc xử lý xung đột trước khi gửi/kích hoạt."); await run(command); } catch (e) { setError(e instanceof Error ? e.message : "Không thể thực hiện."); } finally { setPending(false); } }}>{pending ? "Đang xử lý…" : children}</button>{error && <small className="mk-error" role="alert">{error}</small>}</div>; }
 
-export function RevisionHistory({ revisions }: { revisions: MarketingRevision[] }) { return <details className="mk-details"><summary>Lịch sử phiên bản ({revisions.length})</summary>{!revisions.length ? <p>Chưa có phiên bản được ghi nhận.</p> : <ol className="mk-history">{[...revisions].sort((a, b) => b.version - a.version).map((r) => <li key={r.id}><details><summary>v{r.version} · {r.action} · {dateTime(r.created_at)}</summary><small>Người thực hiện: {r.actor_id}</small><pre>{JSON.stringify(r.snapshot, null, 2)}</pre></details></li>)}</ol>}</details>; }
+
 
 export function Capability({ name, title, children }: { name: "meta" | "drive" | "agent" | "render"; title?: string; children?: ReactNode }) { const { data } = useMarketing(); const cap = data.capabilities[name]; return <div className="mk-capability"><span className="mk-connection">{cap.status === "not_connected" ? "Chưa kết nối" : "Chưa cấu hình"}</span><h3>{title || cap.label}</h3><p>{cap.detail}</p>{children}</div>; }
 

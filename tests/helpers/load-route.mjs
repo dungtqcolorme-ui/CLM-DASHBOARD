@@ -5,10 +5,10 @@ import {fileURLToPath} from 'node:url';
 import ts from 'typescript';
 const require=createRequire(import.meta.url);
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'../..');
-export function routeLoader(overrides){
+export function routeLoader(overrides, sourceRoot=root){
   const cache=new Map();
   return function load(file){
-    const path=resolve(root,file);
+    const path=resolve(sourceRoot,file);
     if(cache.has(path))return cache.get(path).exports;
     const loadedModule={exports:{}};cache.set(path,loadedModule);
     const js=ts.transpileModule(readFileSync(path,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022,esModuleInterop:true}}).outputText;

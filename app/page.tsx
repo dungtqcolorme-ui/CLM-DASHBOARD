@@ -8,18 +8,12 @@ import { ColoroLoading } from "./ColoroLoading";
 import { DashboardOutlet } from "./dashboard-outlet";
 import { createDashboardBootstrap, loadBootstrapState } from "@/lib/dashboardBootstrap.mjs";
 import { FormEvent, type ReactNode, useCallback, useContext, useEffect, useLayoutEffect, useRef, useState } from "react";
-import { type AppRole, type AuthProfile, dashboardRole } from "@/lib/authTypes";
+import { type AppRole, type AuthProfile, dashboardRole, isAppRole } from "@/lib/authTypes";
 import { getSupabaseClient } from "@/lib/supabaseClient";
 
-const STATE_BUCKET = "clm-dashboard-state";
-const STATE_FILE = "main.json.gz";
-const LEGACY_STATE_FILE = "main.json";
 const UPLOAD_BUCKET = "clm-dashboard-uploads";
 const STATE_CACHE = "clm-dashboard-state-v1";
-const STATE_CACHE_URL = "/__clm_private/state-main-v1";
-const CACHE_TIMEOUT_MS = 3_000;
 const DASHBOARD_BOOT_TIMEOUT_MS = 40_000;
-const STATE_DOWNLOAD_TIMEOUT_MS = 30_000;
 const PROFILE_CACHE_TTL_MS = 5 * 60_000;
 const roleKey = (userId: string) => `clm-dashboard-role:${userId}`;
 
@@ -91,20 +85,6 @@ type ProfileCacheEntry = {
   expiresAt: number;
 };
 
-async function withTimeout<T>(promise: PromiseLike<T>, timeoutMs: number, message: string): Promise<T> {
-  let timer = 0;
-  try {
-    return await Promise.race([
-      Promise.resolve(promise),
-      new Promise<T>((_, reject) => {
-        timer = window.setTimeout(() => reject(new Error(message)), timeoutMs);
-      }),
-    ]);
-  } finally {
-    if (timer) window.clearTimeout(timer);
-  }
-}
-
 async function fetchWithAbortTimeout(
   path: string,
   init: RequestInit,
@@ -167,12 +147,8 @@ async function compressState(json: string) {
   });
 }
 
-async function readCompressedState(blob: Blob) {
-  if (typeof DecompressionStream === "undefined") {
-    throw new Error("Trình duyệt chưa hỗ trợ đọc dữ liệu dashboard đã nén.");
-  }
-  const stream = blob.stream().pipeThrough(new DecompressionStream("gzip"));
-  return new Response(stream).text();
+class DashboardRequestError extends Error {
+  constructor(message: string, readonly status: number) { super(message); }
 }
 
 async function authorizedApi<T>(
@@ -180,10 +156,11 @@ async function authorizedApi<T>(
   init?: RequestInit,
   activeRole?: AppRole,
   timeoutMs = 20_000,
+  expectedUserId?: string,
 ) {
   const supabase = getSupabaseClient();
   const { data } = await supabase.auth.getSession();
-  if (!data.session) throw new Error("Phiên đăng nhập đã hết hạn.");
+  if (!data.session || (expectedUserId && expectedUserId !== data.session.user.id)) throw new DashboardRequestError("Phiên đăng nhập đã hết hạn.", 401);
 
   const sendRequest = (accessToken: string) => {
     const headers = new Headers(init?.headers);
@@ -197,12 +174,14 @@ async function authorizedApi<T>(
   let response = await sendRequest(data.session.access_token);
   if (response.status === 401) {
     const { data: refreshed, error: refreshError } = await supabase.auth.refreshSession();
-    if (refreshError || !refreshed.session) throw new Error("Phiên đăng nhập đã hết hạn.");
+    if (refreshError || !refreshed.session || (expectedUserId && refreshed.session.user.id !== expectedUserId)) throw new DashboardRequestError("Phiên đăng nhập đã hết hạn.", 401);
     response = await sendRequest(refreshed.session.access_token);
   }
-  const payload = await response.json().catch(() => ({}));
-  if (!response.ok) throw new Error(payload.error || "Thao tác tài khoản thất bại.");
-  return payload as T;
+  if (!response.ok) {
+    const detail = await response.json().catch(() => ({}));
+    throw new DashboardRequestError(detail?.error || "Thao tác tài khoản thất bại.", response.status);
+  }
+  return response.status === 204 ? {} as T : await response.json() as T;
 }
 
 function BrandLogo({ compact = false }: { compact?: boolean }) {
@@ -281,6 +260,7 @@ export default function Home() {
   const activeRoleRef = useRef<AppRole | "">("");
   const dashboardFrameRef = useRef<HTMLIFrameElement>(null);
   const appLoadIdRef = useRef("");
+  const authUserRef = useRef("");
   const bootstrapStateRef = useRef<ReturnType<typeof createDashboardBootstrap> | null>(null);
   const activeBootKeyRef = useRef("");
   const readyFrameRef = useRef<Document | null>(null);
@@ -289,7 +269,7 @@ export default function Home() {
   const bootGenerationRef = useRef(0);
   const mountedRef = useRef(false);
   const sessionAbortRef = useRef<AbortController | null>(null);
-  if (bootstrapStateRef.current == null) bootstrapStateRef.current = createDashboardBootstrap(loadBootstrapState);
+
 
   const cacheProfile = useCallback((nextProfile: AuthProfile) => {
     profileRef.current = nextProfile;
@@ -377,39 +357,78 @@ export default function Home() {
     if (pathname === "/") frame?.clmShowLegacyPage?.(legacyPage);
   }, [dashboardReady, marketingMount, pathname, legacyPage]);
 
-  const openPrivateDashboard = useCallback(async (role: AppRole) => {
+  const openPrivateDashboard = useCallback(async (role?: AppRole, restoringUserId?: string) => {
     if (!mountedRef.current) return;
     cancelDashboardBootstrap();
     const generation = bootGenerationRef.current;
     const userId = profileRef.current?.id;
     const controller = new AbortController();
     sessionAbortRef.current = controller;
-    bootstrapStateRef.current?.clear(); activeBootKeyRef.current = ""; readyFrameRef.current = null; consumedBootKeyRef.current = "";
     setLoadingSuccess(false);
     if (!appLoadIdRef.current) {
       appLoadIdRef.current = typeof crypto.randomUUID === "function"
         ? crypto.randomUUID()
         : `${Date.now()}-${Math.random().toString(36).slice(2)}`;
     }
-    try { await authorizedApi("/api/dashboard/session", {
-      method: "POST",
-      body: JSON.stringify({}),
-      headers: { "X-CLM-App-Load": appLoadIdRef.current },
-      signal: controller.signal,
-    }, role); } catch (sessionError) {
+    let result: { profile?: AuthProfile; activeRole: AppRole | null };
+    try {
+      result = await authorizedApi("/api/dashboard/session", {
+        method: "POST",
+        body: JSON.stringify({}),
+        headers: {
+          "X-CLM-App-Load": appLoadIdRef.current,
+          ...(restoringUserId ? { "X-CLM-Bootstrap": "1" } : {}),
+        },
+        signal: controller.signal,
+      }, role, 20_000, restoringUserId || userId);
+    } catch (sessionError) {
       if (controller.signal.aborted || generation !== bootGenerationRef.current) return;
       throw sessionError;
     }
-    if (controller.signal.aborted || generation !== bootGenerationRef.current || profileRef.current?.id !== userId || activeRoleRef.current !== role) return;
+    if (controller.signal.aborted || generation !== bootGenerationRef.current) return;
     sessionAbortRef.current = null;
+    if (restoringUserId) {
+      if (!result.profile || result.profile.id !== restoringUserId) throw new Error("Phiên đăng nhập đã thay đổi.");
+      cacheProfile(result.profile);
+      if (!result.activeRole) {
+        setDashboardLoading(false);
+        return; // The user must choose between assigned roles.
+      }
+      activeRoleRef.current = result.activeRole;
+      setActiveRole(result.activeRole);
+      setDashboardLoading(true);
+      try { sessionStorage.setItem(roleKey(restoringUserId), result.activeRole); } catch { /* Storage is optional. */ }
+    } else if (profileRef.current?.id !== userId || activeRoleRef.current !== role || result.activeRole !== role) {
+      return;
+    }
     const key = `${Date.now()}-${++bootSequenceRef.current}`;
     activeBootKeyRef.current = key;
     // Session cookies/role are established first. This is the same protected request
     // the iframe needs, overlapped with shell parsing rather than cached across users.
     void bootstrapStateRef.current?.begin(key);
-    setDashboardUrl(`/api/dashboard/shell?v=34&reload=${key}`);
+    const params = new URLSearchParams({v: "34", reload: key, user: profileRef.current!.id, role: activeRoleRef.current});
+    setDashboardUrl(`/api/dashboard/shell?${params}`);
     setDashboardFrameKey((currentKey) => currentKey + 1);
-  }, [cancelDashboardBootstrap]);
+  }, [cacheProfile, cancelDashboardBootstrap]);
+
+  const restoreDashboard = useCallback(async (userId: string, restoreRole: boolean) => {
+    authUserRef.current = userId;
+    const returnTo = new URLSearchParams(window.location.search).get("returnTo");
+    let preferred: string | null = null;
+    if (restoreRole && (isMarketingPath(returnTo) || isMarketingPath(window.location.pathname))) {
+      try { preferred = sessionStorage.getItem(roleKey(userId)); } catch { /* Storage is optional. */ }
+    }
+    try {
+      await openPrivateDashboard(isAppRole(preferred) ? preferred : undefined, userId);
+    } catch (error) {
+      if (error instanceof DashboardRequestError && (error.status === 401 || error.status === 403)) throw error;
+      if (!mountedRef.current || authUserRef.current !== userId || isAbortError(error)) return;
+      setDashboardLoading(false);
+      setDashboardBootError(error instanceof Error ? error.message : "Không thể mở dashboard.");
+      return;
+    }
+    if (mountedRef.current && profileRef.current?.id === userId && isMarketingPath(returnTo)) router.replace(returnTo);
+  }, [openPrivateDashboard, router]);
 
   const enterDashboard = useCallback(async (role: AppRole) => {
     const currentProfile = profileRef.current;
@@ -432,18 +451,19 @@ export default function Home() {
   }, [openPrivateDashboard]);
 
   const retryDashboard = useCallback(async () => {
-    if (!activeRoleRef.current) return;
+    if (!activeRoleRef.current && !authUserRef.current) return;
     setDashboardReady(false);
     setDashboardLoading(true);
     setDashboardBootError("");
     try {
-      await openPrivateDashboard(activeRoleRef.current);
+      if (activeRoleRef.current) await openPrivateDashboard(activeRoleRef.current);
+      else await restoreDashboard(authUserRef.current, true);
     } catch (retryError) {
       if (isAbortError(retryError)) return;
       setDashboardLoading(false);
       setDashboardBootError(retryError instanceof Error ? retryError.message : "Không thể mở dashboard.");
     }
-  }, [openPrivateDashboard]);
+  }, [openPrivateDashboard, restoreDashboard]);
 
   const runDashboardRpc = useCallback(async (message: DashboardRpcMessage) => {
     const supabase = getSupabaseClient();
@@ -693,69 +713,15 @@ export default function Home() {
     }
 
     if (message.action === "load-state") {
-      let stateVersion = "";
-      try {
-        const { data: meta } = await withTimeout(
-          supabase
-            .from("dashboard_state_meta")
-            .select("updated_at")
-            .eq("id", "main")
-            .maybeSingle<{ updated_at: string }>(),
-          8_000,
-          "Không thể kiểm tra phiên bản dữ liệu.",
-        );
-        stateVersion = meta?.updated_at ?? "";
-      } catch {
-        // Metadata chỉ phục vụ kiểm tra cache; vẫn có thể tải file trạng thái trực tiếp.
-      }
-      let compressedData: Blob | null = null;
-      if ("caches" in window) {
-        try {
-          const cached = await withTimeout(
-            caches.open(STATE_CACHE).then((cache) => cache.match(STATE_CACHE_URL)),
-            CACHE_TIMEOUT_MS,
-            "Bộ nhớ đệm dữ liệu phản hồi quá chậm.",
-          );
-          if (cached && cached.headers.get("X-CLM-State-Version") === stateVersion) {
-            compressedData = await withTimeout(
-              cached.blob(),
-              CACHE_TIMEOUT_MS,
-              "Không thể đọc dữ liệu từ bộ nhớ đệm.",
-            );
-          }
-        } catch {
-          // Tiếp tục tải trực tiếp từ Supabase khi cache không khả dụng.
-        }
-      }
-      if (!compressedData) {
-        const { data, error: stateError } = await withTimeout(
-          supabase.storage.from(STATE_BUCKET).download(STATE_FILE),
-          STATE_DOWNLOAD_TIMEOUT_MS,
-          "Tải dữ liệu dashboard quá thời gian. Vui lòng thử lại.",
-        );
-        if (stateError) throw stateError;
-        compressedData = data;
-        if (compressedData && "caches" in window) {
-          void withTimeout(
-            caches.open(STATE_CACHE).then((cache) => cache.put(STATE_CACHE_URL, new Response(compressedData, {
-              headers: {
-                "Content-Type": "application/gzip",
-                "X-CLM-State-Version": stateVersion,
-              },
-            }))),
-            CACHE_TIMEOUT_MS,
-            "Không thể ghi bộ nhớ đệm dữ liệu.",
-          ).catch(() => undefined);
-        }
-      }
-      let json = compressedData ? await readCompressedState(compressedData) : "";
-      if (!json) {
-        const { data: legacyData, error: legacyError } = await supabase.storage.from(STATE_BUCKET).download(LEGACY_STATE_FILE);
-        if (legacyError || !legacyData) return null;
-        json = await legacyData.text();
-      }
-      lastSavedStateRef.current = json;
-      return JSON.parse(json) as Record<string, unknown>;
+      const currentUser = profileRef.current?.id;
+      if (!currentUser || !requestRole) throw new Error("Chưa chọn vai trò đăng nhập.");
+      const generation = bootGenerationRef.current;
+      const state = await authorizedApi<Record<string, unknown>>("/api/dashboard/state", {
+        cache: "no-store",
+      }, requestRole, 55_000, currentUser);
+      if (generation !== bootGenerationRef.current) throw new DOMException("Phiên tải đã thay đổi.", "AbortError");
+      lastSavedStateRef.current = safeDashboardJson(state);
+      return state;
     }
 
     if (message.action === "save-state") {
@@ -767,22 +733,17 @@ export default function Home() {
       const json = safeDashboardJson(state);
       if (json === lastSavedStateRef.current) return { saved: false, unchanged: true };
 
+      const currentUser = profileRef.current?.id;
+      if (!currentUser || !requestRole) throw new Error("Chưa chọn vai trò đăng nhập.");
+      const generation = bootGenerationRef.current;
       const saveOperation = saveQueueRef.current.then(async () => {
         const stateBlob = await compressState(json);
+        if (generation !== bootGenerationRef.current) throw new DOMException("Phiên lưu đã thay đổi.", "AbortError");
         await authorizedApi("/api/dashboard/state", {
           method: "PUT",
           body: stateBlob,
-        }, requestRole);
-        if ("caches" in window) {
-          const cache = await caches.open(STATE_CACHE);
-          await cache.put(STATE_CACHE_URL, new Response(stateBlob, {
-            headers: {
-              "Content-Type": "application/gzip",
-              "X-CLM-State-Version": new Date().toISOString(),
-            },
-          }));
-        }
-        lastSavedStateRef.current = json;
+        }, requestRole, 20_000, currentUser);
+        if (generation === bootGenerationRef.current) lastSavedStateRef.current = json;
         return { saved: true, size: stateBlob.size };
       });
       saveQueueRef.current = saveOperation.catch(() => undefined);
@@ -794,7 +755,7 @@ export default function Home() {
       if (!(file instanceof Blob)) throw new Error("Không nhận được file tải lên.");
       const originalName = typeof payload.name === "string" ? payload.name : "file";
       const { data: userData, error: userError } = await supabase.auth.getUser();
-      if (userError || !userData.user) throw new Error("Phiên đăng nhập đã hết hạn.");
+      if (userError || !userData.user) throw new DashboardRequestError("Phiên đăng nhập đã hết hạn.", 401);
       const path = `${userData.user.id}/${Date.now()}-${safeStorageName(originalName)}`;
       const { error: uploadError } = await supabase.storage.from(UPLOAD_BUCKET).upload(path, file, {
         contentType: typeof payload.type === "string" && payload.type ? payload.type : "application/octet-stream",
@@ -822,7 +783,9 @@ export default function Home() {
     profileRequestAbortRef.current = null;
     profileRequestRef.current = null;
     profileCacheRef.current = null;
+    lastSavedStateRef.current = "";
     appLoadIdRef.current = "";
+    authUserRef.current = "";
     cancelDashboardBootstrap();
     setLoadingSuccess(false);
     setDashboardUrl("");
@@ -842,13 +805,6 @@ export default function Home() {
     void fetch("/api/dashboard/session", { method: "DELETE" }).catch(() => undefined);
     await getSupabaseClient().auth.signOut();
     setError("");
-    if ("caches" in window) {
-      void withTimeout(
-        caches.delete(STATE_CACHE),
-        CACHE_TIMEOUT_MS,
-        "Không thể xóa bộ nhớ đệm.",
-      ).catch(() => undefined);
-    }
   }, [clearDashboardSession]);
 
   useEffect(() => {
@@ -881,23 +837,24 @@ export default function Home() {
 
   useEffect(() => {
     const supabase = getSupabaseClient();
+    // Remove private snapshots written by older releases; all current reads use verified requests.
+    if ("caches" in window) void caches.delete(STATE_CACHE).catch(() => undefined);
     let active = true; mountedRef.current = true;
+    if (bootstrapStateRef.current == null) {
+      bootstrapStateRef.current = createDashboardBootstrap((signal) => {
+        const userId = profileRef.current?.id;
+        const role = activeRoleRef.current;
+        if (!userId || !role) throw new Error("Chưa chọn vai trò đăng nhập.");
+        return loadBootstrapState(signal, {scope: {userId, role}});
+      });
+    }
 
     void supabase.auth.getSession()
       .then(async ({ data }) => {
         if (!active) return;
         if (data.session) {
           try {
-            const currentProfile = await loadCurrentProfile();
-            if (!active) return;
-            const returnTo = new URLSearchParams(window.location.search).get("returnTo");
-            if (isMarketingPath(returnTo)) router.replace(returnTo);
-            let savedRole: string | null = null;
-            if (isMarketingPath(returnTo) || isMarketingPath(window.location.pathname)) {
-              try { savedRole = sessionStorage.getItem(roleKey(currentProfile.id)); } catch { /* Storage is optional. */ }
-            }
-            const role = currentProfile.roles.length === 1 ? currentProfile.roles[0] : currentProfile.roles.find((entry) => entry === savedRole);
-            if (role) await enterDashboard(role);
+            await restoreDashboard(data.session.user.id, true);
           } catch (sessionError) {
             if (!active || isAbortError(sessionError)) return;
             await supabase.auth.signOut();
@@ -912,8 +869,22 @@ export default function Home() {
         if (active) setLoading(false);
       });
 
-    const { data: authListener } = supabase.auth.onAuthStateChange((event) => {
-      if (event === "SIGNED_OUT" && active) clearDashboardSession();
+    const { data: authListener } = supabase.auth.onAuthStateChange((event, nextSession) => {
+      if (!active) return;
+      if (event === "SIGNED_OUT") { clearDashboardSession(); setLoading(false); }
+      const nextUser = nextSession?.user.id;
+      if (event === "SIGNED_IN" && nextUser && authUserRef.current && nextUser !== authUserRef.current) {
+        clearDashboardSession();
+        authUserRef.current = nextUser;
+        setLoading(true);
+        // Supabase holds its auth lock while notifying listeners.
+        window.setTimeout(() => {
+          if (!active || authUserRef.current !== nextUser) return;
+          void restoreDashboard(nextUser, false).catch((error) => {
+            if (active && authUserRef.current === nextUser) setError(error instanceof Error ? error.message : "Không thể mở dashboard.");
+          }).finally(() => { if (active && authUserRef.current === nextUser) setLoading(false); });
+        }, 0);
+      }
     });
 
     const sendRpcResult = (message: Record<string, unknown>) => {
@@ -989,9 +960,8 @@ export default function Home() {
     const directBridge = (message: unknown) => handleDashboardPayload(message);
     hostWindow.__clmDashboardMessage = directBridge;
     const readBootstrapState = (key: string) => {
-      // A manually reloaded current frame must fetch fresh data, not reuse a
-      // consumed snapshot. Old/canceled frame keys still reject in the manager.
-      if (key === activeBootKeyRef.current && key === consumedBootKeyRef.current) return Promise.resolve(undefined);
+      // On frame reload the consumed attempt has been cleared. Begin a freshly authorized read.
+      if (key === activeBootKeyRef.current && key === consumedBootKeyRef.current) return bootstrapStateRef.current!.begin(key);
       return bootstrapStateRef.current!.read(key);
     };
     hostWindow.__clmReadDashboardState__ = readBootstrapState;
@@ -1013,7 +983,7 @@ export default function Home() {
         delete hostWindow.__clmDashboardMessage;
       }
     };
-  }, [enterDashboard, loadCurrentProfile, logout, runDashboardRpc, markDashboardReady, cancelDashboardBootstrap, clearDashboardSession, router]);
+  }, [restoreDashboard, logout, runDashboardRpc, markDashboardReady, cancelDashboardBootstrap, clearDashboardSession, router]);
 
   useEffect(() => {
     if (!loadingSuccess) return;
@@ -1030,10 +1000,7 @@ export default function Home() {
       const supabase = getSupabaseClient();
       const { data: loginData, error: loginError } = await supabase.auth.signInWithPassword({ email: email.trim(), password });
       if (loginError || !loginData.user) throw new Error("Email hoặc mật khẩu không đúng.");
-      const currentProfile = await loadCurrentProfile();
-      const returnTo = new URLSearchParams(window.location.search).get("returnTo");
-      if (isMarketingPath(returnTo)) router.replace(returnTo);
-      if (currentProfile.roles.length === 1) await enterDashboard(currentProfile.roles[0]);
+      await restoreDashboard(loginData.user.id, false);
     } catch (loginError) {
       await getSupabaseClient().auth.signOut();
       setError(loginError instanceof Error ? loginError.message : "Không thể đăng nhập.");

@@ -39,7 +39,7 @@ export async function testKpiRevisionWorkflow({ page, db, base, actors, team, cm
     await review.page.getByRole('heading', { name:'KPI chính thức · v2' }).waitFor();
     await review.page.getByText('KPI gốc tại thời điểm kích hoạt', { exact:true }).click();
     await review.page.getByText('10 bài', { exact:true }).waitFor();
-    await review.page.getByText('Lịch sử xác nhận KPI (1)', { exact:true }).click();
+    await review.page.getByText('Lịch sử xác nhận KPI', { exact:true }).click();
     await review.page.getByText('Điều chỉnh sản lượng trong dữ liệu minh họa', { exact:true }).waitFor();
   } finally { await review.ctx.close(); }
 

@@ -90,7 +90,7 @@
 .cos-mascot{display:block;width:58px;height:54px;transform-origin:50% 80%;animation:cos-idle 4s var(--cos-ease) 1}
 .cos-mascot svg,.cos-mascot img{display:block;width:100%;height:100%;object-fit:contain;overflow:visible}
 .cos-companion small{font-size:6px;letter-spacing:.7px;color:var(--cos-ink);white-space:nowrap;font-weight:500}
-.cos-companion[data-paused=true]{opacity:.65}
+.cos-companion[data-paused=true] .cos-mascot{opacity:.65}
 .cos-companion[data-paused=true] *{animation-play-state:paused!important}
 .cos-companion[data-presence='0']{visibility:hidden}
 .cos-mascot .cos-eye{transform-box:fill-box;transform-origin:center;animation:cos-blink 4s linear 1}
@@ -222,3 +222,49 @@
  #app *,#modal-root *,#toast-wrap *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
  .cos-mascot,.cos-mascot .cos-eye,.cos-mascot [data-layer$=PUPIL] path,.cos-mascot [data-layer$=HIGHLIGHT] path{animation:none!important;transform:none!important;transition:none!important}
 }
+
+/* Keep controls and data reachable as the shell reflows. */
+.cos-shell .sidebar-head, .cos-shell .header { height: 62px; }
+.cos-shell .sidebar.collapsed .nav-item { margin-bottom: 3px; }
+.cos-shell .nav-sec { padding-block: 12px 4px; }
+.cos-shell .header :is(.icon-btn,.cos-header-profile) { min-width: 40px; min-height: 40px; }
+.cos-shell .content :is(.page-head,.page-hero) { scroll-margin-top: 74px; }
+.cos-shell .cos-primary { min-height: 0; }
+.cos-shell .cos-summary { min-height: 0; padding: 16px 20px; }
+.cos-shell .cos-summary-feature { margin-top: 12px; }
+.cos-shell .cos-mini-metrics { margin-top: 12px; padding-top: 10px; }
+.cos-shell .cos-output-spotlight { margin-block: 18px; }
+.cos-shell .cos-primary-bottom { margin-top: auto; }
+.cos-shell .cos-source { padding: 12px 16px; }
+.cos-shell .cos-status .dash-panel-body { padding-block: 10px; }
+.cos-shell .performance-page .empty, .cos-shell .doc-v34 .media-empty { min-height: 0; padding: 24px 16px; }
+.cos-shell :is(.performance-page,.account-page,.doc-v34) .page-hero { min-height: 0; padding: 4px 0; }
+.cos-shell .account-page .tbl :is(th,td) { padding-block: 9px; }
+.cos-shell :is(.performance-page,.account-page,.doc-v34) .tbl-wrap { max-width: 100%; overflow-x: auto; }
+.cos-shell :is(.account-page,.performance-page) .tabs { max-width: 100%; }
+#modal-root .modal { max-height: calc(100dvh - 24px); }
+#modal-root .modal-b { min-height: 0; overflow-y: auto; overscroll-behavior-y: contain; }
+@media (max-width: 820px) {
+  .cos-shell .sidebar:not(.mobile-open) { visibility: hidden; }
+  .cos-shell .sidebar.mobile-open { visibility: visible; }
+  .cos-shell .header .icon-btn, .cos-shell .header .cos-header-profile { min-height: 44px; min-width: 44px; }
+  .cos-shell .header { padding-top: env(safe-area-inset-top); min-height: calc(56px + env(safe-area-inset-top)); height: auto; }
+  .cos-shell .cos-modular-grid { grid-template-areas: 'source' 'summary' 'status' 'primary'; }
+  .cos-shell .doc-v34 .compact-metrics { grid-template-columns: repeat(3,minmax(0,1fr)) !important; }
+  .cos-shell .doc-v34 .compact-metrics .compact-metric { grid-column: auto !important; min-height: 0 !important; padding: 10px !important; }
+  .cos-shell .doc-v34 .compact-metrics .kpi-ic { display: none; }
+  .cos-shell .doc-v34 .compact-metrics .cm-label { margin: 0; }
+  .cos-shell .performance-tabs-v6 { display: grid !important; grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .cos-shell .performance-tabs-v6 button { min-width: 0; white-space: normal; padding: 5px; }
+  .cos-shell .performance-tabs-v6 button b { display: none; }
+  #modal-root .modal { max-height: calc(100dvh - env(safe-area-inset-top) - 8px); }
+  #modal-root .modal .modal-h, #modal-root .modal .modal-b { padding: 12px 14px; }
+  #modal-root .modal .modal-f { padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); }
+}
+.cos-shell :is(.sidebar-foot .avatar,.cos-header-profile .avatar,.mobile-bottom-nav button.active) { color: var(--cos-danger); }
+.cos-shell .mobile-bottom-nav button:not(.active) { color: var(--cos-muted); }
+.cos-shell .cos-primary-head :is(p,.cos-companion small) { color: #493d38; }
+#cos-main :is(.performance-page,.account-page,.doc-v34) { --faint: var(--cos-muted); --muted: var(--cos-muted); }
+#cos-main :is(.performance-page,.account-page,.doc-v34) :is(.eyebrow,.desc,.tbl th) { color: var(--cos-muted); }
+#cos-main .performance-score-empty { min-height: 0; }
+#cos-main .cw-tasks :is(.week-add,.hub-more) { color: #6d5940; }

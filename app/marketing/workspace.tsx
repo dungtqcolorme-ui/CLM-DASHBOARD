@@ -31,18 +31,29 @@ export function MarketingProvider({ children }: { children: ReactNode }) {
   const [loading, setLoading] = useState(true);
   const [selected, setSelected] = useState("");
   const authGeneration = useRef(0);
+  const latestRead = useRef(0);
   const workspaceIdentity = useRef<string | null>(null);
   const [phaseFiveAccessVersion, setPhaseFiveAccessVersion] = useState(0);
   const invalidate = useCallback((message: string, status: number) => { authGeneration.current += 1; workspaceIdentity.current = null; clearSceneDrafts(); phaseFiveDraftCache.clear(); setData(null); setError(message); setUnauthorized(status === 401); setLoading(false); }, []);
   const refresh = useCallback(async () => {
     const generation = authGeneration.current;
+    const read = ++latestRead.current;
     const { data: auth } = await getSupabaseClient().auth.getSession();
+    if (generation !== authGeneration.current || read !== latestRead.current) return;
     if (!auth.session) { invalidate("Đăng nhập bằng tài khoản ColorME để mở Marketing.", 401); throw new MarketingError("Đăng nhập bằng tài khoản ColorME để mở Marketing.", 401); }
-    const response = await fetch("/api/marketing", { headers: { Authorization: `Bearer ${auth.session.access_token}` }, cache: "no-store" });
+    if (workspaceIdentity.current && workspaceIdentity.current !== auth.session.user.id) {
+      invalidate("Phiên đăng nhập đã thay đổi. Vui lòng mở lại Marketing.", 401);
+      return;
+    }
+    workspaceIdentity.current = auth.session.user.id;
+    const response = await fetch("/api/marketing?view=workspace", { headers: { Authorization: `Bearer ${auth.session.access_token}` }, cache: "no-store" });
     const body = await response.json();
-    if (generation !== authGeneration.current) return;
+    if (generation !== authGeneration.current || read !== latestRead.current) return;
     if (!response.ok) { if ([401, 403].includes(response.status)) invalidate(body.error || "Quyền truy cập đã thay đổi.", response.status); throw new MarketingError(body.error || "Không thể tải không gian Marketing.", response.status); }
-    workspaceIdentity.current = body.profile.id;
+    if (body.profile.id !== auth.session.user.id) {
+      invalidate("Phiên đăng nhập đã thay đổi.", 401);
+      throw new MarketingError("Phiên đăng nhập đã thay đổi.", 401);
+    }
     setPhaseFiveAccessVersion(phaseFiveDraftCache.observe(phaseFiveScope(body)));
     setData(body); setError(""); setUnauthorized(false);
   }, [invalidate]);
@@ -69,6 +80,9 @@ export function MarketingProvider({ children }: { children: ReactNode }) {
     const generation = authGeneration.current;
     const { data: auth } = await getSupabaseClient().auth.getSession();
     if (!auth.session) { invalidate("Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại từ Dashboard.", 401); throw new MarketingError("Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại từ Dashboard.", 401); }
+    if (generation !== authGeneration.current || auth.session.user.id !== workspaceIdentity.current) {
+      throw new MarketingError("Phiên đăng nhập đã thay đổi. Vui lòng mở lại Marketing.", 401);
+    }
     const response = await fetch("/api/marketing", { method: "POST", headers: { Authorization: `Bearer ${auth.session.access_token}`, "Content-Type": "application/json" }, body: JSON.stringify(value) });
     const body = await response.json();
     if (generation !== authGeneration.current) throw new MarketingError("Phiên đăng nhập đã thay đổi. Vui lòng mở lại Marketing.", 401);

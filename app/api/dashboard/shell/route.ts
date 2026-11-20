@@ -70,13 +70,17 @@ function escapeHtml(value: string) {
 export async function GET(request: Request) {
   try {
     const identity = await getDashboardSessionIdentity();
-    let avatarUrl = "";
-    if (identity.profile.avatarPath) {
-      const { data } = await identity.client.storage
-        .from("clm-profile-avatars")
-        .createSignedUrl(identity.profile.avatarPath, 60 * 60);
-      avatarUrl = data?.signedUrl ?? "";
+    const expected = new URL(request.url).searchParams;
+    if ((expected.has("user") && expected.get("user") !== identity.profile.id)
+      || (expected.has("role") && expected.get("role") !== identity.activeRole)) {
+      throw new ApiAuthError("Phiên dashboard đã thay đổi.", 403);
     }
+    const [shell, signedAvatar] = await Promise.all([
+      loadDashboardShell(identity.client),
+      identity.profile.avatarPath
+        ? identity.client.storage.from("clm-profile-avatars").createSignedUrl(identity.profile.avatarPath, 60 * 60)
+        : null,
+    ]);
     const profile = {
       id: identity.profile.id,
       email: identity.profile.email,
@@ -89,9 +93,8 @@ export async function GET(request: Request) {
       dateOfBirth: identity.profile.dateOfBirth ?? null,
       phone: identity.profile.phone ?? "",
       avatarPath: identity.profile.avatarPath ?? "",
-      avatarUrl,
+      avatarUrl: signedAvatar?.data?.signedUrl ?? "",
     };
-    const shell = await loadDashboardShell(identity.client);
     const bootstrap = `<script>window.__CLM_BOOTSTRAP_PROFILE__=${safeInlineJson(profile)};</script>`;
     const html = shell.includes("</head>")
       ? shell.replace("</head>", `${bootstrap}</head>`)
@@ -109,7 +112,7 @@ export async function GET(request: Request) {
     const safeMessage = escapeHtml(message);
     return new NextResponse(
       `<!doctype html><html lang="vi" data-clm-error="${safeMessage}"><meta charset="utf-8"><title>CLM Dashboard</title><body style="min-height:100vh;display:grid;place-items:center;font:16px Arial;color:#b42318">${safeMessage}</body></html>`,
-      { status, headers: { "Content-Type": "text/html; charset=utf-8" } },
+      { status, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "private, no-store" } },
     );
   }
 }

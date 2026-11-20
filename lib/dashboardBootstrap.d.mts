@@ -6,4 +6,5 @@ export function createDashboardBootstrap<T>(load: (signal: AbortSignal) => Promi
 export function loadBootstrapState(signal: AbortSignal, options?: {
   fetcher?: typeof fetch;
   timeoutMs?: number;
+  scope?: { userId: string; role: string };
 }): Promise<string>;

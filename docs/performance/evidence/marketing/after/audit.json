@@ -1,0 +1,5986 @@
+{
+  "widths": [
+    320,
+    360,
+    375,
+    390,
+    430,
+    768,
+    820,
+    1024,
+    1280,
+    1366,
+    1440,
+    1536,
+    1920,
+    2560
+  ],
+  "heights": [
+    600,
+    700,
+    768,
+    844,
+    900,
+    1024,
+    1180,
+    600,
+    700,
+    768,
+    900,
+    900,
+    1080,
+    1080
+  ],
+  "zoomMethod": "CSS viewport divided by desktop browser zoom factor; Chromium layout equivalent, physical browser zoom UI untested",
+  "results": [
+    {
+      "key": "overview",
+      "screen": [
+        320,
+        600
+      ],
+      "zoom": 1,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-table-wrap",
+        "mk-table-wrap",
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 656,
+      "calendarY": null,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 3221,
+      "firstY": 596,
+      "overflowing": []
+    },
+    {
+      "key": "overview",
+      "screen": [
+        360,
+        700
+      ],
+      "zoom": 1,
+      "width": 360,
+      "visibleHeight": 700,
+      "nested": [
+        "mk-table-wrap",
+        "mk-table-wrap",
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Xem tất cả →"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 638,
+      "calendarY": null,
+      "documentWidth": 360,
+      "rootWidth": 332,
+      "height": 3167,
+      "firstY": 578,
+      "overflowing": []
+    },
+    {
+      "key": "overview",
+      "screen": [
+        375,
+        768
+      ],
+      "zoom": 1,
+      "width": 375,
+      "visibleHeight": 768,
+      "nested": [
+        "mk-table-wrap",
+        "mk-table-wrap",
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Xem tất cả →"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 638,
+      "calendarY": null,
+      "documentWidth": 375,
+      "rootWidth": 347,
+      "height": 3131,
+      "firstY": 578,
+      "overflowing": []
+    },
+    {
+      "key": "overview",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-table-wrap",
+        "mk-table-wrap",
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Xem tất cả →"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 638,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 3131,
+      "firstY": 578,
+      "overflowing": []
+    },
+    {
+      "key": "overview",
+      "screen": [
+        430,
+        900
+      ],
+      "zoom": 1,
+      "width": 430,
+      "visibleHeight": 900,
+      "nested": [
+        "mk-table-wrap",
+        "mk-table-wrap",
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Xem tất cả →"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 593,
+      "calendarY": null,
+      "documentWidth": 430,
+      "rootWidth": 402,
+      "height": 3068,
+      "firstY": 533,
+      "overflowing": []
+    },
+    {
+      "key": "overview",
+      "screen": [
+        768,
+        1024
+      ],
+      "zoom": 1,
+      "width": 768,
+      "visibleHeight": 1024,
+      "nested": [
+        "mk-table-wrap",
+        "mk-table-wrap",
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Xem tất cả →"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 432,
+      "calendarY": null,
+      "documentWidth": 768,
+      "rootWidth": 740,
+      "height": 2106,
+      "firstY": 368,
+      "overflowing": []
+    },
+    {
+      "key": "overview",
+      "screen": [
+        820,
+        1180
+      ],
+      "zoom": 1,
+      "width": 820,
+      "visibleHeight": 1180,
+      "nested": [
+        "mk-table-wrap",
+        "mk-table-wrap",
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Xem tất cả →",
+        "Mở Content Calendar →"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 432,
+      "calendarY": null,
+      "documentWidth": 820,
+      "rootWidth": 792,
+      "height": 2106,
+      "firstY": 368,
+      "overflowing": []
+    },
+    {
+      "key": "overview",
+      "screen": [
+        1024,
+        600
+      ],
+      "zoom": 1,
+      "width": 1024,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-table-wrap",
+        "mk-table-wrap",
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Xem tất cả →"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 438,
+      "calendarY": null,
+      "documentWidth": 1024,
+      "rootWidth": 788,
+      "height": 2052,
+      "firstY": 374,
+      "overflowing": []
+    },
+    {
+      "key": "overview",
+      "screen": [
+        1280,
+        700
+      ],
+      "zoom": 1,
+      "width": 1280,
+      "visibleHeight": 700,
+      "nested": [
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Xem tất cả →"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 420,
+      "calendarY": null,
+      "documentWidth": 1280,
+      "rootWidth": 1044,
+      "height": 1962,
+      "firstY": 356,
+      "overflowing": []
+    },
+    {
+      "key": "overview",
+      "screen": [
+        1366,
+        768
+      ],
+      "zoom": 1,
+      "width": 1366,
+      "visibleHeight": 768,
+      "nested": [
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Xem tất cả →"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 422,
+      "calendarY": null,
+      "documentWidth": 1366,
+      "rootWidth": 1130,
+      "height": 1964,
+      "firstY": 358,
+      "overflowing": []
+    },
+    {
+      "key": "overview",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1,
+      "width": 1440,
+      "visibleHeight": 900,
+      "nested": [
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Xem tất cả →"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 424,
+      "calendarY": null,
+      "documentWidth": 1440,
+      "rootWidth": 1204,
+      "height": 1966,
+      "firstY": 359,
+      "overflowing": []
+    },
+    {
+      "key": "overview",
+      "screen": [
+        1536,
+        900
+      ],
+      "zoom": 1,
+      "width": 1536,
+      "visibleHeight": 900,
+      "nested": [
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Xem tất cả →"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 424,
+      "calendarY": null,
+      "documentWidth": 1536,
+      "rootWidth": 1300,
+      "height": 1948,
+      "firstY": 360,
+      "overflowing": []
+    },
+    {
+      "key": "overview",
+      "screen": [
+        1920,
+        1080
+      ],
+      "zoom": 1,
+      "width": 1920,
+      "visibleHeight": 1080,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Xem tất cả →",
+        "Mở Content Calendar →"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 424,
+      "calendarY": null,
+      "documentWidth": 1920,
+      "rootWidth": 1684,
+      "height": 1857,
+      "firstY": 360,
+      "overflowing": []
+    },
+    {
+      "key": "overview",
+      "screen": [
+        2560,
+        1080
+      ],
+      "zoom": 1,
+      "width": 2560,
+      "visibleHeight": 1080,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Xem tất cả →",
+        "Mở Content Calendar →"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 424,
+      "calendarY": null,
+      "documentWidth": 2560,
+      "rootWidth": 2324,
+      "height": 1857,
+      "firstY": 360,
+      "overflowing": []
+    },
+    {
+      "key": "overview",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1.25,
+      "width": 1152,
+      "visibleHeight": 720,
+      "nested": [
+        "mk-table-wrap",
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Xem tất cả →"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 419,
+      "calendarY": null,
+      "documentWidth": 1152,
+      "rootWidth": 916,
+      "height": 1979,
+      "firstY": 354,
+      "overflowing": []
+    },
+    {
+      "key": "overview",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1.5,
+      "width": 960,
+      "visibleHeight": 600,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Xem tất cả →"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 554,
+      "calendarY": null,
+      "documentWidth": 960,
+      "rootWidth": 724,
+      "height": 2761,
+      "firstY": 490,
+      "overflowing": []
+    },
+    {
+      "key": "overview",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 2,
+      "width": 720,
+      "visibleHeight": 450,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 617,
+      "calendarY": null,
+      "documentWidth": 720,
+      "rootWidth": 692,
+      "height": 2954,
+      "firstY": 544,
+      "overflowing": []
+    },
+    {
+      "key": "overview",
+      "screen": [
+        640,
+        1200
+      ],
+      "zoom": 2,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-table-wrap",
+        "mk-table-wrap",
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 656,
+      "calendarY": null,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 3221,
+      "firstY": 596,
+      "overflowing": []
+    },
+    {
+      "key": "overview",
+      "screen": [
+        844,
+        390
+      ],
+      "zoom": 1,
+      "width": 844,
+      "visibleHeight": 390,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 526,
+      "calendarY": null,
+      "documentWidth": 844,
+      "rootWidth": 608,
+      "height": 2736,
+      "firstY": 466,
+      "overflowing": []
+    },
+    {
+      "key": "campaigns",
+      "screen": [
+        320,
+        600
+      ],
+      "zoom": 1,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Tìm Campaign",
+        "Tất cả trạng thái\nBản nháp\nChờ kích hoạt\nĐang hoạt động\nTạm dừng\nDừng khẩn cấp\nĐã hoàn thà"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 697,
+      "calendarY": null,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 995,
+      "firstY": 327,
+      "overflowing": []
+    },
+    {
+      "key": "campaigns",
+      "screen": [
+        360,
+        700
+      ],
+      "zoom": 1,
+      "width": 360,
+      "visibleHeight": 700,
+      "nested": [
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Tìm Campaign",
+        "Tất cả trạng thái\nBản nháp\nChờ kích hoạt\nĐang hoạt động\nTạm dừng\nDừng khẩn cấp\nĐã hoàn thà",
+        "Tất cả loại\nTheo mùa\nDuy trì liên tục",
+        "Tất cả team\nColorME Partnership"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 545,
+      "calendarY": null,
+      "documentWidth": 360,
+      "rootWidth": 332,
+      "height": 843,
+      "firstY": 327,
+      "overflowing": []
+    },
+    {
+      "key": "campaigns",
+      "screen": [
+        375,
+        768
+      ],
+      "zoom": 1,
+      "width": 375,
+      "visibleHeight": 768,
+      "nested": [
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Tìm Campaign",
+        "Tất cả trạng thái\nBản nháp\nChờ kích hoạt\nĐang hoạt động\nTạm dừng\nDừng khẩn cấp\nĐã hoàn thà",
+        "Tất cả loại\nTheo mùa\nDuy trì liên tục",
+        "Tất cả team\nColorME Partnership"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 545,
+      "calendarY": null,
+      "documentWidth": 375,
+      "rootWidth": 347,
+      "height": 843,
+      "firstY": 327,
+      "overflowing": []
+    },
+    {
+      "key": "campaigns",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Tìm Campaign",
+        "Tất cả trạng thái\nBản nháp\nChờ kích hoạt\nĐang hoạt động\nTạm dừng\nDừng khẩn cấp\nĐã hoàn thà",
+        "Tất cả loại\nTheo mùa\nDuy trì liên tục",
+        "Tất cả team\nColorME Partnership"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 545,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 844,
+      "firstY": 327,
+      "overflowing": []
+    },
+    {
+      "key": "campaigns",
+      "screen": [
+        430,
+        900
+      ],
+      "zoom": 1,
+      "width": 430,
+      "visibleHeight": 900,
+      "nested": [
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Tìm Campaign",
+        "Tất cả trạng thái\nBản nháp\nChờ kích hoạt\nĐang hoạt động\nTạm dừng\nDừng khẩn cấp\nĐã hoàn thà",
+        "Tất cả loại\nTheo mùa\nDuy trì liên tục",
+        "Tất cả team\nColorME Partnership"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 519,
+      "calendarY": null,
+      "documentWidth": 430,
+      "rootWidth": 402,
+      "height": 900,
+      "firstY": 301,
+      "overflowing": []
+    },
+    {
+      "key": "campaigns",
+      "screen": [
+        768,
+        1024
+      ],
+      "zoom": 1,
+      "width": 768,
+      "visibleHeight": 1024,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Tìm Campaign",
+        "Tất cả trạng thái\nBản nháp\nChờ kích hoạt\nĐang hoạt động\nTạm dừng\nDừng khẩn cấp\nĐã hoàn thà",
+        "Tất cả loại\nTheo mùa\nDuy trì liên tục",
+        "Tất cả team\nColorME Partnership"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 373,
+      "calendarY": null,
+      "documentWidth": 768,
+      "rootWidth": 740,
+      "height": 1024,
+      "firstY": 230,
+      "overflowing": []
+    },
+    {
+      "key": "campaigns",
+      "screen": [
+        820,
+        1180
+      ],
+      "zoom": 1,
+      "width": 820,
+      "visibleHeight": 1180,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Tìm Campaign",
+        "Tất cả trạng thái\nBản nháp\nChờ kích hoạt\nĐang hoạt động\nTạm dừng\nDừng khẩn cấp\nĐã hoàn thà",
+        "Tất cả loại\nTheo mùa\nDuy trì liên tục",
+        "Tất cả team\nColorME Partnership"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 373,
+      "calendarY": null,
+      "documentWidth": 820,
+      "rootWidth": 792,
+      "height": 1180,
+      "firstY": 230,
+      "overflowing": []
+    },
+    {
+      "key": "campaigns",
+      "screen": [
+        1024,
+        600
+      ],
+      "zoom": 1,
+      "width": 1024,
+      "visibleHeight": 600,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Tìm Campaign",
+        "Tất cả trạng thái\nBản nháp\nChờ kích hoạt\nĐang hoạt động\nTạm dừng\nDừng khẩn cấp\nĐã hoàn thà",
+        "Tất cả loại\nTheo mùa\nDuy trì liên tục",
+        "Tất cả team\nColorME Partnership"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 379,
+      "calendarY": null,
+      "documentWidth": 1024,
+      "rootWidth": 788,
+      "height": 600,
+      "firstY": 236,
+      "overflowing": []
+    },
+    {
+      "key": "campaigns",
+      "screen": [
+        1280,
+        700
+      ],
+      "zoom": 1,
+      "width": 1280,
+      "visibleHeight": 700,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Tìm Campaign",
+        "Tất cả trạng thái\nBản nháp\nChờ kích hoạt\nĐang hoạt động\nTạm dừng\nDừng khẩn cấp\nĐã hoàn thà",
+        "Tất cả loại\nTheo mùa\nDuy trì liên tục",
+        "Tất cả team\nColorME Partnership"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 380,
+      "calendarY": null,
+      "documentWidth": 1280,
+      "rootWidth": 1044,
+      "height": 700,
+      "firstY": 237,
+      "overflowing": []
+    },
+    {
+      "key": "campaigns",
+      "screen": [
+        1366,
+        768
+      ],
+      "zoom": 1,
+      "width": 1366,
+      "visibleHeight": 768,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Tìm Campaign",
+        "Tất cả trạng thái\nBản nháp\nChờ kích hoạt\nĐang hoạt động\nTạm dừng\nDừng khẩn cấp\nĐã hoàn thà",
+        "Tất cả loại\nTheo mùa\nDuy trì liên tục",
+        "Tất cả team\nColorME Partnership"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 382,
+      "calendarY": null,
+      "documentWidth": 1366,
+      "rootWidth": 1130,
+      "height": 768,
+      "firstY": 239,
+      "overflowing": []
+    },
+    {
+      "key": "campaigns",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1,
+      "width": 1440,
+      "visibleHeight": 900,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Tìm Campaign",
+        "Tất cả trạng thái\nBản nháp\nChờ kích hoạt\nĐang hoạt động\nTạm dừng\nDừng khẩn cấp\nĐã hoàn thà",
+        "Tất cả loại\nTheo mùa\nDuy trì liên tục",
+        "Tất cả team\nColorME Partnership"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 384,
+      "calendarY": null,
+      "documentWidth": 1440,
+      "rootWidth": 1204,
+      "height": 900,
+      "firstY": 241,
+      "overflowing": []
+    },
+    {
+      "key": "campaigns",
+      "screen": [
+        1536,
+        900
+      ],
+      "zoom": 1,
+      "width": 1536,
+      "visibleHeight": 900,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Tìm Campaign",
+        "Tất cả trạng thái\nBản nháp\nChờ kích hoạt\nĐang hoạt động\nTạm dừng\nDừng khẩn cấp\nĐã hoàn thà",
+        "Tất cả loại\nTheo mùa\nDuy trì liên tục",
+        "Tất cả team\nColorME Partnership"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 384,
+      "calendarY": null,
+      "documentWidth": 1536,
+      "rootWidth": 1300,
+      "height": 900,
+      "firstY": 242,
+      "overflowing": []
+    },
+    {
+      "key": "campaigns",
+      "screen": [
+        1920,
+        1080
+      ],
+      "zoom": 1,
+      "width": 1920,
+      "visibleHeight": 1080,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Tìm Campaign",
+        "Tất cả trạng thái\nBản nháp\nChờ kích hoạt\nĐang hoạt động\nTạm dừng\nDừng khẩn cấp\nĐã hoàn thà",
+        "Tất cả loại\nTheo mùa\nDuy trì liên tục",
+        "Tất cả team\nColorME Partnership"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 384,
+      "calendarY": null,
+      "documentWidth": 1920,
+      "rootWidth": 1684,
+      "height": 1080,
+      "firstY": 242,
+      "overflowing": []
+    },
+    {
+      "key": "campaigns",
+      "screen": [
+        2560,
+        1080
+      ],
+      "zoom": 1,
+      "width": 2560,
+      "visibleHeight": 1080,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Tìm Campaign",
+        "Tất cả trạng thái\nBản nháp\nChờ kích hoạt\nĐang hoạt động\nTạm dừng\nDừng khẩn cấp\nĐã hoàn thà",
+        "Tất cả loại\nTheo mùa\nDuy trì liên tục",
+        "Tất cả team\nColorME Partnership"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 384,
+      "calendarY": null,
+      "documentWidth": 2560,
+      "rootWidth": 2324,
+      "height": 1080,
+      "firstY": 242,
+      "overflowing": []
+    },
+    {
+      "key": "campaigns",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1.25,
+      "width": 1152,
+      "visibleHeight": 720,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Tìm Campaign",
+        "Tất cả trạng thái\nBản nháp\nChờ kích hoạt\nĐang hoạt động\nTạm dừng\nDừng khẩn cấp\nĐã hoàn thà",
+        "Tất cả loại\nTheo mùa\nDuy trì liên tục",
+        "Tất cả team\nColorME Partnership"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 379,
+      "calendarY": null,
+      "documentWidth": 1152,
+      "rootWidth": 916,
+      "height": 720,
+      "firstY": 236,
+      "overflowing": []
+    },
+    {
+      "key": "campaigns",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1.5,
+      "width": 960,
+      "visibleHeight": 600,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Tìm Campaign",
+        "Tất cả trạng thái\nBản nháp\nChờ kích hoạt\nĐang hoạt động\nTạm dừng\nDừng khẩn cấp\nĐã hoàn thà",
+        "Tất cả loại\nTheo mùa\nDuy trì liên tục",
+        "Tất cả team\nColorME Partnership"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 379,
+      "calendarY": null,
+      "documentWidth": 960,
+      "rootWidth": 724,
+      "height": 600,
+      "firstY": 236,
+      "overflowing": []
+    },
+    {
+      "key": "campaigns",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 2,
+      "width": 720,
+      "visibleHeight": 450,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Tìm Campaign",
+        "Tất cả trạng thái\nBản nháp\nChờ kích hoạt\nĐang hoạt động\nTạm dừng\nDừng khẩn cấp\nĐã hoàn thà",
+        "Tất cả loại\nTheo mùa\nDuy trì liên tục",
+        "Tất cả team\nColorME Partnership"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 452,
+      "calendarY": null,
+      "documentWidth": 720,
+      "rootWidth": 692,
+      "height": 717,
+      "firstY": 298,
+      "overflowing": []
+    },
+    {
+      "key": "campaigns",
+      "screen": [
+        640,
+        1200
+      ],
+      "zoom": 2,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Tìm Campaign",
+        "Tất cả trạng thái\nBản nháp\nChờ kích hoạt\nĐang hoạt động\nTạm dừng\nDừng khẩn cấp\nĐã hoàn thà"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 697,
+      "calendarY": null,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 995,
+      "firstY": 327,
+      "overflowing": []
+    },
+    {
+      "key": "campaigns",
+      "screen": [
+        844,
+        390
+      ],
+      "zoom": 1,
+      "width": 844,
+      "visibleHeight": 390,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Tạo Campaign",
+        "Tìm Campaign",
+        "Tất cả trạng thái\nBản nháp\nChờ kích hoạt\nĐang hoạt động\nTạm dừng\nDừng khẩn cấp\nĐã hoàn thà",
+        "Tất cả loại\nTheo mùa\nDuy trì liên tục"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 464,
+      "calendarY": null,
+      "documentWidth": 844,
+      "rootWidth": 608,
+      "height": 684,
+      "firstY": 253,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-create",
+      "screen": [
+        320,
+        600
+      ],
+      "zoom": 1,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Đóng biểu mẫu",
+        "Tên Campaign",
+        "Chọn team\nColorME Partnership"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 1644,
+      "calendarY": null,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 1942,
+      "firstY": 327,
+      "overflowing": []
+    },
+    {
+      "key": "agent",
+      "screen": [
+        320,
+        600
+      ],
+      "zoom": 1,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 1520,
+      "firstY": 641,
+      "overflowing": []
+    },
+    {
+      "key": "agent",
+      "screen": [
+        360,
+        700
+      ],
+      "zoom": 1,
+      "width": 360,
+      "visibleHeight": 700,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner",
+        "Knowledge Review"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 360,
+      "rootWidth": 332,
+      "height": 1394,
+      "firstY": 571,
+      "overflowing": []
+    },
+    {
+      "key": "agent",
+      "screen": [
+        375,
+        768
+      ],
+      "zoom": 1,
+      "width": 375,
+      "visibleHeight": 768,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner",
+        "Knowledge Review"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 375,
+      "rootWidth": 347,
+      "height": 1394,
+      "firstY": 571,
+      "overflowing": []
+    },
+    {
+      "key": "agent",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner",
+        "Knowledge Review"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 1394,
+      "firstY": 571,
+      "overflowing": []
+    },
+    {
+      "key": "agent",
+      "screen": [
+        430,
+        900
+      ],
+      "zoom": 1,
+      "width": 430,
+      "visibleHeight": 900,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner",
+        "Knowledge Review"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 430,
+      "rootWidth": 402,
+      "height": 1368,
+      "firstY": 545,
+      "overflowing": []
+    },
+    {
+      "key": "agent",
+      "screen": [
+        768,
+        1024
+      ],
+      "zoom": 1,
+      "width": 768,
+      "visibleHeight": 1024,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner",
+        "Knowledge Review",
+        "ColorMAP\nSharing\nMeme\nInsideME"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 768,
+      "rootWidth": 740,
+      "height": 1024,
+      "firstY": 435,
+      "overflowing": []
+    },
+    {
+      "key": "agent",
+      "screen": [
+        820,
+        1180
+      ],
+      "zoom": 1,
+      "width": 820,
+      "visibleHeight": 1180,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner",
+        "Knowledge Review",
+        "ColorMAP\nSharing\nMeme\nInsideME"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 820,
+      "rootWidth": 792,
+      "height": 1180,
+      "firstY": 435,
+      "overflowing": []
+    },
+    {
+      "key": "agent",
+      "screen": [
+        1024,
+        600
+      ],
+      "zoom": 1,
+      "width": 1024,
+      "visibleHeight": 600,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner",
+        "Knowledge Review",
+        "ColorMAP\nSharing\nMeme\nInsideME"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1024,
+      "rootWidth": 788,
+      "height": 967,
+      "firstY": 441,
+      "overflowing": []
+    },
+    {
+      "key": "agent",
+      "screen": [
+        1280,
+        700
+      ],
+      "zoom": 1,
+      "width": 1280,
+      "visibleHeight": 700,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner",
+        "Knowledge Review",
+        "ColorMAP\nSharing\nMeme\nInsideME"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1280,
+      "rootWidth": 1044,
+      "height": 968,
+      "firstY": 443,
+      "overflowing": []
+    },
+    {
+      "key": "agent",
+      "screen": [
+        1366,
+        768
+      ],
+      "zoom": 1,
+      "width": 1366,
+      "visibleHeight": 768,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner",
+        "Knowledge Review",
+        "ColorMAP\nSharing\nMeme\nInsideME"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1366,
+      "rootWidth": 1130,
+      "height": 970,
+      "firstY": 445,
+      "overflowing": []
+    },
+    {
+      "key": "agent",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1,
+      "width": 1440,
+      "visibleHeight": 900,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner",
+        "Knowledge Review",
+        "ColorMAP\nSharing\nMeme\nInsideME"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1440,
+      "rootWidth": 1204,
+      "height": 972,
+      "firstY": 446,
+      "overflowing": []
+    },
+    {
+      "key": "agent",
+      "screen": [
+        1536,
+        900
+      ],
+      "zoom": 1,
+      "width": 1536,
+      "visibleHeight": 900,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner",
+        "Knowledge Review",
+        "ColorMAP\nSharing\nMeme\nInsideME"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1536,
+      "rootWidth": 1300,
+      "height": 953,
+      "firstY": 447,
+      "overflowing": []
+    },
+    {
+      "key": "agent",
+      "screen": [
+        1920,
+        1080
+      ],
+      "zoom": 1,
+      "width": 1920,
+      "visibleHeight": 1080,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner",
+        "Knowledge Review",
+        "ColorMAP\nSharing\nMeme\nInsideME"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1920,
+      "rootWidth": 1684,
+      "height": 1080,
+      "firstY": 447,
+      "overflowing": []
+    },
+    {
+      "key": "agent",
+      "screen": [
+        2560,
+        1080
+      ],
+      "zoom": 1,
+      "width": 2560,
+      "visibleHeight": 1080,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner",
+        "Knowledge Review",
+        "ColorMAP\nSharing\nMeme\nInsideME"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 2560,
+      "rootWidth": 2324,
+      "height": 1080,
+      "firstY": 447,
+      "overflowing": []
+    },
+    {
+      "key": "agent",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1.25,
+      "width": 1152,
+      "visibleHeight": 720,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner",
+        "Knowledge Review",
+        "ColorMAP\nSharing\nMeme\nInsideME"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1152,
+      "rootWidth": 916,
+      "height": 967,
+      "firstY": 441,
+      "overflowing": []
+    },
+    {
+      "key": "agent",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1.5,
+      "width": 960,
+      "visibleHeight": 600,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner",
+        "Knowledge Review",
+        "ColorMAP\nSharing\nMeme\nInsideME"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 960,
+      "rootWidth": 724,
+      "height": 967,
+      "firstY": 441,
+      "overflowing": []
+    },
+    {
+      "key": "agent",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 2,
+      "width": 720,
+      "visibleHeight": 450,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 720,
+      "rootWidth": 692,
+      "height": 1307,
+      "firstY": 492,
+      "overflowing": []
+    },
+    {
+      "key": "agent",
+      "screen": [
+        640,
+        1200
+      ],
+      "zoom": 2,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 1520,
+      "firstY": 641,
+      "overflowing": []
+    },
+    {
+      "key": "agent",
+      "screen": [
+        844,
+        390
+      ],
+      "zoom": 1,
+      "width": 844,
+      "visibleHeight": 390,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 844,
+      "rootWidth": 608,
+      "height": 1179,
+      "firstY": 437,
+      "overflowing": []
+    },
+    {
+      "key": "agent / Research",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner",
+        "Knowledge Review"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 1394,
+      "firstY": 571,
+      "overflowing": []
+    },
+    {
+      "key": "agent / Idea Radar",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner",
+        "Knowledge Review"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 1019,
+      "firstY": 571,
+      "overflowing": []
+    },
+    {
+      "key": "agent / Weekly Planner",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner",
+        "Knowledge Review",
+        "Lọc 7 ngày từ · Việt Nam"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 934,
+      "firstY": 571,
+      "overflowing": []
+    },
+    {
+      "key": "agent / Knowledge Review",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Research",
+        "Idea Radar",
+        "Weekly Planner",
+        "Knowledge Review",
+        "Chọn team\nColorME Partnership",
+        "Tiêu đề nguồn"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 2699,
+      "firstY": 571,
+      "overflowing": []
+    },
+    {
+      "key": "studio",
+      "screen": [
+        320,
+        600
+      ],
+      "zoom": 1,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Nội dung mới",
+        "Đến trợ lý Studio"
+      ],
+      "canvasY": 643,
+      "libraryY": null,
+      "tableY": 4361,
+      "calendarY": null,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 4627,
+      "firstY": 531,
+      "overflowing": []
+    },
+    {
+      "key": "studio",
+      "screen": [
+        360,
+        700
+      ],
+      "zoom": 1,
+      "width": 360,
+      "visibleHeight": 700,
+      "nested": [
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Nội dung mới",
+        "Đến trợ lý Studio",
+        "Mở công cụ thiết kế"
+      ],
+      "canvasY": 605,
+      "libraryY": null,
+      "tableY": 4307,
+      "calendarY": null,
+      "documentWidth": 360,
+      "rootWidth": 332,
+      "height": 4573,
+      "firstY": 493,
+      "overflowing": []
+    },
+    {
+      "key": "studio",
+      "screen": [
+        375,
+        768
+      ],
+      "zoom": 1,
+      "width": 375,
+      "visibleHeight": 768,
+      "nested": [
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Nội dung mới",
+        "Đến trợ lý Studio",
+        "Mở công cụ thiết kế"
+      ],
+      "canvasY": 605,
+      "libraryY": null,
+      "tableY": 4241,
+      "calendarY": null,
+      "documentWidth": 375,
+      "rootWidth": 347,
+      "height": 4507,
+      "firstY": 493,
+      "overflowing": []
+    },
+    {
+      "key": "studio",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Nội dung mới",
+        "Đến trợ lý Studio",
+        "Mở công cụ thiết kế"
+      ],
+      "canvasY": 605,
+      "libraryY": null,
+      "tableY": 4239,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 4505,
+      "firstY": 493,
+      "overflowing": []
+    },
+    {
+      "key": "studio",
+      "screen": [
+        430,
+        900
+      ],
+      "zoom": 1,
+      "width": 430,
+      "visibleHeight": 900,
+      "nested": [
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Nội dung mới",
+        "Đến trợ lý Studio",
+        "Mở công cụ thiết kế"
+      ],
+      "canvasY": 585,
+      "libraryY": null,
+      "tableY": 4190,
+      "calendarY": null,
+      "documentWidth": 430,
+      "rootWidth": 402,
+      "height": 4457,
+      "firstY": 473,
+      "overflowing": []
+    },
+    {
+      "key": "studio",
+      "screen": [
+        768,
+        1024
+      ],
+      "zoom": 1,
+      "width": 768,
+      "visibleHeight": 1024,
+      "nested": [
+        "PRE"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Nội dung mới",
+        "Đến trợ lý Studio",
+        "Bỏ thay đổi · dùng máy chủ v1",
+        "Tạo variant",
+        "Xuất PNG tất cả trang",
+        "Zoom canvas",
+        "Fit canvas",
+        "Nền trang",
+        "Thêm text",
+        "Thêm shape",
+        "1. text",
+        "Khóa/mở lớp 1",
+        "2. image"
+      ],
+      "canvasY": 619,
+      "libraryY": null,
+      "tableY": 4080,
+      "calendarY": null,
+      "documentWidth": 768,
+      "rootWidth": 740,
+      "height": 4314,
+      "firstY": 362,
+      "overflowing": []
+    },
+    {
+      "key": "studio",
+      "screen": [
+        820,
+        1180
+      ],
+      "zoom": 1,
+      "width": 820,
+      "visibleHeight": 1180,
+      "nested": [
+        "PRE"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Nội dung mới",
+        "Đến trợ lý Studio",
+        "Bỏ thay đổi · dùng máy chủ v1",
+        "Tạo variant",
+        "Xuất PNG tất cả trang",
+        "Zoom canvas",
+        "Fit canvas",
+        "Nền trang",
+        "Thêm text",
+        "Thêm shape",
+        "1. text",
+        "Khóa/mở lớp 1",
+        "2. image"
+      ],
+      "canvasY": 619,
+      "libraryY": null,
+      "tableY": 4129,
+      "calendarY": null,
+      "documentWidth": 820,
+      "rootWidth": 792,
+      "height": 4362,
+      "firstY": 362,
+      "overflowing": []
+    },
+    {
+      "key": "studio",
+      "screen": [
+        1024,
+        600
+      ],
+      "zoom": 1,
+      "width": 1024,
+      "visibleHeight": 600,
+      "nested": [
+        "cr-inspector cr-edit",
+        "PRE"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Nội dung mới",
+        "Đến trợ lý Studio",
+        "Bỏ thay đổi · dùng máy chủ v1",
+        "Tạo variant",
+        "Xuất PNG tất cả trang"
+      ],
+      "canvasY": 625,
+      "libraryY": null,
+      "tableY": 3854,
+      "calendarY": null,
+      "documentWidth": 1024,
+      "rootWidth": 788,
+      "height": 4027,
+      "firstY": 368,
+      "overflowing": []
+    },
+    {
+      "key": "studio",
+      "screen": [
+        1280,
+        700
+      ],
+      "zoom": 1,
+      "width": 1280,
+      "visibleHeight": 700,
+      "nested": [
+        "cr-inspector cr-edit",
+        "PRE"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Nội dung mới",
+        "Bỏ thay đổi · dùng máy chủ v1",
+        "Tạo variant",
+        "Xuất PNG tất cả trang",
+        "Zoom canvas",
+        "Fit canvas",
+        "Nền trang",
+        "Thêm text",
+        "Độ rộng chat",
+        "Caption",
+        "Carousel",
+        "Chọn ảnh",
+        "Checklist gửi duyệt"
+      ],
+      "canvasY": 568,
+      "libraryY": null,
+      "tableY": 3426,
+      "calendarY": null,
+      "documentWidth": 1280,
+      "rootWidth": 1044,
+      "height": 3599,
+      "firstY": 311,
+      "overflowing": []
+    },
+    {
+      "key": "studio",
+      "screen": [
+        1366,
+        768
+      ],
+      "zoom": 1,
+      "width": 1366,
+      "visibleHeight": 768,
+      "nested": [
+        "cr-inspector cr-edit",
+        "PRE"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Nội dung mới",
+        "Bỏ thay đổi · dùng máy chủ v1",
+        "Tạo variant",
+        "Xuất PNG tất cả trang",
+        "Zoom canvas",
+        "Fit canvas",
+        "Nền trang",
+        "Thêm text",
+        "Thêm shape",
+        "1. text",
+        "Khóa/mở lớp 1",
+        "2. image",
+        "Khóa/mở lớp 2"
+      ],
+      "canvasY": 549,
+      "libraryY": null,
+      "tableY": 3446,
+      "calendarY": null,
+      "documentWidth": 1366,
+      "rootWidth": 1130,
+      "height": 3619,
+      "firstY": 313,
+      "overflowing": []
+    },
+    {
+      "key": "studio",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1,
+      "width": 1440,
+      "visibleHeight": 900,
+      "nested": [
+        "cr-inspector cr-edit",
+        "PRE"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Nội dung mới",
+        "Bỏ thay đổi · dùng máy chủ v1",
+        "Tạo variant",
+        "Xuất PNG tất cả trang",
+        "Zoom canvas",
+        "Fit canvas",
+        "Nền trang",
+        "Thêm text",
+        "Thêm shape",
+        "1. text",
+        "Khóa/mở lớp 1",
+        "2. image",
+        "Khóa/mở lớp 2"
+      ],
+      "canvasY": 522,
+      "libraryY": null,
+      "tableY": 3496,
+      "calendarY": null,
+      "documentWidth": 1440,
+      "rootWidth": 1204,
+      "height": 3669,
+      "firstY": 315,
+      "overflowing": []
+    },
+    {
+      "key": "studio",
+      "screen": [
+        1536,
+        900
+      ],
+      "zoom": 1,
+      "width": 1536,
+      "visibleHeight": 900,
+      "nested": [
+        "cr-inspector cr-edit",
+        "PRE"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Nội dung mới",
+        "Bỏ thay đổi · dùng máy chủ v1",
+        "Tạo variant",
+        "Xuất PNG tất cả trang",
+        "Zoom canvas",
+        "Fit canvas",
+        "Nền trang",
+        "Thêm text",
+        "Thêm shape",
+        "1. text",
+        "Khóa/mở lớp 1",
+        "2. image",
+        "Khóa/mở lớp 2"
+      ],
+      "canvasY": 522,
+      "libraryY": null,
+      "tableY": 3478,
+      "calendarY": null,
+      "documentWidth": 1536,
+      "rootWidth": 1300,
+      "height": 3651,
+      "firstY": 316,
+      "overflowing": []
+    },
+    {
+      "key": "studio",
+      "screen": [
+        1920,
+        1080
+      ],
+      "zoom": 1,
+      "width": 1920,
+      "visibleHeight": 1080,
+      "nested": [
+        "PRE"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Nội dung mới",
+        "Bỏ thay đổi · dùng máy chủ v1",
+        "Tạo variant",
+        "Xuất PNG tất cả trang",
+        "Zoom canvas",
+        "Fit canvas",
+        "Nền trang",
+        "Thêm text",
+        "Thêm shape",
+        "1. text",
+        "Khóa/mở lớp 1",
+        "2. image",
+        "Khóa/mở lớp 2"
+      ],
+      "canvasY": 522,
+      "libraryY": null,
+      "tableY": 3561,
+      "calendarY": null,
+      "documentWidth": 1920,
+      "rootWidth": 1684,
+      "height": 3734,
+      "firstY": 316,
+      "overflowing": []
+    },
+    {
+      "key": "studio",
+      "screen": [
+        2560,
+        1080
+      ],
+      "zoom": 1,
+      "width": 2560,
+      "visibleHeight": 1080,
+      "nested": [
+        "PRE"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Nội dung mới",
+        "Bỏ thay đổi · dùng máy chủ v1",
+        "Tạo variant",
+        "Xuất PNG tất cả trang",
+        "Zoom canvas",
+        "Fit canvas",
+        "Nền trang",
+        "Thêm text",
+        "Thêm shape",
+        "1. text",
+        "Khóa/mở lớp 1",
+        "2. image",
+        "Khóa/mở lớp 2"
+      ],
+      "canvasY": 522,
+      "libraryY": null,
+      "tableY": 3561,
+      "calendarY": null,
+      "documentWidth": 2560,
+      "rootWidth": 2324,
+      "height": 3734,
+      "firstY": 316,
+      "overflowing": []
+    },
+    {
+      "key": "studio",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1.25,
+      "width": 1152,
+      "visibleHeight": 720,
+      "nested": [
+        "cr-inspector cr-edit",
+        "PRE"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Nội dung mới",
+        "Đến trợ lý Studio",
+        "Bỏ thay đổi · dùng máy chủ v1",
+        "Tạo variant",
+        "Xuất PNG tất cả trang",
+        "Zoom canvas",
+        "Fit canvas",
+        "Nền trang",
+        "Thêm text",
+        "Thêm shape",
+        "1. text",
+        "Khóa/mở lớp 1"
+      ],
+      "canvasY": 575,
+      "libraryY": null,
+      "tableY": 3873,
+      "calendarY": null,
+      "documentWidth": 1152,
+      "rootWidth": 916,
+      "height": 4047,
+      "firstY": 368,
+      "overflowing": []
+    },
+    {
+      "key": "studio",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1.5,
+      "width": 960,
+      "visibleHeight": 600,
+      "nested": [
+        "cr-inspector cr-edit",
+        "PRE"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Nội dung mới",
+        "Đến trợ lý Studio",
+        "Bỏ thay đổi · dùng máy chủ v1",
+        "Tạo variant",
+        "Xuất PNG tất cả trang"
+      ],
+      "canvasY": 625,
+      "libraryY": null,
+      "tableY": 3854,
+      "calendarY": null,
+      "documentWidth": 960,
+      "rootWidth": 724,
+      "height": 4027,
+      "firstY": 368,
+      "overflowing": []
+    },
+    {
+      "key": "studio",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 2,
+      "width": 720,
+      "visibleHeight": 450,
+      "nested": [
+        "cr-inspector cr-edit",
+        "PRE"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Nội dung mới",
+        "Đến trợ lý Studio"
+      ],
+      "canvasY": 704,
+      "libraryY": null,
+      "tableY": 4186,
+      "calendarY": null,
+      "documentWidth": 720,
+      "rootWidth": 692,
+      "height": 4419,
+      "firstY": 432,
+      "overflowing": []
+    },
+    {
+      "key": "studio",
+      "screen": [
+        640,
+        1200
+      ],
+      "zoom": 2,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Nội dung mới",
+        "Đến trợ lý Studio"
+      ],
+      "canvasY": 643,
+      "libraryY": null,
+      "tableY": 4361,
+      "calendarY": null,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 4627,
+      "firstY": 531,
+      "overflowing": []
+    },
+    {
+      "key": "studio",
+      "screen": [
+        844,
+        390
+      ],
+      "zoom": 1,
+      "width": 844,
+      "visibleHeight": 390,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "+ Nội dung mới",
+        "Đến trợ lý Studio"
+      ],
+      "canvasY": 496,
+      "libraryY": null,
+      "tableY": 3406,
+      "calendarY": null,
+      "documentWidth": 844,
+      "rootWidth": 608,
+      "height": 3575,
+      "firstY": 385,
+      "overflowing": []
+    },
+    {
+      "key": "video-timeline",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "",
+        "Tạo Task trong Task hàng ngày",
+        "Mã Task có sẵn",
+        "Làm mới Task liên kết",
+        "Đóng Video Studio",
+        "Chuẩn bị bản duyệt xuất bản",
+        "Phạm vi nội dung"
+      ],
+      "canvasY": 605,
+      "libraryY": null,
+      "tableY": 4224,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 4490,
+      "firstY": 493,
+      "overflowing": []
+    },
+    {
+      "key": "calendar",
+      "screen": [
+        320,
+        600
+      ],
+      "zoom": 1,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-calendar-scroll"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 1054,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 1744,
+      "firstY": 367,
+      "overflowing": []
+    },
+    {
+      "key": "calendar",
+      "screen": [
+        360,
+        700
+      ],
+      "zoom": 1,
+      "width": 360,
+      "visibleHeight": 700,
+      "nested": [
+        "mk-calendar-scroll"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái",
+        "Tất cả tuyến bài\nColorMAP\nSharing\nMeme\nInsideME",
+        "Tất cả trạng thái\nBản nháp\nĐang chờ duyệt\nCần chỉnh sửa\nĐã duyệt · Hàng đợi nội bộ\nĐang gử"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 942,
+      "documentWidth": 360,
+      "rootWidth": 332,
+      "height": 1632,
+      "firstY": 349,
+      "overflowing": []
+    },
+    {
+      "key": "calendar",
+      "screen": [
+        375,
+        768
+      ],
+      "zoom": 1,
+      "width": 375,
+      "visibleHeight": 768,
+      "nested": [
+        "mk-calendar-scroll"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái",
+        "Tất cả tuyến bài\nColorMAP\nSharing\nMeme\nInsideME",
+        "Tất cả trạng thái\nBản nháp\nĐang chờ duyệt\nCần chỉnh sửa\nĐã duyệt · Hàng đợi nội bộ\nĐang gử",
+        "Ngày đang xem",
+        "Bộ lọc bổ sung"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 942,
+      "documentWidth": 375,
+      "rootWidth": 347,
+      "height": 1637,
+      "firstY": 349,
+      "overflowing": []
+    },
+    {
+      "key": "calendar",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-calendar-scroll"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái",
+        "Tất cả tuyến bài\nColorMAP\nSharing\nMeme\nInsideME",
+        "Tất cả trạng thái\nBản nháp\nĐang chờ duyệt\nCần chỉnh sửa\nĐã duyệt · Hàng đợi nội bộ\nĐang gử",
+        "Ngày đang xem",
+        "Bộ lọc bổ sung",
+        "",
+        ""
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 942,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 1671,
+      "firstY": 349,
+      "overflowing": []
+    },
+    {
+      "key": "calendar",
+      "screen": [
+        430,
+        900
+      ],
+      "zoom": 1,
+      "width": 430,
+      "visibleHeight": 900,
+      "nested": [
+        "mk-calendar-scroll"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái",
+        "Tất cả tuyến bài\nColorMAP\nSharing\nMeme\nInsideME",
+        "Tất cả trạng thái\nBản nháp\nĐang chờ duyệt\nCần chỉnh sửa\nĐã duyệt · Hàng đợi nội bộ\nĐang gử",
+        "Ngày đang xem",
+        "Bộ lọc bổ sung",
+        "",
+        "",
+        "Tháng trước",
+        "Tháng sau"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 864,
+      "documentWidth": 430,
+      "rootWidth": 402,
+      "height": 1619,
+      "firstY": 323,
+      "overflowing": []
+    },
+    {
+      "key": "calendar",
+      "screen": [
+        768,
+        1024
+      ],
+      "zoom": 1,
+      "width": 768,
+      "visibleHeight": 1024,
+      "nested": [
+        "mk-calendar-scroll"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái",
+        "Tất cả tuyến bài\nColorMAP\nSharing\nMeme\nInsideME",
+        "Tất cả trạng thái\nBản nháp\nĐang chờ duyệt\nCần chỉnh sửa\nĐã duyệt · Hàng đợi nội bộ\nĐang gử",
+        "Ngày đang xem",
+        "Bộ lọc bổ sung",
+        "",
+        "",
+        "Tháng trước",
+        "Tháng sau"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 597,
+      "documentWidth": 768,
+      "rootWidth": 740,
+      "height": 1411,
+      "firstY": 280,
+      "overflowing": []
+    },
+    {
+      "key": "calendar",
+      "screen": [
+        820,
+        1180
+      ],
+      "zoom": 1,
+      "width": 820,
+      "visibleHeight": 1180,
+      "nested": [
+        "mk-calendar-scroll"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái",
+        "Tất cả tuyến bài\nColorMAP\nSharing\nMeme\nInsideME",
+        "Tất cả trạng thái\nBản nháp\nĐang chờ duyệt\nCần chỉnh sửa\nĐã duyệt · Hàng đợi nội bộ\nĐang gử",
+        "Ngày đang xem",
+        "Bộ lọc bổ sung",
+        "",
+        "",
+        "Tháng trước",
+        "Tháng sau"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 597,
+      "documentWidth": 820,
+      "rootWidth": 792,
+      "height": 1470,
+      "firstY": 280,
+      "overflowing": []
+    },
+    {
+      "key": "calendar",
+      "screen": [
+        1024,
+        600
+      ],
+      "zoom": 1,
+      "width": 1024,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-calendar-scroll"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái",
+        "Tất cả tuyến bài\nColorMAP\nSharing\nMeme\nInsideME",
+        "Tất cả trạng thái\nBản nháp\nĐang chờ duyệt\nCần chỉnh sửa\nĐã duyệt · Hàng đợi nội bộ\nĐang gử",
+        "Ngày đang xem",
+        "Bộ lọc bổ sung",
+        "",
+        "",
+        "Tháng trước",
+        "Tháng sau"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 603,
+      "documentWidth": 1024,
+      "rootWidth": 788,
+      "height": 1236,
+      "firstY": 286,
+      "overflowing": []
+    },
+    {
+      "key": "calendar",
+      "screen": [
+        1280,
+        700
+      ],
+      "zoom": 1,
+      "width": 1280,
+      "visibleHeight": 700,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái",
+        "Tất cả tuyến bài\nColorMAP\nSharing\nMeme\nInsideME",
+        "Tất cả trạng thái\nBản nháp\nĐang chờ duyệt\nCần chỉnh sửa\nĐã duyệt · Hàng đợi nội bộ\nĐang gử",
+        "Ngày đang xem",
+        "Bộ lọc bổ sung",
+        "",
+        "",
+        "Tháng trước",
+        "Tháng sau"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 586,
+      "documentWidth": 1280,
+      "rootWidth": 1044,
+      "height": 1203,
+      "firstY": 287,
+      "overflowing": []
+    },
+    {
+      "key": "calendar",
+      "screen": [
+        1366,
+        768
+      ],
+      "zoom": 1,
+      "width": 1366,
+      "visibleHeight": 768,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái",
+        "Tất cả tuyến bài\nColorMAP\nSharing\nMeme\nInsideME",
+        "Tất cả trạng thái\nBản nháp\nĐang chờ duyệt\nCần chỉnh sửa\nĐã duyệt · Hàng đợi nội bộ\nĐang gử",
+        "Ngày đang xem",
+        "Bộ lọc bổ sung",
+        "",
+        "",
+        "Tháng trước",
+        "Tháng sau"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 588,
+      "documentWidth": 1366,
+      "rootWidth": 1130,
+      "height": 1210,
+      "firstY": 289,
+      "overflowing": []
+    },
+    {
+      "key": "calendar",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1,
+      "width": 1440,
+      "visibleHeight": 900,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái",
+        "Tất cả tuyến bài\nColorMAP\nSharing\nMeme\nInsideME",
+        "Tất cả trạng thái\nBản nháp\nĐang chờ duyệt\nCần chỉnh sửa\nĐã duyệt · Hàng đợi nội bộ\nĐang gử",
+        "Ngày đang xem",
+        "Bộ lọc bổ sung",
+        "",
+        "",
+        "Tháng trước",
+        "Tháng sau"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 590,
+      "documentWidth": 1440,
+      "rootWidth": 1204,
+      "height": 1271,
+      "firstY": 291,
+      "overflowing": []
+    },
+    {
+      "key": "calendar",
+      "screen": [
+        1536,
+        900
+      ],
+      "zoom": 1,
+      "width": 1536,
+      "visibleHeight": 900,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái",
+        "Tất cả tuyến bài\nColorMAP\nSharing\nMeme\nInsideME",
+        "Tất cả trạng thái\nBản nháp\nĐang chờ duyệt\nCần chỉnh sửa\nĐã duyệt · Hàng đợi nội bộ\nĐang gử",
+        "Ngày đang xem",
+        "Bộ lọc bổ sung",
+        "",
+        "",
+        "Tháng trước",
+        "Tháng sau"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 590,
+      "documentWidth": 1536,
+      "rootWidth": 1300,
+      "height": 1238,
+      "firstY": 292,
+      "overflowing": []
+    },
+    {
+      "key": "calendar",
+      "screen": [
+        1920,
+        1080
+      ],
+      "zoom": 1,
+      "width": 1920,
+      "visibleHeight": 1080,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái",
+        "Tất cả tuyến bài\nColorMAP\nSharing\nMeme\nInsideME",
+        "Tất cả trạng thái\nBản nháp\nĐang chờ duyệt\nCần chỉnh sửa\nĐã duyệt · Hàng đợi nội bộ\nĐang gử",
+        "Ngày đang xem",
+        "Bộ lọc bổ sung",
+        "",
+        "",
+        "Tháng trước",
+        "Tháng sau"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 590,
+      "documentWidth": 1920,
+      "rootWidth": 1684,
+      "height": 1319,
+      "firstY": 292,
+      "overflowing": []
+    },
+    {
+      "key": "calendar",
+      "screen": [
+        2560,
+        1080
+      ],
+      "zoom": 1,
+      "width": 2560,
+      "visibleHeight": 1080,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái",
+        "Tất cả tuyến bài\nColorMAP\nSharing\nMeme\nInsideME",
+        "Tất cả trạng thái\nBản nháp\nĐang chờ duyệt\nCần chỉnh sửa\nĐã duyệt · Hàng đợi nội bộ\nĐang gử",
+        "Ngày đang xem",
+        "Bộ lọc bổ sung",
+        "",
+        "",
+        "Tháng trước",
+        "Tháng sau"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 590,
+      "documentWidth": 2560,
+      "rootWidth": 2324,
+      "height": 1319,
+      "firstY": 292,
+      "overflowing": []
+    },
+    {
+      "key": "calendar",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1.25,
+      "width": 1152,
+      "visibleHeight": 720,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái",
+        "Tất cả tuyến bài\nColorMAP\nSharing\nMeme\nInsideME",
+        "Tất cả trạng thái\nBản nháp\nĐang chờ duyệt\nCần chỉnh sửa\nĐã duyệt · Hàng đợi nội bộ\nĐang gử",
+        "Ngày đang xem",
+        "Bộ lọc bổ sung",
+        "",
+        "",
+        "Tháng trước",
+        "Tháng sau"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 585,
+      "documentWidth": 1152,
+      "rootWidth": 916,
+      "height": 1218,
+      "firstY": 286,
+      "overflowing": []
+    },
+    {
+      "key": "calendar",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1.5,
+      "width": 960,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-calendar-scroll"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái",
+        "Tất cả tuyến bài\nColorMAP\nSharing\nMeme\nInsideME",
+        "Tất cả trạng thái\nBản nháp\nĐang chờ duyệt\nCần chỉnh sửa\nĐã duyệt · Hàng đợi nội bộ\nĐang gử",
+        "Ngày đang xem",
+        "Bộ lọc bổ sung",
+        "",
+        "",
+        "Tháng trước",
+        "Tháng sau"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 603,
+      "documentWidth": 960,
+      "rootWidth": 724,
+      "height": 1236,
+      "firstY": 286,
+      "overflowing": []
+    },
+    {
+      "key": "calendar",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 2,
+      "width": 720,
+      "visibleHeight": 450,
+      "nested": [
+        "mk-calendar-scroll"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 674,
+      "documentWidth": 720,
+      "rootWidth": 692,
+      "height": 1367,
+      "firstY": 294,
+      "overflowing": []
+    },
+    {
+      "key": "calendar",
+      "screen": [
+        640,
+        1200
+      ],
+      "zoom": 2,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-calendar-scroll"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 1054,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 1744,
+      "firstY": 367,
+      "overflowing": []
+    },
+    {
+      "key": "calendar",
+      "screen": [
+        844,
+        390
+      ],
+      "zoom": 1,
+      "width": 844,
+      "visibleHeight": 390,
+      "nested": [
+        "mk-calendar-scroll"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 680,
+      "documentWidth": 844,
+      "rootWidth": 608,
+      "height": 1310,
+      "firstY": 288,
+      "overflowing": []
+    },
+    {
+      "key": "calendar-week",
+      "screen": [
+        320,
+        600
+      ],
+      "zoom": 1,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-calendar-scroll"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tháng",
+        "Tuần",
+        "Danh sách",
+        "Ảnh thu nhỏ từ bản duyệt",
+        "Làm mới trạng thái"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": 1054,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 1433,
+      "firstY": 367,
+      "overflowing": []
+    },
+    {
+      "key": "calendar-detail",
+      "screen": [
+        320,
+        600
+      ],
+      "zoom": 1,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-table-wrap",
+        "mk-dialog"
+      ],
+      "aboveFoldControls": [
+        "Tất cả tuyến bài\nColorMAP\nSharing\nMeme\nInsideME",
+        "Tất cả trạng thái\nBản nháp\nĐang chờ duyệt\nCần chỉnh sửa\nĐã duyệt · Hàng đợi nội bộ\nĐang gử",
+        "Bộ lọc bổ sung",
+        "",
+        "",
+        "Gặp gỡ đội ngũ sáng tạo",
+        "Đóng chi tiết",
+        "Giờ đề xuất mới · giờ Việt Nam"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 865,
+      "calendarY": null,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 1149,
+      "firstY": 367,
+      "overflowing": []
+    },
+    {
+      "key": "assets",
+      "screen": [
+        320,
+        600
+      ],
+      "zoom": 1,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc",
+        "",
+        "Tìm ảnh / tag"
+      ],
+      "canvasY": null,
+      "libraryY": 737,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 1297,
+      "firstY": 441,
+      "overflowing": []
+    },
+    {
+      "key": "assets",
+      "screen": [
+        360,
+        700
+      ],
+      "zoom": 1,
+      "width": 360,
+      "visibleHeight": 700,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc",
+        "",
+        "",
+        "",
+        "Tìm ảnh / tag",
+        "Tất cả quyền\nneeds_review\napproved\ninternal_only\nrevoked",
+        "Lý do review quyền ảnh"
+      ],
+      "canvasY": null,
+      "libraryY": 661,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 360,
+      "rootWidth": 332,
+      "height": 1200,
+      "firstY": 441,
+      "overflowing": []
+    },
+    {
+      "key": "assets",
+      "screen": [
+        375,
+        768
+      ],
+      "zoom": 1,
+      "width": 375,
+      "visibleHeight": 768,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc",
+        "",
+        "",
+        "",
+        "",
+        "Tìm ảnh / tag",
+        "Tất cả quyền\nneeds_review\napproved\ninternal_only\nrevoked",
+        "Lý do review quyền ảnh"
+      ],
+      "canvasY": null,
+      "libraryY": 640,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 375,
+      "rootWidth": 347,
+      "height": 1179,
+      "firstY": 420,
+      "overflowing": []
+    },
+    {
+      "key": "assets",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc",
+        "",
+        "",
+        "",
+        "",
+        "Tìm ảnh / tag",
+        "Tất cả quyền\nneeds_review\napproved\ninternal_only\nrevoked",
+        "Lý do review quyền ảnh"
+      ],
+      "canvasY": null,
+      "libraryY": 640,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 1139,
+      "firstY": 420,
+      "overflowing": []
+    },
+    {
+      "key": "assets",
+      "screen": [
+        430,
+        900
+      ],
+      "zoom": 1,
+      "width": 430,
+      "visibleHeight": 900,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc",
+        "",
+        "",
+        "",
+        "",
+        "Tìm ảnh / tag",
+        "Tất cả quyền\nneeds_review\napproved\ninternal_only\nrevoked",
+        "Lý do review quyền ảnh"
+      ],
+      "canvasY": null,
+      "libraryY": 614,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 430,
+      "rootWidth": 402,
+      "height": 1113,
+      "firstY": 394,
+      "overflowing": []
+    },
+    {
+      "key": "assets",
+      "screen": [
+        768,
+        1024
+      ],
+      "zoom": 1,
+      "width": 768,
+      "visibleHeight": 1024,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Tìm ảnh / tag",
+        "Tất cả quyền\nneeds_review\napproved\ninternal_only\nrevoked"
+      ],
+      "canvasY": null,
+      "libraryY": 518,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 768,
+      "rootWidth": 740,
+      "height": 1024,
+      "firstY": 375,
+      "overflowing": []
+    },
+    {
+      "key": "assets",
+      "screen": [
+        820,
+        1180
+      ],
+      "zoom": 1,
+      "width": 820,
+      "visibleHeight": 1180,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Tìm ảnh / tag",
+        "Tất cả quyền\nneeds_review\napproved\ninternal_only\nrevoked"
+      ],
+      "canvasY": null,
+      "libraryY": 518,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 820,
+      "rootWidth": 792,
+      "height": 1180,
+      "firstY": 375,
+      "overflowing": []
+    },
+    {
+      "key": "assets",
+      "screen": [
+        1024,
+        600
+      ],
+      "zoom": 1,
+      "width": 1024,
+      "visibleHeight": 600,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc",
+        "",
+        "",
+        "Tìm ảnh / tag",
+        "Tất cả quyền\nneeds_review\napproved\ninternal_only\nrevoked",
+        "Lý do review quyền ảnh"
+      ],
+      "canvasY": null,
+      "libraryY": 524,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1024,
+      "rootWidth": 788,
+      "height": 1089,
+      "firstY": 381,
+      "overflowing": []
+    },
+    {
+      "key": "assets",
+      "screen": [
+        1280,
+        700
+      ],
+      "zoom": 1,
+      "width": 1280,
+      "visibleHeight": 700,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc",
+        "",
+        "",
+        "",
+        "",
+        "Tìm ảnh / tag",
+        "Tất cả quyền\nneeds_review\napproved\ninternal_only\nrevoked",
+        "Lý do review quyền ảnh"
+      ],
+      "canvasY": null,
+      "libraryY": 525,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1280,
+      "rootWidth": 1044,
+      "height": 1090,
+      "firstY": 382,
+      "overflowing": []
+    },
+    {
+      "key": "assets",
+      "screen": [
+        1366,
+        768
+      ],
+      "zoom": 1,
+      "width": 1366,
+      "visibleHeight": 768,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc",
+        "",
+        "",
+        "",
+        "",
+        "Tìm ảnh / tag",
+        "Tất cả quyền\nneeds_review\napproved\ninternal_only\nrevoked",
+        "Lý do review quyền ảnh"
+      ],
+      "canvasY": null,
+      "libraryY": 527,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1366,
+      "rootWidth": 1130,
+      "height": 1031,
+      "firstY": 384,
+      "overflowing": []
+    },
+    {
+      "key": "assets",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1,
+      "width": 1440,
+      "visibleHeight": 900,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Tìm ảnh / tag",
+        "Tất cả quyền\nneeds_review\napproved\ninternal_only\nrevoked",
+        "Lý do review quyền ảnh"
+      ],
+      "canvasY": null,
+      "libraryY": 529,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1440,
+      "rootWidth": 1204,
+      "height": 1012,
+      "firstY": 386,
+      "overflowing": []
+    },
+    {
+      "key": "assets",
+      "screen": [
+        1536,
+        900
+      ],
+      "zoom": 1,
+      "width": 1536,
+      "visibleHeight": 900,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Tìm ảnh / tag",
+        "Tất cả quyền\nneeds_review\napproved\ninternal_only\nrevoked",
+        "Lý do review quyền ảnh"
+      ],
+      "canvasY": null,
+      "libraryY": 529,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1536,
+      "rootWidth": 1300,
+      "height": 1094,
+      "firstY": 386,
+      "overflowing": []
+    },
+    {
+      "key": "assets",
+      "screen": [
+        1920,
+        1080
+      ],
+      "zoom": 1,
+      "width": 1920,
+      "visibleHeight": 1080,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Tìm ảnh / tag",
+        "Tất cả quyền\nneeds_review\napproved\ninternal_only\nrevoked"
+      ],
+      "canvasY": null,
+      "libraryY": 529,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1920,
+      "rootWidth": 1684,
+      "height": 1080,
+      "firstY": 386,
+      "overflowing": []
+    },
+    {
+      "key": "assets",
+      "screen": [
+        2560,
+        1080
+      ],
+      "zoom": 1,
+      "width": 2560,
+      "visibleHeight": 1080,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Tìm ảnh / tag",
+        "Tất cả quyền\nneeds_review\napproved\ninternal_only\nrevoked"
+      ],
+      "canvasY": null,
+      "libraryY": 529,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 2560,
+      "rootWidth": 2324,
+      "height": 1094,
+      "firstY": 386,
+      "overflowing": []
+    },
+    {
+      "key": "assets",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1.25,
+      "width": 1152,
+      "visibleHeight": 720,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc",
+        "",
+        "",
+        "",
+        "",
+        "Tìm ảnh / tag",
+        "Tất cả quyền\nneeds_review\napproved\ninternal_only\nrevoked",
+        "Lý do review quyền ảnh"
+      ],
+      "canvasY": null,
+      "libraryY": 524,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1152,
+      "rootWidth": 916,
+      "height": 1007,
+      "firstY": 381,
+      "overflowing": []
+    },
+    {
+      "key": "assets",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1.5,
+      "width": 960,
+      "visibleHeight": 600,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc",
+        "",
+        "",
+        "Tìm ảnh / tag",
+        "Tất cả quyền\nneeds_review\napproved\ninternal_only\nrevoked",
+        "Lý do review quyền ảnh"
+      ],
+      "canvasY": null,
+      "libraryY": 524,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 960,
+      "rootWidth": 724,
+      "height": 967,
+      "firstY": 381,
+      "overflowing": []
+    },
+    {
+      "key": "assets",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 2,
+      "width": 720,
+      "visibleHeight": 450,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc"
+      ],
+      "canvasY": null,
+      "libraryY": 537,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 720,
+      "rootWidth": 692,
+      "height": 1080,
+      "firstY": 383,
+      "overflowing": []
+    },
+    {
+      "key": "assets",
+      "screen": [
+        640,
+        1200
+      ],
+      "zoom": 2,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc",
+        "",
+        "Tìm ảnh / tag"
+      ],
+      "canvasY": null,
+      "libraryY": 737,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 1297,
+      "firstY": 441,
+      "overflowing": []
+    },
+    {
+      "key": "assets",
+      "screen": [
+        844,
+        390
+      ],
+      "zoom": 1,
+      "width": 844,
+      "visibleHeight": 390,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc"
+      ],
+      "canvasY": null,
+      "libraryY": 537,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 844,
+      "rootWidth": 608,
+      "height": 1016,
+      "firstY": 398,
+      "overflowing": []
+    },
+    {
+      "key": "assets / Assets",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc",
+        "",
+        "",
+        "",
+        "",
+        "Tìm ảnh / tag",
+        "Tất cả quyền\nneeds_review\napproved\ninternal_only\nrevoked",
+        "Lý do review quyền ảnh"
+      ],
+      "canvasY": null,
+      "libraryY": 640,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 1139,
+      "firstY": 420,
+      "overflowing": []
+    },
+    {
+      "key": "assets / Drive Folders",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 844,
+      "firstY": 340,
+      "overflowing": []
+    },
+    {
+      "key": "assets / Templates",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Lý do duyệt template"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 844,
+      "firstY": 340,
+      "overflowing": []
+    },
+    {
+      "key": "assets / Brand Kit",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Master\nTeam\nPost"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 2461,
+      "firstY": 340,
+      "overflowing": []
+    },
+    {
+      "key": "asset-upload",
+      "screen": [
+        320,
+        600
+      ],
+      "zoom": 1,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Assets",
+        "Drive Folders",
+        "Templates",
+        "Brand Kit",
+        "Upload ảnh gốc",
+        "ColorME Partnership"
+      ],
+      "canvasY": null,
+      "libraryY": 1364,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 1924,
+      "firstY": 1069,
+      "overflowing": []
+    },
+    {
+      "key": "reports",
+      "screen": [
+        320,
+        600
+      ],
+      "zoom": 1,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 1608,
+      "firstY": 296,
+      "overflowing": []
+    },
+    {
+      "key": "reports",
+      "screen": [
+        360,
+        700
+      ],
+      "zoom": 1,
+      "width": 360,
+      "visibleHeight": 700,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 360,
+      "rootWidth": 332,
+      "height": 1548,
+      "firstY": 275,
+      "overflowing": []
+    },
+    {
+      "key": "reports",
+      "screen": [
+        375,
+        768
+      ],
+      "zoom": 1,
+      "width": 375,
+      "visibleHeight": 768,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 375,
+      "rootWidth": 347,
+      "height": 1548,
+      "firstY": 275,
+      "overflowing": []
+    },
+    {
+      "key": "reports",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tên báo cáo"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 1548,
+      "firstY": 275,
+      "overflowing": []
+    },
+    {
+      "key": "reports",
+      "screen": [
+        430,
+        900
+      ],
+      "zoom": 1,
+      "width": 430,
+      "visibleHeight": 900,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tên báo cáo",
+        "Chọn team\nColorME Partnership",
+        "Toàn team\nNgày hội thiết kế"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 430,
+      "rootWidth": 402,
+      "height": 1483,
+      "firstY": 249,
+      "overflowing": []
+    },
+    {
+      "key": "reports",
+      "screen": [
+        768,
+        1024
+      ],
+      "zoom": 1,
+      "width": 768,
+      "visibleHeight": 1024,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tên báo cáo",
+        "Chọn team\nColorME Partnership",
+        "Toàn team\nNgày hội thiết kế",
+        "Tuần · 7 ngày\nTháng · trọn tháng",
+        "Ngày bắt đầu báo cáo",
+        "Ngày kết thúc báo cáo",
+        "Chốt báo cáo"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 768,
+      "rootWidth": 740,
+      "height": 1024,
+      "firstY": 230,
+      "overflowing": []
+    },
+    {
+      "key": "reports",
+      "screen": [
+        820,
+        1180
+      ],
+      "zoom": 1,
+      "width": 820,
+      "visibleHeight": 1180,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tên báo cáo",
+        "Chọn team\nColorME Partnership",
+        "Toàn team\nNgày hội thiết kế",
+        "Tuần · 7 ngày\nTháng · trọn tháng",
+        "Ngày bắt đầu báo cáo",
+        "Ngày kết thúc báo cáo",
+        "Chốt báo cáo"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 820,
+      "rootWidth": 792,
+      "height": 1180,
+      "firstY": 230,
+      "overflowing": []
+    },
+    {
+      "key": "reports",
+      "screen": [
+        1024,
+        600
+      ],
+      "zoom": 1,
+      "width": 1024,
+      "visibleHeight": 600,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tên báo cáo",
+        "Chọn team\nColorME Partnership",
+        "Toàn team\nNgày hội thiết kế",
+        "Tuần · 7 ngày\nTháng · trọn tháng"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1024,
+      "rootWidth": 788,
+      "height": 944,
+      "firstY": 236,
+      "overflowing": []
+    },
+    {
+      "key": "reports",
+      "screen": [
+        1280,
+        700
+      ],
+      "zoom": 1,
+      "width": 1280,
+      "visibleHeight": 700,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tên báo cáo",
+        "Chọn team\nColorME Partnership",
+        "Toàn team\nNgày hội thiết kế",
+        "Tuần · 7 ngày\nTháng · trọn tháng",
+        "Ngày bắt đầu báo cáo",
+        "Ngày kết thúc báo cáo"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1280,
+      "rootWidth": 1044,
+      "height": 908,
+      "firstY": 237,
+      "overflowing": []
+    },
+    {
+      "key": "reports",
+      "screen": [
+        1366,
+        768
+      ],
+      "zoom": 1,
+      "width": 1366,
+      "visibleHeight": 768,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tên báo cáo",
+        "Chọn team\nColorME Partnership",
+        "Toàn team\nNgày hội thiết kế",
+        "Tuần · 7 ngày\nTháng · trọn tháng",
+        "Ngày bắt đầu báo cáo",
+        "Ngày kết thúc báo cáo",
+        "Chốt báo cáo"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1366,
+      "rootWidth": 1130,
+      "height": 910,
+      "firstY": 239,
+      "overflowing": []
+    },
+    {
+      "key": "reports",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1,
+      "width": 1440,
+      "visibleHeight": 900,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tên báo cáo",
+        "Chọn team\nColorME Partnership",
+        "Toàn team\nNgày hội thiết kế",
+        "Tuần · 7 ngày\nTháng · trọn tháng",
+        "Ngày bắt đầu báo cáo",
+        "Ngày kết thúc báo cáo",
+        "Chốt báo cáo"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1440,
+      "rootWidth": 1204,
+      "height": 900,
+      "firstY": 241,
+      "overflowing": []
+    },
+    {
+      "key": "reports",
+      "screen": [
+        1536,
+        900
+      ],
+      "zoom": 1,
+      "width": 1536,
+      "visibleHeight": 900,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tên báo cáo",
+        "Chọn team\nColorME Partnership",
+        "Toàn team\nNgày hội thiết kế",
+        "Tuần · 7 ngày\nTháng · trọn tháng",
+        "Ngày bắt đầu báo cáo",
+        "Ngày kết thúc báo cáo",
+        "Chốt báo cáo"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1536,
+      "rootWidth": 1300,
+      "height": 900,
+      "firstY": 242,
+      "overflowing": []
+    },
+    {
+      "key": "reports",
+      "screen": [
+        1920,
+        1080
+      ],
+      "zoom": 1,
+      "width": 1920,
+      "visibleHeight": 1080,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tên báo cáo",
+        "Chọn team\nColorME Partnership",
+        "Toàn team\nNgày hội thiết kế",
+        "Tuần · 7 ngày\nTháng · trọn tháng",
+        "Ngày bắt đầu báo cáo",
+        "Ngày kết thúc báo cáo",
+        "Chốt báo cáo"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1920,
+      "rootWidth": 1684,
+      "height": 1080,
+      "firstY": 242,
+      "overflowing": []
+    },
+    {
+      "key": "reports",
+      "screen": [
+        2560,
+        1080
+      ],
+      "zoom": 1,
+      "width": 2560,
+      "visibleHeight": 1080,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tên báo cáo",
+        "Chọn team\nColorME Partnership",
+        "Toàn team\nNgày hội thiết kế",
+        "Tuần · 7 ngày\nTháng · trọn tháng",
+        "Ngày bắt đầu báo cáo",
+        "Ngày kết thúc báo cáo",
+        "Chốt báo cáo"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 2560,
+      "rootWidth": 2324,
+      "height": 1080,
+      "firstY": 242,
+      "overflowing": []
+    },
+    {
+      "key": "reports",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1.25,
+      "width": 1152,
+      "visibleHeight": 720,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Tên báo cáo",
+        "Chọn team\nColorME Partnership",
+        "Toàn team\nNgày hội thiết kế",
+        "Tuần · 7 ngày\nTháng · trọn tháng",
+        "Ngày bắt đầu báo cáo",
+        "Ngày kết thúc báo cáo"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1152,
+      "rootWidth": 916,
+      "height": 944,
+      "firstY": 236,
+      "overflowing": []
+    },
+    {
+      "key": "reports",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1.5,
+      "width": 960,
+      "visibleHeight": 600,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 960,
+      "rootWidth": 724,
+      "height": 1059,
+      "firstY": 236,
+      "overflowing": []
+    },
+    {
+      "key": "reports",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 2,
+      "width": 720,
+      "visibleHeight": 450,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 720,
+      "rootWidth": 692,
+      "height": 1518,
+      "firstY": 238,
+      "overflowing": []
+    },
+    {
+      "key": "reports",
+      "screen": [
+        640,
+        1200
+      ],
+      "zoom": 2,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 1608,
+      "firstY": 296,
+      "overflowing": []
+    },
+    {
+      "key": "reports",
+      "screen": [
+        844,
+        390
+      ],
+      "zoom": 1,
+      "width": 844,
+      "visibleHeight": 390,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 844,
+      "rootWidth": 608,
+      "height": 1062,
+      "firstY": 253,
+      "overflowing": []
+    },
+    {
+      "key": "approvals",
+      "screen": [
+        320,
+        600
+      ],
+      "zoom": 1,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 1489,
+      "firstY": 453,
+      "overflowing": []
+    },
+    {
+      "key": "approvals",
+      "screen": [
+        360,
+        700
+      ],
+      "zoom": 1,
+      "width": 360,
+      "visibleHeight": 700,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 360,
+      "rootWidth": 332,
+      "height": 1419,
+      "firstY": 432,
+      "overflowing": []
+    },
+    {
+      "key": "approvals",
+      "screen": [
+        375,
+        768
+      ],
+      "zoom": 1,
+      "width": 375,
+      "visibleHeight": 768,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 375,
+      "rootWidth": 347,
+      "height": 1398,
+      "firstY": 432,
+      "overflowing": []
+    },
+    {
+      "key": "approvals",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 1398,
+      "firstY": 432,
+      "overflowing": []
+    },
+    {
+      "key": "approvals",
+      "screen": [
+        430,
+        900
+      ],
+      "zoom": 1,
+      "width": 430,
+      "visibleHeight": 900,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 430,
+      "rootWidth": 402,
+      "height": 1315,
+      "firstY": 388,
+      "overflowing": []
+    },
+    {
+      "key": "approvals",
+      "screen": [
+        768,
+        1024
+      ],
+      "zoom": 1,
+      "width": 768,
+      "visibleHeight": 1024,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý",
+        "Tải lại thông báo"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 768,
+      "rootWidth": 740,
+      "height": 1218,
+      "firstY": 345,
+      "overflowing": []
+    },
+    {
+      "key": "approvals",
+      "screen": [
+        820,
+        1180
+      ],
+      "zoom": 1,
+      "width": 820,
+      "visibleHeight": 1180,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý",
+        "Tải lại thông báo"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 820,
+      "rootWidth": 792,
+      "height": 1180,
+      "firstY": 345,
+      "overflowing": []
+    },
+    {
+      "key": "approvals",
+      "screen": [
+        1024,
+        600
+      ],
+      "zoom": 1,
+      "width": 1024,
+      "visibleHeight": 600,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1024,
+      "rootWidth": 788,
+      "height": 1125,
+      "firstY": 351,
+      "overflowing": []
+    },
+    {
+      "key": "approvals",
+      "screen": [
+        1280,
+        700
+      ],
+      "zoom": 1,
+      "width": 1280,
+      "visibleHeight": 700,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1280,
+      "rootWidth": 1044,
+      "height": 1126,
+      "firstY": 352,
+      "overflowing": []
+    },
+    {
+      "key": "approvals",
+      "screen": [
+        1366,
+        768
+      ],
+      "zoom": 1,
+      "width": 1366,
+      "visibleHeight": 768,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1366,
+      "rootWidth": 1130,
+      "height": 1128,
+      "firstY": 354,
+      "overflowing": []
+    },
+    {
+      "key": "approvals",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1,
+      "width": 1440,
+      "visibleHeight": 900,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1440,
+      "rootWidth": 1204,
+      "height": 1130,
+      "firstY": 356,
+      "overflowing": []
+    },
+    {
+      "key": "approvals",
+      "screen": [
+        1536,
+        900
+      ],
+      "zoom": 1,
+      "width": 1536,
+      "visibleHeight": 900,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1536,
+      "rootWidth": 1300,
+      "height": 1130,
+      "firstY": 356,
+      "overflowing": []
+    },
+    {
+      "key": "approvals",
+      "screen": [
+        1920,
+        1080
+      ],
+      "zoom": 1,
+      "width": 1920,
+      "visibleHeight": 1080,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý",
+        "Tải lại thông báo"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1920,
+      "rootWidth": 1684,
+      "height": 1112,
+      "firstY": 356,
+      "overflowing": []
+    },
+    {
+      "key": "approvals",
+      "screen": [
+        2560,
+        1080
+      ],
+      "zoom": 1,
+      "width": 2560,
+      "visibleHeight": 1080,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý",
+        "Tải lại thông báo"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 2560,
+      "rootWidth": 2324,
+      "height": 1112,
+      "firstY": 356,
+      "overflowing": []
+    },
+    {
+      "key": "approvals",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1.25,
+      "width": 1152,
+      "visibleHeight": 720,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 1152,
+      "rootWidth": 916,
+      "height": 1125,
+      "firstY": 351,
+      "overflowing": []
+    },
+    {
+      "key": "approvals",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1.5,
+      "width": 960,
+      "visibleHeight": 600,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 960,
+      "rootWidth": 724,
+      "height": 1164,
+      "firstY": 351,
+      "overflowing": []
+    },
+    {
+      "key": "approvals",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 2,
+      "width": 720,
+      "visibleHeight": 450,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 720,
+      "rootWidth": 692,
+      "height": 1290,
+      "firstY": 377,
+      "overflowing": []
+    },
+    {
+      "key": "approvals",
+      "screen": [
+        640,
+        1200
+      ],
+      "zoom": 2,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 1489,
+      "firstY": 453,
+      "overflowing": []
+    },
+    {
+      "key": "approvals",
+      "screen": [
+        844,
+        390
+      ],
+      "zoom": 1,
+      "width": 844,
+      "visibleHeight": 390,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 844,
+      "rootWidth": 608,
+      "height": 1200,
+      "firstY": 392,
+      "overflowing": []
+    },
+    {
+      "key": "approvals / Cần tôi xem (0)",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 1398,
+      "firstY": 432,
+      "overflowing": []
+    },
+    {
+      "key": "approvals / Đã gửi (0)",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 1492,
+      "firstY": 432,
+      "overflowing": []
+    },
+    {
+      "key": "approvals / Cần chỉnh sửa",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 1492,
+      "firstY": 432,
+      "overflowing": []
+    },
+    {
+      "key": "approvals / Trạng thái đã xử lý",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "Cần tôi xem (0)",
+        "Đã gửi (0)",
+        "Cần chỉnh sửa",
+        "Trạng thái đã xử lý"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 1492,
+      "firstY": 432,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail",
+      "screen": [
+        320,
+        600
+      ],
+      "zoom": 1,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-tabs",
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 1363,
+      "calendarY": null,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 1715,
+      "firstY": 501,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail",
+      "screen": [
+        360,
+        700
+      ],
+      "zoom": 1,
+      "width": 360,
+      "visibleHeight": 700,
+      "nested": [
+        "mk-tabs",
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights",
+        "Tạm dừng",
+        "Đánh dấu hoàn thành"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 1257,
+      "calendarY": null,
+      "documentWidth": 360,
+      "rootWidth": 332,
+      "height": 1610,
+      "firstY": 501,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail",
+      "screen": [
+        375,
+        768
+      ],
+      "zoom": 1,
+      "width": 375,
+      "visibleHeight": 768,
+      "nested": [
+        "mk-tabs",
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights",
+        "Tạm dừng",
+        "Đánh dấu hoàn thành",
+        "Dừng khẩn cấp"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 1257,
+      "calendarY": null,
+      "documentWidth": 375,
+      "rootWidth": 347,
+      "height": 1610,
+      "firstY": 501,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-tabs",
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights",
+        "Tạm dừng",
+        "Đánh dấu hoàn thành",
+        "Dừng khẩn cấp",
+        ""
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 1257,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 1610,
+      "firstY": 501,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail",
+      "screen": [
+        430,
+        900
+      ],
+      "zoom": 1,
+      "width": 430,
+      "visibleHeight": 900,
+      "nested": [
+        "mk-tabs",
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights",
+        "Tạm dừng",
+        "Đánh dấu hoàn thành",
+        "Dừng khẩn cấp",
+        ""
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 1213,
+      "calendarY": null,
+      "documentWidth": 430,
+      "rootWidth": 402,
+      "height": 1566,
+      "firstY": 475,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail",
+      "screen": [
+        768,
+        1024
+      ],
+      "zoom": 1,
+      "width": 768,
+      "visibleHeight": 1024,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights",
+        "Tạm dừng",
+        "Đánh dấu hoàn thành",
+        "Dừng khẩn cấp",
+        "",
+        "+ Tạo nội dung"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 981,
+      "calendarY": null,
+      "documentWidth": 768,
+      "rootWidth": 740,
+      "height": 1300,
+      "firstY": 393,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail",
+      "screen": [
+        820,
+        1180
+      ],
+      "zoom": 1,
+      "width": 820,
+      "visibleHeight": 1180,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights",
+        "Tạm dừng",
+        "Đánh dấu hoàn thành",
+        "Dừng khẩn cấp",
+        "",
+        "+ Tạo nội dung",
+        "Lịch sử phiên bản"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 981,
+      "calendarY": null,
+      "documentWidth": 820,
+      "rootWidth": 792,
+      "height": 1300,
+      "firstY": 393,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail",
+      "screen": [
+        1024,
+        600
+      ],
+      "zoom": 1,
+      "width": 1024,
+      "visibleHeight": 600,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights",
+        "Tạm dừng",
+        "Đánh dấu hoàn thành"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 987,
+      "calendarY": null,
+      "documentWidth": 1024,
+      "rootWidth": 788,
+      "height": 1246,
+      "firstY": 399,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail",
+      "screen": [
+        1280,
+        700
+      ],
+      "zoom": 1,
+      "width": 1280,
+      "visibleHeight": 700,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights",
+        "Tạm dừng",
+        "Đánh dấu hoàn thành",
+        "Dừng khẩn cấp",
+        ""
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 988,
+      "calendarY": null,
+      "documentWidth": 1280,
+      "rootWidth": 1044,
+      "height": 1247,
+      "firstY": 400,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail",
+      "screen": [
+        1366,
+        768
+      ],
+      "zoom": 1,
+      "width": 1366,
+      "visibleHeight": 768,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights",
+        "Tạm dừng",
+        "Đánh dấu hoàn thành",
+        "Dừng khẩn cấp",
+        ""
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 972,
+      "calendarY": null,
+      "documentWidth": 1366,
+      "rootWidth": 1130,
+      "height": 1231,
+      "firstY": 402,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1,
+      "width": 1440,
+      "visibleHeight": 900,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights",
+        "Tạm dừng",
+        "Đánh dấu hoàn thành",
+        "Dừng khẩn cấp",
+        ""
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 974,
+      "calendarY": null,
+      "documentWidth": 1440,
+      "rootWidth": 1204,
+      "height": 1233,
+      "firstY": 404,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail",
+      "screen": [
+        1536,
+        900
+      ],
+      "zoom": 1,
+      "width": 1536,
+      "visibleHeight": 900,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights",
+        "Tạm dừng",
+        "Đánh dấu hoàn thành",
+        "Dừng khẩn cấp",
+        ""
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 974,
+      "calendarY": null,
+      "documentWidth": 1536,
+      "rootWidth": 1300,
+      "height": 1233,
+      "firstY": 404,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail",
+      "screen": [
+        1920,
+        1080
+      ],
+      "zoom": 1,
+      "width": 1920,
+      "visibleHeight": 1080,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights",
+        "Tạm dừng",
+        "Đánh dấu hoàn thành",
+        "Dừng khẩn cấp",
+        "",
+        "+ Tạo nội dung"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 974,
+      "calendarY": null,
+      "documentWidth": 1920,
+      "rootWidth": 1684,
+      "height": 1233,
+      "firstY": 404,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail",
+      "screen": [
+        2560,
+        1080
+      ],
+      "zoom": 1,
+      "width": 2560,
+      "visibleHeight": 1080,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights",
+        "Tạm dừng",
+        "Đánh dấu hoàn thành",
+        "Dừng khẩn cấp",
+        "",
+        "+ Tạo nội dung"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 974,
+      "calendarY": null,
+      "documentWidth": 2560,
+      "rootWidth": 2324,
+      "height": 1233,
+      "firstY": 404,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1.25,
+      "width": 1152,
+      "visibleHeight": 720,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights",
+        "Tạm dừng",
+        "Đánh dấu hoàn thành",
+        "Dừng khẩn cấp",
+        ""
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 987,
+      "calendarY": null,
+      "documentWidth": 1152,
+      "rootWidth": 916,
+      "height": 1246,
+      "firstY": 399,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 1.5,
+      "width": 960,
+      "visibleHeight": 600,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights",
+        "Tạm dừng",
+        "Đánh dấu hoàn thành"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 1140,
+      "calendarY": null,
+      "documentWidth": 960,
+      "rootWidth": 724,
+      "height": 1399,
+      "firstY": 399,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail",
+      "screen": [
+        1440,
+        900
+      ],
+      "zoom": 2,
+      "width": 720,
+      "visibleHeight": 450,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 1236,
+      "calendarY": null,
+      "documentWidth": 720,
+      "rootWidth": 692,
+      "height": 1555,
+      "firstY": 459,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail",
+      "screen": [
+        640,
+        1200
+      ],
+      "zoom": 2,
+      "width": 320,
+      "visibleHeight": 600,
+      "nested": [
+        "mk-tabs",
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 1363,
+      "calendarY": null,
+      "documentWidth": 320,
+      "rootWidth": 292,
+      "height": 1715,
+      "firstY": 501,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail",
+      "screen": [
+        844,
+        390
+      ],
+      "zoom": 1,
+      "width": 844,
+      "visibleHeight": 390,
+      "nested": [],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 1108,
+      "calendarY": null,
+      "documentWidth": 844,
+      "rootWidth": 608,
+      "height": 1363,
+      "firstY": 395,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail / Overview",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-tabs",
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights",
+        "Tạm dừng",
+        "Đánh dấu hoàn thành",
+        "Dừng khẩn cấp",
+        ""
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 1257,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 1610,
+      "firstY": 501,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail / Strategy",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 844,
+      "firstY": 501,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail / Content Plan",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights",
+        "ColorMAP (%)",
+        "Sharing (%)",
+        "Meme (%)",
+        "InsideME (%)"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 1783,
+      "firstY": 501,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail / Calendar",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-tabs",
+        "mk-table-wrap"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights",
+        "Mở Calendar toàn cục"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": 619,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 930,
+      "firstY": 501,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail / Assets",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 898,
+      "firstY": 501,
+      "overflowing": []
+    },
+    {
+      "key": "campaign-detail / Insights",
+      "screen": [
+        390,
+        844
+      ],
+      "zoom": 1,
+      "width": 390,
+      "visibleHeight": 844,
+      "nested": [
+        "mk-tabs"
+      ],
+      "aboveFoldControls": [
+        "Tất cả Campaign\nNgày hội thiết kế",
+        "← Campaigns",
+        "Overview",
+        "Strategy",
+        "Content Plan",
+        "Calendar",
+        "Assets",
+        "Insights",
+        "Soạn đề xuất KPI"
+      ],
+      "canvasY": null,
+      "libraryY": null,
+      "tableY": null,
+      "calendarY": null,
+      "documentWidth": 390,
+      "rootWidth": 362,
+      "height": 1128,
+      "firstY": 501,
+      "overflowing": []
+    }
+  ],
+  "checks": [
+    {
+      "key": "portrait-fit-1080x1920",
+      "inner": [
+        607,
+        580
+      ],
+      "extent": [
+        607,
+        580
+      ],
+      "canvasHeight": 556
+    },
+    {
+      "key": "studio-readonly-controls",
+      "frame": [
+        336,
+        336,
+        414,
+        414
+      ]
+    },
+    {
+      "key": "calendar-escape",
+      "closed": true
+    }
+  ],
+  "axeReports": {
+    "overview": [],
+    "campaigns": [],
+    "agent": [],
+    "studio": [],
+    "calendar": [],
+    "assets": [],
+    "reports": [],
+    "approvals": [],
+    "campaign-detail": []
+  },
+  "errors": []
+}

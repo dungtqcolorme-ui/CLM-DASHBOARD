@@ -66,11 +66,16 @@
     return '<div class="clm-marketing-disclosure" data-expanded="'+open+'"><button type="button" class="nav-item clm-marketing-toggle" aria-expanded="'+open+'" aria-controls="clm-marketing-children" title="Marketing" onclick="window.clmMarketingNavigation.toggle()">'+svg('<path d="m3 10 13-5v14L3 14Zm13-2 5-2v12l-5-2M6 15l2 6h4l-2-5"/>')+'<span>Marketing</span><b class="clm-marketing-chevron" aria-hidden="true">'+svg('<path d="m9 5 7 7-7 7"/>')+'</b></button><div id="clm-marketing-children" class="clm-marketing-menu"'+(open?'':' inert')+'><div>'+items.map(([href,label,icon])=>'<a class="clm-marketing-link" href="'+href+'" target="_top" onclick="return window.clmMarketingNavigation.open(event,this)">'+svg(icon)+'<span>'+label+'</span></a>').join('')+'</div></div></div>';
   }
   function toggle() {
-    const collapsed=document.querySelector('.sidebar.collapsed');
+    const collapsed=document.querySelector('.sidebar.collapsed:not(.mobile-open)');
     const root=document.querySelector('.clm-marketing-disclosure');
     const open=Boolean(collapsed)||root?.dataset.expanded!=='true';
     setExpanded(open);
-    if(collapsed && typeof window.toggleSidebar==='function') { window.toggleSidebar(); return; }
+    if(collapsed && typeof window.toggleSidebar==='function') {
+      const restoreFocus = document.activeElement === root?.querySelector('button');
+      window.toggleSidebar();
+      if(restoreFocus) document.querySelector('.clm-marketing-toggle')?.focus({preventScroll:true});
+      return;
+    }
     if(!root) return;
     root.dataset.expanded=String(open);
     root.querySelector('button').setAttribute('aria-expanded',String(open));

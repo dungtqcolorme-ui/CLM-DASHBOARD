@@ -1,0 +1,290 @@
+[
+  {
+    "key": "overview",
+    "factor": 1,
+    "inner": 1440,
+    "dpr": 1,
+    "width": 1440,
+    "height": 2243
+  },
+  {
+    "key": "campaigns",
+    "factor": 1,
+    "inner": 1440,
+    "dpr": 1,
+    "width": 1440,
+    "height": 900
+  },
+  {
+    "key": "agent",
+    "factor": 1,
+    "inner": 1440,
+    "dpr": 1,
+    "width": 1440,
+    "height": 1087
+  },
+  {
+    "key": "studio",
+    "factor": 1,
+    "inner": 1440,
+    "dpr": 1,
+    "width": 1440,
+    "height": 2616
+  },
+  {
+    "key": "calendar",
+    "factor": 1,
+    "inner": 1440,
+    "dpr": 1,
+    "width": 1440,
+    "height": 1485
+  },
+  {
+    "key": "assets",
+    "factor": 1,
+    "inner": 1440,
+    "dpr": 1,
+    "width": 1440,
+    "height": 1852
+  },
+  {
+    "key": "reports",
+    "factor": 1,
+    "inner": 1440,
+    "dpr": 1,
+    "width": 1440,
+    "height": 1142
+  },
+  {
+    "key": "approvals",
+    "factor": 1,
+    "inner": 1440,
+    "dpr": 1,
+    "width": 1440,
+    "height": 1405
+  },
+  {
+    "key": "campaign-detail",
+    "factor": 1,
+    "inner": 1440,
+    "dpr": 1,
+    "width": 1440,
+    "height": 1369
+  },
+  {
+    "key": "overview",
+    "factor": 1.25,
+    "inner": 1152,
+    "dpr": 1.25,
+    "width": 1152,
+    "height": 3214
+  },
+  {
+    "key": "campaigns",
+    "factor": 1.25,
+    "inner": 1152,
+    "dpr": 1.25,
+    "width": 1152,
+    "height": 720
+  },
+  {
+    "key": "agent",
+    "factor": 1.25,
+    "inner": 1152,
+    "dpr": 1.25,
+    "width": 1152,
+    "height": 1067
+  },
+  {
+    "key": "studio",
+    "factor": 1.25,
+    "inner": 1152,
+    "dpr": 1.25,
+    "width": 1152,
+    "height": 3105
+  },
+  {
+    "key": "calendar",
+    "factor": 1.25,
+    "inner": 1152,
+    "dpr": 1.25,
+    "width": 1152,
+    "height": 1482
+  },
+  {
+    "key": "assets",
+    "factor": 1.25,
+    "inner": 1152,
+    "dpr": 1.25,
+    "width": 1152,
+    "height": 1829
+  },
+  {
+    "key": "reports",
+    "factor": 1.25,
+    "inner": 1152,
+    "dpr": 1.25,
+    "width": 1152,
+    "height": 1218
+  },
+  {
+    "key": "approvals",
+    "factor": 1.25,
+    "inner": 1152,
+    "dpr": 1.25,
+    "width": 1152,
+    "height": 1383
+  },
+  {
+    "key": "campaign-detail",
+    "factor": 1.25,
+    "inner": 1152,
+    "dpr": 1.25,
+    "width": 1152,
+    "height": 1547
+  },
+  {
+    "key": "overview",
+    "factor": 1.5,
+    "inner": 960,
+    "dpr": 1.5,
+    "width": 960,
+    "height": 3227
+  },
+  {
+    "key": "campaigns",
+    "factor": 1.5,
+    "inner": 960,
+    "dpr": 1.5,
+    "width": 960,
+    "height": 687
+  },
+  {
+    "key": "agent",
+    "factor": 1.5,
+    "inner": 960,
+    "dpr": 1.5,
+    "width": 960,
+    "height": 1067
+  },
+  {
+    "key": "studio",
+    "factor": 1.5,
+    "inner": 960,
+    "dpr": 1.5,
+    "width": 960,
+    "height": 4871
+  },
+  {
+    "key": "calendar",
+    "factor": 1.5,
+    "inner": 960,
+    "dpr": 1.5,
+    "width": 960,
+    "height": 1593
+  },
+  {
+    "key": "assets",
+    "factor": 1.5,
+    "inner": 960,
+    "dpr": 1.5,
+    "width": 960,
+    "height": 1827
+  },
+  {
+    "key": "reports",
+    "factor": 1.5,
+    "inner": 960,
+    "dpr": 1.5,
+    "width": 960,
+    "height": 1216
+  },
+  {
+    "key": "approvals",
+    "factor": 1.5,
+    "inner": 960,
+    "dpr": 1.5,
+    "width": 960,
+    "height": 1438
+  },
+  {
+    "key": "campaign-detail",
+    "factor": 1.5,
+    "inner": 960,
+    "dpr": 1.5,
+    "width": 960,
+    "height": 1543
+  },
+  {
+    "key": "overview",
+    "factor": 2,
+    "inner": 720,
+    "dpr": 2,
+    "width": 720,
+    "height": 3230
+  },
+  {
+    "key": "campaigns",
+    "factor": 2,
+    "inner": 720,
+    "dpr": 2,
+    "width": 720,
+    "height": 786
+  },
+  {
+    "key": "agent",
+    "factor": 2,
+    "inner": 720,
+    "dpr": 2,
+    "width": 720,
+    "height": 1386
+  },
+  {
+    "key": "studio",
+    "factor": 2,
+    "inner": 720,
+    "dpr": 2,
+    "width": 720,
+    "height": 5292
+  },
+  {
+    "key": "calendar",
+    "factor": 2,
+    "inner": 720,
+    "dpr": 2,
+    "width": 720,
+    "height": 1715
+  },
+  {
+    "key": "assets",
+    "factor": 2,
+    "inner": 720,
+    "dpr": 2,
+    "width": 720,
+    "height": 1885
+  },
+  {
+    "key": "reports",
+    "factor": 2,
+    "inner": 720,
+    "dpr": 2,
+    "width": 720,
+    "height": 1654
+  },
+  {
+    "key": "approvals",
+    "factor": 2,
+    "inner": 720,
+    "dpr": 2,
+    "width": 720,
+    "height": 1434
+  },
+  {
+    "key": "campaign-detail",
+    "factor": 2,
+    "inner": 720,
+    "dpr": 2,
+    "width": 720,
+    "height": 1607
+  }
+]

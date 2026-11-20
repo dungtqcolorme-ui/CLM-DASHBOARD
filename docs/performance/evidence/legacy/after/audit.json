@@ -1,0 +1,4421 @@
+{
+  "revision": "working-tree",
+  "browser": "157.0.8103.80",
+  "reducedMotion": true,
+  "rows": [
+    {
+      "route": "doingoai",
+      "width": 320,
+      "height": 600,
+      "zoom": 1,
+      "cssWidth": 320,
+      "cssHeight": 600,
+      "scrollHeight": 2080,
+      "visibleContent": 544,
+      "overflow": 0,
+      "internal": [
+        "div.heatmap-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 320,
+      "height": 600,
+      "zoom": 1,
+      "cssWidth": 320,
+      "cssHeight": 600,
+      "scrollHeight": 3669,
+      "visibleContent": 544,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 320,
+      "height": 600,
+      "zoom": 1,
+      "cssWidth": 320,
+      "cssHeight": 600,
+      "scrollHeight": 2638,
+      "visibleContent": 544,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 320,
+      "height": 600,
+      "zoom": 1,
+      "cssWidth": 320,
+      "cssHeight": 600,
+      "scrollHeight": 2508,
+      "visibleContent": 544,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 320,
+      "height": 600,
+      "zoom": 1,
+      "cssWidth": 320,
+      "cssHeight": 600,
+      "scrollHeight": 813,
+      "visibleContent": 544,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 320,
+      "height": 600,
+      "zoom": 1,
+      "cssWidth": 320,
+      "cssHeight": 600,
+      "scrollHeight": 2184,
+      "visibleContent": 544,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 778,
+      "boardWidth": 1440,
+      "calendarClient": 292,
+      "firstTaskTop": 834,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 320,
+      "height": 600,
+      "zoom": 1,
+      "cssWidth": 320,
+      "cssHeight": 600,
+      "scrollHeight": 1121,
+      "visibleContent": 544,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 320,
+      "height": 600,
+      "zoom": 1,
+      "cssWidth": 320,
+      "cssHeight": 600,
+      "scrollHeight": 600,
+      "visibleContent": 544,
+      "overflow": 0,
+      "internal": [
+        "div.tabs",
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 360,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 360,
+      "cssHeight": 700,
+      "scrollHeight": 2037,
+      "visibleContent": 644,
+      "overflow": 0,
+      "internal": [
+        "div.heatmap-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 360,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 360,
+      "cssHeight": 700,
+      "scrollHeight": 3530,
+      "visibleContent": 644,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 360,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 360,
+      "cssHeight": 700,
+      "scrollHeight": 2587,
+      "visibleContent": 644,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 360,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 360,
+      "cssHeight": 700,
+      "scrollHeight": 2373,
+      "visibleContent": 644,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 360,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 360,
+      "cssHeight": 700,
+      "scrollHeight": 793,
+      "visibleContent": 644,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 360,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 360,
+      "cssHeight": 700,
+      "scrollHeight": 2153,
+      "visibleContent": 644,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 747,
+      "boardWidth": 1440,
+      "calendarClient": 332,
+      "firstTaskTop": 803,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 360,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 360,
+      "cssHeight": 700,
+      "scrollHeight": 1121,
+      "visibleContent": 644,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 360,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 360,
+      "cssHeight": 700,
+      "scrollHeight": 700,
+      "visibleContent": 644,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 375,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 375,
+      "cssHeight": 768,
+      "scrollHeight": 2014,
+      "visibleContent": 712,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 375,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 375,
+      "cssHeight": 768,
+      "scrollHeight": 3530,
+      "visibleContent": 712,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 375,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 375,
+      "cssHeight": 768,
+      "scrollHeight": 2587,
+      "visibleContent": 712,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 375,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 375,
+      "cssHeight": 768,
+      "scrollHeight": 2373,
+      "visibleContent": 712,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 375,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 375,
+      "cssHeight": 768,
+      "scrollHeight": 768,
+      "visibleContent": 712,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 375,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 375,
+      "cssHeight": 768,
+      "scrollHeight": 2153,
+      "visibleContent": 712,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 747,
+      "boardWidth": 1440,
+      "calendarClient": 347,
+      "firstTaskTop": 803,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 375,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 375,
+      "cssHeight": 768,
+      "scrollHeight": 1108,
+      "visibleContent": 712,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 375,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 375,
+      "cssHeight": 768,
+      "scrollHeight": 768,
+      "visibleContent": 712,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 390,
+      "height": 844,
+      "zoom": 1,
+      "cssWidth": 390,
+      "cssHeight": 844,
+      "scrollHeight": 2014,
+      "visibleContent": 788,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "doingoai-390x844.jpg"
+    },
+    {
+      "route": "truyenthong",
+      "width": 390,
+      "height": 844,
+      "zoom": 1,
+      "cssWidth": 390,
+      "cssHeight": 844,
+      "scrollHeight": 3488,
+      "visibleContent": 788,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "truyenthong-390x844.jpg"
+    },
+    {
+      "route": "anpham",
+      "width": 390,
+      "height": 844,
+      "zoom": 1,
+      "cssWidth": 390,
+      "cssHeight": 844,
+      "scrollHeight": 2587,
+      "visibleContent": 788,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "anpham-390x844.jpg"
+    },
+    {
+      "route": "hocbong",
+      "width": 390,
+      "height": 844,
+      "zoom": 1,
+      "cssWidth": 390,
+      "cssHeight": 844,
+      "scrollHeight": 2373,
+      "visibleContent": 788,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "hocbong-390x844.jpg"
+    },
+    {
+      "route": "baocao",
+      "width": 390,
+      "height": 844,
+      "zoom": 1,
+      "cssWidth": 390,
+      "cssHeight": 844,
+      "scrollHeight": 844,
+      "visibleContent": 788,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "baocao-390x844.jpg"
+    },
+    {
+      "route": "phoihop",
+      "width": 390,
+      "height": 844,
+      "zoom": 1,
+      "cssWidth": 390,
+      "cssHeight": 844,
+      "scrollHeight": 2153,
+      "visibleContent": 788,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 747,
+      "boardWidth": 1440,
+      "calendarClient": 362,
+      "firstTaskTop": 803,
+      "shot": "phoihop-390x844.jpg"
+    },
+    {
+      "route": "tailieu",
+      "width": 390,
+      "height": 844,
+      "zoom": 1,
+      "cssWidth": 390,
+      "cssHeight": 844,
+      "scrollHeight": 1108,
+      "visibleContent": 788,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "tailieu-390x844.jpg"
+    },
+    {
+      "route": "taikhoan",
+      "width": 390,
+      "height": 844,
+      "zoom": 1,
+      "cssWidth": 390,
+      "cssHeight": 844,
+      "scrollHeight": 844,
+      "visibleContent": 788,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "taikhoan-390x844.jpg"
+    },
+    {
+      "route": "doingoai",
+      "width": 430,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 430,
+      "cssHeight": 900,
+      "scrollHeight": 1927,
+      "visibleContent": 844,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 430,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 430,
+      "cssHeight": 900,
+      "scrollHeight": 3440,
+      "visibleContent": 844,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 430,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 430,
+      "cssHeight": 900,
+      "scrollHeight": 2587,
+      "visibleContent": 844,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 430,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 430,
+      "cssHeight": 900,
+      "scrollHeight": 2373,
+      "visibleContent": 844,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 430,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 430,
+      "cssHeight": 900,
+      "scrollHeight": 900,
+      "visibleContent": 844,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 430,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 430,
+      "cssHeight": 900,
+      "scrollHeight": 2134,
+      "visibleContent": 844,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 728,
+      "boardWidth": 1440,
+      "calendarClient": 402,
+      "firstTaskTop": 784,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 430,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 430,
+      "cssHeight": 900,
+      "scrollHeight": 1049,
+      "visibleContent": 844,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 430,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 430,
+      "cssHeight": 900,
+      "scrollHeight": 900,
+      "visibleContent": 844,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 768,
+      "height": 1024,
+      "zoom": 1,
+      "cssWidth": 768,
+      "cssHeight": 1024,
+      "scrollHeight": 1628,
+      "visibleContent": 968,
+      "overflow": 0,
+      "internal": [
+        "div.dash-panel-body"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "doingoai-768x1024.jpg"
+    },
+    {
+      "route": "truyenthong",
+      "width": 768,
+      "height": 1024,
+      "zoom": 1,
+      "cssWidth": 768,
+      "cssHeight": 1024,
+      "scrollHeight": 3386,
+      "visibleContent": 968,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "truyenthong-768x1024.jpg"
+    },
+    {
+      "route": "anpham",
+      "width": 768,
+      "height": 1024,
+      "zoom": 1,
+      "cssWidth": 768,
+      "cssHeight": 1024,
+      "scrollHeight": 2632,
+      "visibleContent": 968,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "anpham-768x1024.jpg"
+    },
+    {
+      "route": "hocbong",
+      "width": 768,
+      "height": 1024,
+      "zoom": 1,
+      "cssWidth": 768,
+      "cssHeight": 1024,
+      "scrollHeight": 2141,
+      "visibleContent": 968,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "hocbong-768x1024.jpg"
+    },
+    {
+      "route": "baocao",
+      "width": 768,
+      "height": 1024,
+      "zoom": 1,
+      "cssWidth": 768,
+      "cssHeight": 1024,
+      "scrollHeight": 1024,
+      "visibleContent": 968,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "baocao-768x1024.jpg"
+    },
+    {
+      "route": "phoihop",
+      "width": 768,
+      "height": 1024,
+      "zoom": 1,
+      "cssWidth": 768,
+      "cssHeight": 1024,
+      "scrollHeight": 2041,
+      "visibleContent": 968,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 714,
+      "boardWidth": 1440,
+      "calendarClient": 740,
+      "firstTaskTop": 770,
+      "shot": "phoihop-768x1024.jpg"
+    },
+    {
+      "route": "tailieu",
+      "width": 768,
+      "height": 1024,
+      "zoom": 1,
+      "cssWidth": 768,
+      "cssHeight": 1024,
+      "scrollHeight": 1045,
+      "visibleContent": 968,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "tailieu-768x1024.jpg"
+    },
+    {
+      "route": "taikhoan",
+      "width": 768,
+      "height": 1024,
+      "zoom": 1,
+      "cssWidth": 768,
+      "cssHeight": 1024,
+      "scrollHeight": 1024,
+      "visibleContent": 968,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "taikhoan-768x1024.jpg"
+    },
+    {
+      "route": "doingoai",
+      "width": 820,
+      "height": 1180,
+      "zoom": 1,
+      "cssWidth": 820,
+      "cssHeight": 1180,
+      "scrollHeight": 1628,
+      "visibleContent": 1124,
+      "overflow": 0,
+      "internal": [
+        "div.dash-panel-body"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 820,
+      "height": 1180,
+      "zoom": 1,
+      "cssWidth": 820,
+      "cssHeight": 1180,
+      "scrollHeight": 3386,
+      "visibleContent": 1124,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 820,
+      "height": 1180,
+      "zoom": 1,
+      "cssWidth": 820,
+      "cssHeight": 1180,
+      "scrollHeight": 2632,
+      "visibleContent": 1124,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 820,
+      "height": 1180,
+      "zoom": 1,
+      "cssWidth": 820,
+      "cssHeight": 1180,
+      "scrollHeight": 2141,
+      "visibleContent": 1124,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 820,
+      "height": 1180,
+      "zoom": 1,
+      "cssWidth": 820,
+      "cssHeight": 1180,
+      "scrollHeight": 1180,
+      "visibleContent": 1124,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 820,
+      "height": 1180,
+      "zoom": 1,
+      "cssWidth": 820,
+      "cssHeight": 1180,
+      "scrollHeight": 2041,
+      "visibleContent": 1124,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 714,
+      "boardWidth": 1440,
+      "calendarClient": 792,
+      "firstTaskTop": 770,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 820,
+      "height": 1180,
+      "zoom": 1,
+      "cssWidth": 820,
+      "cssHeight": 1180,
+      "scrollHeight": 1180,
+      "visibleContent": 1124,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 820,
+      "height": 1180,
+      "zoom": 1,
+      "cssWidth": 820,
+      "cssHeight": 1180,
+      "scrollHeight": 1180,
+      "visibleContent": 1124,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 844,
+      "height": 390,
+      "zoom": 1,
+      "cssWidth": 844,
+      "cssHeight": 390,
+      "scrollHeight": 1103,
+      "visibleContent": 328,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 844,
+      "height": 390,
+      "zoom": 1,
+      "cssWidth": 844,
+      "cssHeight": 390,
+      "scrollHeight": 2843,
+      "visibleContent": 328,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 844,
+      "height": 390,
+      "zoom": 1,
+      "cssWidth": 844,
+      "cssHeight": 390,
+      "scrollHeight": 2386,
+      "visibleContent": 328,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 844,
+      "height": 390,
+      "zoom": 1,
+      "cssWidth": 844,
+      "cssHeight": 390,
+      "scrollHeight": 2043,
+      "visibleContent": 328,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 844,
+      "height": 390,
+      "zoom": 1,
+      "cssWidth": 844,
+      "cssHeight": 390,
+      "scrollHeight": 626,
+      "visibleContent": 328,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 844,
+      "height": 390,
+      "zoom": 1,
+      "cssWidth": 844,
+      "cssHeight": 390,
+      "scrollHeight": 1829,
+      "visibleContent": 328,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 597,
+      "boardWidth": 1155,
+      "calendarClient": 732,
+      "firstTaskTop": 652,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 844,
+      "height": 390,
+      "zoom": 1,
+      "cssWidth": 844,
+      "cssHeight": 390,
+      "scrollHeight": 1110,
+      "visibleContent": 328,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 844,
+      "height": 390,
+      "zoom": 1,
+      "cssWidth": 844,
+      "cssHeight": 390,
+      "scrollHeight": 531,
+      "visibleContent": 328,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 1024,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1024,
+      "cssHeight": 768,
+      "scrollHeight": 1051,
+      "visibleContent": 706,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 1024,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1024,
+      "cssHeight": 768,
+      "scrollHeight": 2686,
+      "visibleContent": 706,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 1024,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1024,
+      "cssHeight": 768,
+      "scrollHeight": 1918,
+      "visibleContent": 706,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 1024,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1024,
+      "cssHeight": 768,
+      "scrollHeight": 1625,
+      "visibleContent": 706,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 1024,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1024,
+      "cssHeight": 768,
+      "scrollHeight": 768,
+      "visibleContent": 706,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 1024,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1024,
+      "cssHeight": 768,
+      "scrollHeight": 1755,
+      "visibleContent": 706,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 523,
+      "boardWidth": 1155,
+      "calendarClient": 912,
+      "firstTaskTop": 578,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 1024,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1024,
+      "cssHeight": 768,
+      "scrollHeight": 1110,
+      "visibleContent": 706,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 1024,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1024,
+      "cssHeight": 768,
+      "scrollHeight": 768,
+      "visibleContent": 706,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 1280,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 1280,
+      "cssHeight": 700,
+      "scrollHeight": 886,
+      "visibleContent": 638,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "doingoai-1280x700.jpg"
+    },
+    {
+      "route": "truyenthong",
+      "width": 1280,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 1280,
+      "cssHeight": 700,
+      "scrollHeight": 2282,
+      "visibleContent": 638,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "truyenthong-1280x700.jpg"
+    },
+    {
+      "route": "anpham",
+      "width": 1280,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 1280,
+      "cssHeight": 700,
+      "scrollHeight": 1899,
+      "visibleContent": 638,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "anpham-1280x700.jpg"
+    },
+    {
+      "route": "hocbong",
+      "width": 1280,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 1280,
+      "cssHeight": 700,
+      "scrollHeight": 1619,
+      "visibleContent": 638,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "hocbong-1280x700.jpg"
+    },
+    {
+      "route": "baocao",
+      "width": 1280,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 1280,
+      "cssHeight": 700,
+      "scrollHeight": 700,
+      "visibleContent": 638,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "baocao-1280x700.jpg"
+    },
+    {
+      "route": "phoihop",
+      "width": 1280,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 1280,
+      "cssHeight": 700,
+      "scrollHeight": 1706,
+      "visibleContent": 638,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 475,
+      "boardWidth": 1171,
+      "calendarClient": 1168,
+      "firstTaskTop": 530,
+      "shot": "phoihop-1280x700.jpg"
+    },
+    {
+      "route": "tailieu",
+      "width": 1280,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 1280,
+      "cssHeight": 700,
+      "scrollHeight": 1050,
+      "visibleContent": 638,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "tailieu-1280x700.jpg"
+    },
+    {
+      "route": "taikhoan",
+      "width": 1280,
+      "height": 700,
+      "zoom": 1,
+      "cssWidth": 1280,
+      "cssHeight": 700,
+      "scrollHeight": 700,
+      "visibleContent": 638,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "taikhoan-1280x700.jpg"
+    },
+    {
+      "route": "doingoai",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1366,
+      "cssHeight": 768,
+      "scrollHeight": 886,
+      "visibleContent": 706,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "doingoai-1366x768.jpg"
+    },
+    {
+      "route": "truyenthong",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1366,
+      "cssHeight": 768,
+      "scrollHeight": 2268,
+      "visibleContent": 706,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "truyenthong-1366x768.jpg"
+    },
+    {
+      "route": "anpham",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1366,
+      "cssHeight": 768,
+      "scrollHeight": 1899,
+      "visibleContent": 706,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "anpham-1366x768.jpg"
+    },
+    {
+      "route": "hocbong",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1366,
+      "cssHeight": 768,
+      "scrollHeight": 1621,
+      "visibleContent": 706,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "hocbong-1366x768.jpg"
+    },
+    {
+      "route": "baocao",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1366,
+      "cssHeight": 768,
+      "scrollHeight": 768,
+      "visibleContent": 706,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "baocao-1366x768.jpg"
+    },
+    {
+      "route": "phoihop",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1366,
+      "cssHeight": 768,
+      "scrollHeight": 1640,
+      "visibleContent": 706,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 477,
+      "boardWidth": 1257,
+      "calendarClient": 1254,
+      "firstTaskTop": 532,
+      "shot": "phoihop-1366x768.jpg"
+    },
+    {
+      "route": "tailieu",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1366,
+      "cssHeight": 768,
+      "scrollHeight": 1050,
+      "visibleContent": 706,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "tailieu-1366x768.jpg"
+    },
+    {
+      "route": "taikhoan",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1,
+      "cssWidth": 1366,
+      "cssHeight": 768,
+      "scrollHeight": 768,
+      "visibleContent": 706,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "taikhoan-1366x768.jpg"
+    },
+    {
+      "route": "doingoai",
+      "width": 1440,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "scrollHeight": 900,
+      "visibleContent": 838,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "doingoai-1440x900.jpg"
+    },
+    {
+      "route": "truyenthong",
+      "width": 1440,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "scrollHeight": 2280,
+      "visibleContent": 838,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "truyenthong-1440x900.jpg"
+    },
+    {
+      "route": "anpham",
+      "width": 1440,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "scrollHeight": 1899,
+      "visibleContent": 838,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "anpham-1440x900.jpg"
+    },
+    {
+      "route": "hocbong",
+      "width": 1440,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "scrollHeight": 1623,
+      "visibleContent": 838,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "hocbong-1440x900.jpg"
+    },
+    {
+      "route": "baocao",
+      "width": 1440,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "scrollHeight": 900,
+      "visibleContent": 838,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "baocao-1440x900.jpg"
+    },
+    {
+      "route": "phoihop",
+      "width": 1440,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "scrollHeight": 1642,
+      "visibleContent": 838,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 479,
+      "boardWidth": 1331,
+      "calendarClient": 1328,
+      "firstTaskTop": 534,
+      "shot": "phoihop-1440x900.jpg"
+    },
+    {
+      "route": "tailieu",
+      "width": 1440,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "scrollHeight": 1050,
+      "visibleContent": 838,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "tailieu-1440x900.jpg"
+    },
+    {
+      "route": "taikhoan",
+      "width": 1440,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "scrollHeight": 900,
+      "visibleContent": 838,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "taikhoan-1440x900.jpg"
+    },
+    {
+      "route": "doingoai",
+      "width": 1536,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1536,
+      "cssHeight": 900,
+      "scrollHeight": 900,
+      "visibleContent": 838,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 1536,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1536,
+      "cssHeight": 900,
+      "scrollHeight": 2296,
+      "visibleContent": 838,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 1536,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1536,
+      "cssHeight": 900,
+      "scrollHeight": 1899,
+      "visibleContent": 838,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 1536,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1536,
+      "cssHeight": 900,
+      "scrollHeight": 1626,
+      "visibleContent": 838,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 1536,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1536,
+      "cssHeight": 900,
+      "scrollHeight": 900,
+      "visibleContent": 838,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 1536,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1536,
+      "cssHeight": 900,
+      "scrollHeight": 1627,
+      "visibleContent": 838,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 481,
+      "boardWidth": 1427,
+      "calendarClient": 1424,
+      "firstTaskTop": 536,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 1536,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1536,
+      "cssHeight": 900,
+      "scrollHeight": 1050,
+      "visibleContent": 838,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 1536,
+      "height": 900,
+      "zoom": 1,
+      "cssWidth": 1536,
+      "cssHeight": 900,
+      "scrollHeight": 900,
+      "visibleContent": 838,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 1920,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 1920,
+      "cssHeight": 1080,
+      "scrollHeight": 1080,
+      "visibleContent": 1018,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "doingoai-1920x1080.jpg"
+    },
+    {
+      "route": "truyenthong",
+      "width": 1920,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 1920,
+      "cssHeight": 1080,
+      "scrollHeight": 2324,
+      "visibleContent": 1018,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "truyenthong-1920x1080.jpg"
+    },
+    {
+      "route": "anpham",
+      "width": 1920,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 1920,
+      "cssHeight": 1080,
+      "scrollHeight": 1899,
+      "visibleContent": 1018,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "anpham-1920x1080.jpg"
+    },
+    {
+      "route": "hocbong",
+      "width": 1920,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 1920,
+      "cssHeight": 1080,
+      "scrollHeight": 1626,
+      "visibleContent": 1018,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "hocbong-1920x1080.jpg"
+    },
+    {
+      "route": "baocao",
+      "width": 1920,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 1920,
+      "cssHeight": 1080,
+      "scrollHeight": 1080,
+      "visibleContent": 1018,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "baocao-1920x1080.jpg"
+    },
+    {
+      "route": "phoihop",
+      "width": 1920,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 1920,
+      "cssHeight": 1080,
+      "scrollHeight": 1585,
+      "visibleContent": 1018,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 481,
+      "boardWidth": 1811,
+      "calendarClient": 1808,
+      "firstTaskTop": 536,
+      "shot": "phoihop-1920x1080.jpg"
+    },
+    {
+      "route": "tailieu",
+      "width": 1920,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 1920,
+      "cssHeight": 1080,
+      "scrollHeight": 1080,
+      "visibleContent": 1018,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "tailieu-1920x1080.jpg"
+    },
+    {
+      "route": "taikhoan",
+      "width": 1920,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 1920,
+      "cssHeight": 1080,
+      "scrollHeight": 1080,
+      "visibleContent": 1018,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": "taikhoan-1920x1080.jpg"
+    },
+    {
+      "route": "doingoai",
+      "width": 2560,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 2560,
+      "cssHeight": 1080,
+      "scrollHeight": 1080,
+      "visibleContent": 1018,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 2560,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 2560,
+      "cssHeight": 1080,
+      "scrollHeight": 2324,
+      "visibleContent": 1018,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 2560,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 2560,
+      "cssHeight": 1080,
+      "scrollHeight": 1899,
+      "visibleContent": 1018,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 2560,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 2560,
+      "cssHeight": 1080,
+      "scrollHeight": 1626,
+      "visibleContent": 1018,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 2560,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 2560,
+      "cssHeight": 1080,
+      "scrollHeight": 1080,
+      "visibleContent": 1018,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 2560,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 2560,
+      "cssHeight": 1080,
+      "scrollHeight": 1559,
+      "visibleContent": 1018,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 481,
+      "boardWidth": 2451,
+      "calendarClient": 2448,
+      "firstTaskTop": 536,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 2560,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 2560,
+      "cssHeight": 1080,
+      "scrollHeight": 1080,
+      "visibleContent": 1018,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 2560,
+      "height": 1080,
+      "zoom": 1,
+      "cssWidth": 2560,
+      "cssHeight": 1080,
+      "scrollHeight": 1080,
+      "visibleContent": 1018,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.25,
+      "cssWidth": 1093,
+      "cssHeight": 614,
+      "scrollHeight": 1080,
+      "visibleContent": 552,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.25,
+      "cssWidth": 1093,
+      "cssHeight": 614,
+      "scrollHeight": 2682,
+      "visibleContent": 552,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.25,
+      "cssWidth": 1093,
+      "cssHeight": 614,
+      "scrollHeight": 1895,
+      "visibleContent": 552,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.25,
+      "cssWidth": 1093,
+      "cssHeight": 614,
+      "scrollHeight": 1611,
+      "visibleContent": 552,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.25,
+      "cssWidth": 1093,
+      "cssHeight": 614,
+      "scrollHeight": 614,
+      "visibleContent": 552,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.25,
+      "cssWidth": 1093,
+      "cssHeight": 614,
+      "scrollHeight": 1748,
+      "visibleContent": 552,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 522,
+      "boardWidth": 1155,
+      "calendarClient": 981,
+      "firstTaskTop": 576,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.25,
+      "cssWidth": 1093,
+      "cssHeight": 614,
+      "scrollHeight": 1106,
+      "visibleContent": 552,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.25,
+      "cssWidth": 1093,
+      "cssHeight": 614,
+      "scrollHeight": 614,
+      "visibleContent": 552,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.5,
+      "cssWidth": 911,
+      "cssHeight": 512,
+      "scrollHeight": 1051,
+      "visibleContent": 450,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.5,
+      "cssWidth": 911,
+      "cssHeight": 512,
+      "scrollHeight": 2797,
+      "visibleContent": 450,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.5,
+      "cssWidth": 911,
+      "cssHeight": 512,
+      "scrollHeight": 2347,
+      "visibleContent": 450,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.5,
+      "cssWidth": 911,
+      "cssHeight": 512,
+      "scrollHeight": 2037,
+      "visibleContent": 450,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.5,
+      "cssWidth": 911,
+      "cssHeight": 512,
+      "scrollHeight": 521,
+      "visibleContent": 450,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.5,
+      "cssWidth": 911,
+      "cssHeight": 512,
+      "scrollHeight": 1817,
+      "visibleContent": 450,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 595,
+      "boardWidth": 1155,
+      "calendarClient": 799,
+      "firstTaskTop": 649,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.5,
+      "cssWidth": 911,
+      "cssHeight": 512,
+      "scrollHeight": 1104,
+      "visibleContent": 450,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 1366,
+      "height": 768,
+      "zoom": 1.5,
+      "cssWidth": 911,
+      "cssHeight": 512,
+      "scrollHeight": 529,
+      "visibleContent": 450,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "doingoai",
+      "width": 1366,
+      "height": 768,
+      "zoom": 2,
+      "cssWidth": 683,
+      "cssHeight": 384,
+      "scrollHeight": 1627,
+      "visibleContent": 328,
+      "overflow": 0,
+      "internal": [
+        "div.dash-panel-body"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tất cả khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet B7",
+          "visible": true
+        },
+        {
+          "name": "Vào công việc ↗",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "truyenthong",
+      "width": 1366,
+      "height": 768,
+      "zoom": 2,
+      "cssWidth": 683,
+      "cssHeight": 384,
+      "scrollHeight": 3366,
+      "visibleContent": 328,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Mở Sheet kế hoạch nội dung",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "anpham",
+      "width": 1366,
+      "height": 768,
+      "zoom": 2,
+      "cssWidth": 683,
+      "cssHeight": 384,
+      "scrollHeight": 2648,
+      "visibleContent": 328,
+      "overflow": 0,
+      "internal": [
+        "div.mini-bars.named",
+        "div.tbl-wrap.cw-table-scroll",
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc tồn kho ấn phẩm theo khóa",
+          "visible": true
+        },
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "hocbong",
+      "width": 1366,
+      "height": 768,
+      "zoom": 2,
+      "cssWidth": 683,
+      "cssHeight": 384,
+      "scrollHeight": 2141,
+      "visibleContent": 328,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap.cw-table-scroll"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "baocao",
+      "width": 1366,
+      "height": 768,
+      "zoom": 2,
+      "cssWidth": 683,
+      "cssHeight": 384,
+      "scrollHeight": 678,
+      "visibleContent": 328,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới điểm",
+          "visible": true
+        },
+        {
+          "name": "01Điểm nhân sự",
+          "visible": true
+        },
+        {
+          "name": "02So sánh nhân sự",
+          "visible": true
+        },
+        {
+          "name": "03Vinh danh",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "phoihop",
+      "width": 1366,
+      "height": 768,
+      "zoom": 2,
+      "cssWidth": 683,
+      "cssHeight": 384,
+      "scrollHeight": 2038,
+      "visibleContent": 328,
+      "overflow": 0,
+      "internal": [
+        "div.cw-calendar"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Tạo công việc",
+          "visible": true
+        }
+      ],
+      "boardTop": 714,
+      "boardWidth": 1440,
+      "calendarClient": 655,
+      "firstTaskTop": 770,
+      "shot": null
+    },
+    {
+      "route": "tailieu",
+      "width": 1366,
+      "height": 768,
+      "zoom": 2,
+      "cssWidth": 683,
+      "cssHeight": 384,
+      "scrollHeight": 1017,
+      "visibleContent": 328,
+      "overflow": 0,
+      "internal": [],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Lọc nhóm chính",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài liệu",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    },
+    {
+      "route": "taikhoan",
+      "width": 1366,
+      "height": 768,
+      "zoom": 2,
+      "cssWidth": 683,
+      "cssHeight": 384,
+      "scrollHeight": 573,
+      "visibleContent": 328,
+      "overflow": 0,
+      "internal": [
+        "div.tbl-wrap"
+      ],
+      "oversized": [],
+      "actions": [
+        {
+          "name": "Làm mới",
+          "visible": true
+        },
+        {
+          "name": "Thêm tài khoản",
+          "visible": true
+        }
+      ],
+      "boardTop": null,
+      "firstTaskTop": null,
+      "shot": null
+    }
+  ],
+  "interaction": [
+    {
+      "check": "drawerFocusInside",
+      "pass": true
+    },
+    {
+      "check": "marketingMobileDisclosure",
+      "pass": true
+    },
+    {
+      "check": "mobileDisclosurePreservesDesktopRail",
+      "pass": true
+    },
+    {
+      "check": "drawerTrapsTab",
+      "pass": true
+    },
+    {
+      "check": "drawerRestoresFocus",
+      "pass": true
+    },
+    {
+      "check": "namedTaskDialog",
+      "pass": true
+    },
+    {
+      "check": "dialogTrapsTab",
+      "pass": true
+    },
+    {
+      "check": "dialogRestoresFocus",
+      "pass": true
+    },
+    {
+      "check": "rapidNavigationShowsMedia",
+      "pass": true
+    }
+  ],
+  "accessibility": [
+    {
+      "route": "doingoai",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "truyenthong",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "anpham",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "hocbong",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "baocao",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "phoihop",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "tailieu",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "taikhoan",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "doingoai",
+      "width": 1366,
+      "violations": []
+    },
+    {
+      "route": "truyenthong",
+      "width": 1366,
+      "violations": []
+    },
+    {
+      "route": "anpham",
+      "width": 1366,
+      "violations": []
+    },
+    {
+      "route": "hocbong",
+      "width": 1366,
+      "violations": []
+    },
+    {
+      "route": "baocao",
+      "width": 1366,
+      "violations": []
+    },
+    {
+      "route": "phoihop",
+      "width": 1366,
+      "violations": []
+    },
+    {
+      "route": "tailieu",
+      "width": 1366,
+      "violations": []
+    },
+    {
+      "route": "taikhoan",
+      "width": 1366,
+      "violations": []
+    }
+  ],
+  "flows": [
+    {
+      "label": "media course 390",
+      "overflow": 0
+    },
+    {
+      "label": "media reset 390",
+      "overflow": 0
+    },
+    {
+      "label": "inventory course 390",
+      "overflow": 0
+    },
+    {
+      "label": "scholar search 390",
+      "overflow": 0
+    },
+    {
+      "label": "performance So sánh nhân sự 390",
+      "overflow": 0
+    },
+    {
+      "label": "performance Vinh danh 390",
+      "overflow": 0
+    },
+    {
+      "label": "performance Điểm nhân sự 390",
+      "overflow": 0
+    },
+    {
+      "label": "expand mobile task filters",
+      "overflow": 0
+    },
+    {
+      "label": "apply mobile task status",
+      "overflow": 0
+    },
+    {
+      "label": "reset mobile task status",
+      "overflow": 0
+    },
+    {
+      "label": "collapse mobile task filters",
+      "overflow": 0
+    },
+    {
+      "label": "task view Tháng 390",
+      "overflow": 0
+    },
+    {
+      "label": "task view Danh sách 390",
+      "overflow": 0
+    },
+    {
+      "label": "task view Tuần 390",
+      "overflow": 0
+    },
+    {
+      "label": "task week 7 ngày sau 390",
+      "overflow": 0
+    },
+    {
+      "label": "task week 7 ngày trước 390",
+      "overflow": 0
+    },
+    {
+      "label": "task detail 390",
+      "overflow": 0
+    },
+    {
+      "label": "document category 390",
+      "overflow": 0
+    },
+    {
+      "label": "document form 390",
+      "overflow": 0
+    },
+    {
+      "label": "account requests 390",
+      "overflow": 0
+    },
+    {
+      "label": "account directory 390",
+      "overflow": 0
+    },
+    {
+      "label": "notifications 390",
+      "overflow": 0
+    },
+    {
+      "label": "profile 390",
+      "overflow": 0
+    },
+    {
+      "label": "media course 1366",
+      "overflow": 0
+    },
+    {
+      "label": "media reset 1366",
+      "overflow": 0
+    },
+    {
+      "label": "inventory course 1366",
+      "overflow": 0
+    },
+    {
+      "label": "scholar search 1366",
+      "overflow": 0
+    },
+    {
+      "label": "performance So sánh nhân sự 1366",
+      "overflow": 0
+    },
+    {
+      "label": "performance Vinh danh 1366",
+      "overflow": 0
+    },
+    {
+      "label": "performance Điểm nhân sự 1366",
+      "overflow": 0
+    },
+    {
+      "label": "task view Tháng 1366",
+      "overflow": 0
+    },
+    {
+      "label": "task view Danh sách 1366",
+      "overflow": 0
+    },
+    {
+      "label": "task view Tuần 1366",
+      "overflow": 0
+    },
+    {
+      "label": "task week 7 ngày sau 1366",
+      "overflow": 0
+    },
+    {
+      "label": "task week 7 ngày trước 1366",
+      "overflow": 0
+    },
+    {
+      "label": "task detail 1366",
+      "overflow": 0
+    },
+    {
+      "label": "document category 1366",
+      "overflow": 0
+    },
+    {
+      "label": "document form 1366",
+      "overflow": 0
+    },
+    {
+      "label": "account requests 1366",
+      "overflow": 0
+    },
+    {
+      "label": "account directory 1366",
+      "overflow": 0
+    },
+    {
+      "label": "notifications 1366",
+      "overflow": 0
+    },
+    {
+      "label": "profile 1366",
+      "overflow": 0
+    }
+  ],
+  "errors": []
+}

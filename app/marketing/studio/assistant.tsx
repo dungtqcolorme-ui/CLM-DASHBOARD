@@ -39,7 +39,7 @@ export function StudioWorkspace({ children, evidence, saved, scopeKey, profileId
   profileId: string;
   codexAvailable: boolean;
 }) {
-  const [width, setWidth] = useState(304);
+  const [width, setWidth] = useState(264);
   const assistant = useRef<HTMLElement>(null);
   return <div className="mk-studio-workspace" style={{ "--mk-assistant-width": `${width}px` } as CSSProperties}>
     <button className="mk-assistant-jump" type="button" onClick={() => {

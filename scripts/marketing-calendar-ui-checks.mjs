@@ -12,6 +12,7 @@ export async function testCalendarPublication({ page, db, base, actors, team, ca
   page.on('request',trackThumbnail);
   await page.goto(`${base}/marketing/assets?campaign=${campaign.id}`);
   const png=await page.evaluate(()=>{const c=document.createElement('canvas');c.width=1080;c.height=1080;const x=c.getContext('2d');x.fillStyle='#136943';x.fillRect(0,0,1080,1080);return c.toDataURL('image/png').split(',')[1];});
+  await page.locator('summary').filter({hasText:'Upload ảnh gốc'}).click();
   await page.getByLabel('File ảnh',{exact:true}).setInputFiles({name:'calendar-qa.png',mimeType:'image/png',buffer:Buffer.from(png,'base64')});
   await page.getByLabel('Tiêu đề ảnh',{exact:true}).fill('Ảnh Calendar QA');
   await page.getByLabel('Tác giả ảnh',{exact:true}).fill('Tác giả fixture');
@@ -60,6 +61,7 @@ export async function testCalendarPublication({ page, db, base, actors, team, ca
   assert.equal(scheduled.status,'remote_scheduled');
   await page.getByRole('button',{name:'Làm mới trạng thái',exact:true}).click();
   await row.getByText('Meta xác nhận lên lịch',{exact:true}).waitFor();
+  await page.locator('summary').filter({hasText:'Bộ lọc bổ sung'}).click();
   await page.getByRole('combobox',{name:/^Người phụ trách/}).selectOption(representative.id);
   await page.getByRole('combobox',{name:/^Kênh/}).selectOption('facebook');
   await row.waitFor();
