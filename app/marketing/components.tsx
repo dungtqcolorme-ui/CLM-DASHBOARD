@@ -39,7 +39,7 @@ export function CommandButton({ command, children, primary = false }: { command:
 
 
 
-export function Capability({ name, title, children }: { name: "meta" | "drive" | "agent" | "render"; title?: string; children?: ReactNode }) { const { data } = useMarketing(); const cap = data.capabilities[name]; return <div className="mk-capability"><span className="mk-connection">{cap.status === "not_connected" ? "Chưa kết nối" : "Chưa cấu hình"}</span><h3>{title || cap.label}</h3><p>{cap.detail}</p>{children}</div>; }
+export function Capability({ name, title, children }: { name: "meta" | "drive" | "agent" | "render"; title?: string; children?: ReactNode }) { const { data } = useMarketing(); const cap = data.capabilities[name]; return <div className="mk-capability"><span className="mk-connection">{name === "meta" ? "Chưa bật xuất bản" : cap.status === "not_connected" ? "Chưa kết nối" : "Chưa cấu hình"}</span><h3>{title || cap.label}</h3><p>{cap.detail}</p>{children}</div>; }
 
 export function ContentEditor({ item, campaignId, onSaved }: { item?: MarketingContent; campaignId?: string; onSaved?: (id: string) => void }) {
   const { data, selected, canWrite, command, refresh } = useMarketing();

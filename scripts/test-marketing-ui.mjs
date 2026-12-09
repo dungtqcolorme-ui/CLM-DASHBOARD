@@ -119,11 +119,12 @@ try{
  await shot(p,'marketing-readiness-phase6');
  report.checks.push('Admin readiness uses current SQL marker and reports unavailable integrations explicitly');
  await p.getByRole('button',{name:'Kiểm tra và xem bài Meta',exact:true}).click();
+ await p.getByText('Bài đã đăng trên Meta (1)',{exact:true}).click();
  await p.getByText('Bài Meta trang đầu',{exact:true}).waitFor();
  await p.getByRole('button',{name:'Trang bài kế tiếp',exact:true}).click();
  await p.getByText('Bài Meta trang thứ hai',{exact:true}).waitFor();
  assert.equal(await p.getByRole('button',{name:'Trang bài kế tiếp',exact:true}).count(),0);
- assert.doesNotMatch(await p.getByRole('region',{name:'Bài đã đăng trên Meta'}).innerText(),/fixture-meta-page-token/);
+ assert.doesNotMatch(await p.getByRole('region',{name:'Kết nối Meta'}).innerText(),/fixture-meta-page-token/);
  await shot(p,'marketing-meta-page-preview');
  report.checks.push('Admin reads published Page posts with safe cursor pagination against a synthetic Meta Graph response');
  checkpoint('eight routes');

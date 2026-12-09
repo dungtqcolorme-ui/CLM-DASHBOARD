@@ -84,7 +84,7 @@ const metaApi=routeLoader({
  })},
 })('app/api/marketing/meta/published-posts/route.ts');
 phase5Apis['/api/marketing/meta/published-posts']=metaApi;
-const env=await readFile('.env.local','utf8');const supabaseUrl=env.match(/^NEXT_PUBLIC_SUPABASE_URL\s*=\s*["']?([^\s"']+)/m)?.[1];
+const env=await readFile('.env.local','utf8');const supabaseUrl=process.env.CLM_QA_SUPABASE_URL||env.match(/^NEXT_PUBLIC_SUPABASE_URL\s*=\s*["']?([^\s"']+)/m)?.[1];
 assert.ok(supabaseUrl,'Public Supabase URL is required for the client SDK storage key');const storageKey=`sb-${new URL(supabaseUrl).hostname.split('.')[0]}-auth-token`;
 const browser=await playwright.chromium.launch({headless:true,channel:process.env.CLM_QA_BROWSER||'chrome'});
 const report={stageDurationsMs:{},scope:phase5Only?'phase5-focused':'all-phases',checks:[],screenshots:[],errors:[],externalBlocked:0,commands:[],gatewayActions,legacyShellLoads:0,storageFixture:'In-memory Storage HTTP simulation with actual browser File bytes and disposable PostgreSQL metadata/RLS. Chromium multipart File bytes forwarded locally for the fixture; hosted Storage untested.'};
