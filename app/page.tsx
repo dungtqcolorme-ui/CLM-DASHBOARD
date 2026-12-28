@@ -407,6 +407,7 @@ export default function Home() {
     // the iframe needs, overlapped with shell parsing rather than cached across users.
     void bootstrapStateRef.current?.begin(key);
     const params = new URLSearchParams({v: "34", reload: key, user: profileRef.current!.id, role: activeRoleRef.current});
+    if (typeof DecompressionStream === "function") params.set("packed", "1");
     setDashboardUrl(`/api/dashboard/shell?${params}`);
     setDashboardFrameKey((currentKey) => currentKey + 1);
   }, [cacheProfile, cancelDashboardBootstrap]);

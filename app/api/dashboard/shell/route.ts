@@ -5,6 +5,7 @@ import { join } from "node:path";
 import { dashboardRole } from "@/lib/authTypes";
 import { getDashboardSessionIdentity } from "@/lib/dashboardSession";
 import { ApiAuthError } from "@/lib/serverAuth";
+import { packDashboardShell } from "@/lib/dashboardShellTransport";
 
 const PRIVATE_BUCKET = "clm-dashboard-private";
 const LOCAL_DASHBOARD_RELEASE = "clm-dashboard-private-34.html";
@@ -99,7 +100,7 @@ export async function GET(request: Request) {
     const html = shell.includes("</head>")
       ? shell.replace("</head>", `${bootstrap}</head>`)
       : `${bootstrap}${shell}`;
-    return new NextResponse(html, {
+    return new NextResponse(expected.get("packed") === "1" ? await packDashboardShell(html) : html, {
       headers: {
         "Cache-Control": "private, no-store, max-age=0",
         "Content-Type": "text/html; charset=utf-8",

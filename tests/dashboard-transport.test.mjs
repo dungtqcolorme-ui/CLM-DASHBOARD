@@ -71,7 +71,7 @@ test('bootstrap discovers roles before setting credentials and revalidates expli
 test('authenticated shell rejects another tab actor and revoked cookie role before reading the shell',async () => {
   const load = routeLoader({'@/lib/dashboardSession':{getDashboardSessionIdentity:async()=>({activeRole:'Viewer',profile:{id:'fixture'}})}});
   const shell=load('app/api/dashboard/shell/route.ts');
-  for(const scope of ['user=other','role=Admin']) {
+  for(const scope of ['user=other','role=Admin','packed=1&user=other','packed=1&role=Admin']) {
     const response=await shell.GET(new Request('http://localhost/api/dashboard/shell?'+scope));
     assert.equal(response.status,403);
     assert.match(response.headers.get('cache-control'),/no-store/);
@@ -82,4 +82,19 @@ test('authenticated shell rejects another tab actor and revoked cookie role befo
   const cookie={'clm-dashboard-access':'viewer','clm-dashboard-role':'PR Representative'};
   const auth=routeLoader({'@supabase/supabase-js':{createClient:()=>db.admin},'next/headers':{cookies:async()=>({get:name=>({value:cookie[name]})})}})('lib/dashboardSession.ts');
   await assert.rejects(auth.getDashboardSessionIdentity(), {status:403});
+});
+
+test('packed shell remains private and decodes to the exact authenticated HTML', async () => {
+  const identity = {activeRole:'Viewer',profile:{id:'fixture',fullName:'Người xem',email:'qa@example.test',roles:['Viewer'],status:'active'}};
+  const load = routeLoader({'@/lib/dashboardSession':{getDashboardSessionIdentity:async()=>identity}});
+  const {GET} = load('app/api/dashboard/shell/route.ts');
+  const raw = await GET(new Request('http://localhost/api/dashboard/shell?user=fixture&role=Viewer'));
+  const packed = await GET(new Request('http://localhost/api/dashboard/shell?user=fixture&role=Viewer&packed=1'));
+  assert.equal(packed.status,200);
+  assert.match(packed.headers.get('cache-control'),/private, no-store/);
+  const body = await packed.text();
+  const payload = body.match(/atob\('([A-Za-z0-9+/=]+)'\)/)[1];
+  const html = await raw.text();
+  assert.equal(gunzipSync(Buffer.from(payload,'base64')).toString(),html);
+  assert.ok(Buffer.byteLength(body) < Buffer.byteLength(html) * .4);
 });

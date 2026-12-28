@@ -187,15 +187,23 @@ try {
     const conditions = {chrome:browser.version(),rawBytes:fixture.rawBytes,gzipBytes:fixture.gzipBytes,fixtureOrigin,
       fixtureEvents:3015,stateSha256:fixture.sha256,decode:fixture.decode,cpuThrottle:2,normal:{latency:25,download:2500000},slow4g:{latency:150,download:200000},
       fixtureRpcMs:45,fixtureStorageMs:70,slowBackend:{rpc:180,storage:600},repetitions:Number(repetitions)};
+    conditions.shellTransport = process.env.CLM_SHELL_TRANSPORT || 'packed';
     for (const [width,height] of [[1366,768],[1440,900],[1920,1080],[390,844]]) {
+      if (process.env.CLM_PERF_SCENARIO && width !== 1440) continue;
       const types = width===1440 ? ['cold-session','fresh-login','slow-4g','slow-backend'] : ['cold-session'];
       for (const type of types) {
+        if (process.env.CLM_PERF_SCENARIO && type !== process.env.CLM_PERF_SCENARIO) continue;
         fixture.delay=type==='slow-backend'?180:45; fixture.storageDelay=type==='slow-backend'?600:70;
         for(let i=0;i<Number(repetitions);i++) {
           const context=await browser.newContext({viewport:{width,height}});
           try {
             await context.addInitScript(instrument,{origin,signed:type!=='fresh-login',session});
             const page = await context.newPage();
+            if (process.env.CLM_PERF_SCENARIO) await page.route('**/api/dashboard/shell?**', route => {
+              const url = new URL(route.request().url());
+              if (process.env.CLM_SHELL_TRANSPORT === 'raw') url.searchParams.delete('packed');
+              return route.continue({url:url.href});
+            });
             await run(page,type,width+'×'+height,fixture);
             if(type==='cold-session') await run(page,'warm-reload',width+'×'+height,fixture);
           } finally { await context.close(); }
