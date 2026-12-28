@@ -20,6 +20,10 @@ try {
   await top.goto(base+'/marketing');
   await page.getByText('Đã kết nối đọc bài Meta',{exact:true}).waitFor();
   assert.equal(requests.length,1);
+  await page.getByRole('button',{name:'Kiểm tra trạng thái',exact:true}).click();
+  await page.getByText('Chưa đủ cấu hình để kiểm tra quyền đăng bài.',{exact:true}).waitFor();
+  await page.getByText(/Đăng bài lên Meta · Chưa bật/).waitFor();
+  assert.equal(requests.length,1);
   assert.equal(await page.getByText('Chưa kết nối Meta',{exact:true}).count(),0);
   await page.getByText('Bài đã đăng trên Meta (1)',{exact:true}).click();
   await page.getByText('Bài đầu tiên',{exact:true}).waitFor();

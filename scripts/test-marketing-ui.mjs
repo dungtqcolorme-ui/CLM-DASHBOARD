@@ -115,7 +115,7 @@ try{
  await p.goto(base+'/marketing');
  await p.getByRole('button',{name:'Kiểm tra trạng thái',exact:true}).click();
  await p.getByText(/Đã nhận diện migration Marketing/).waitFor();
- await p.getByText(/Meta · Chưa có bộ kết nối đã xác minh/).waitFor();
+ await p.getByText(/Đăng bài lên Meta · Chưa bật/).waitFor();
  await shot(p,'marketing-readiness-phase6');
  report.checks.push('Admin readiness uses current SQL marker and reports unavailable integrations explicitly');
  await p.getByRole('button',{name:'Kiểm tra và xem bài Meta',exact:true}).click();

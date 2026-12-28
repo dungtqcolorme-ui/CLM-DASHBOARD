@@ -1,4 +1,5 @@
 import "server-only";
+import { inspectPublishScope } from "@/lib/marketing/meta-page.mjs";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { databaseError } from "@/lib/marketing/server";
 
@@ -32,7 +33,8 @@ export async function readMarketingReadiness(client: SupabaseClient, env: Enviro
     integrations: {
       meta: {
         status: "adapter_unavailable",
-        missingSettings: missing(["META_APP_ID", "META_APP_SECRET", "META_GRAPH_VERSION", "MARKETING_CREDENTIALS_KEY"]),
+        publishScope: await inspectPublishScope(env),
+        missingSettings: missing(["META_PAGE_ID", "META_PAGE_ACCESS_TOKEN", "META_GRAPH_VERSION", "META_APP_ID", "META_APP_SECRET", "MARKETING_CREDENTIALS_KEY"]),
       },
       publisher: {
         status: "worker_unavailable",

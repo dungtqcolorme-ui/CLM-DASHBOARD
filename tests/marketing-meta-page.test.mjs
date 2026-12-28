@@ -148,3 +148,35 @@ test('published posts route uses actual Admin roles and returns a no-store respo
   assert.match(response.headers.get('Cache-Control'), /no-store/);
   assert.equal((await response.json()).page.page_id, pageId);
 });
+
+test('publishing diagnostics check Page, app, expiry and granular scope without writing or returning secrets', async () => {
+  const config = {...env, META_APP_ID:'123', META_APP_SECRET:'fixture-private'};
+  const inspect = async patch => {
+    const calls = [];
+    const result = await metaPage.inspectPublishScope(config, async (url, options) => {
+      calls.push([url.pathname, options.method, options.headers.Authorization, url.searchParams.get('input_token')]);
+      if (url.pathname.endsWith('/me')) return Response.json({id:pageId,name:pageName});
+      return Response.json({data:{is_valid:true,app_id:'123',type:'PAGE',profile_id:pageId,
+        scopes:['pages_manage_posts'],expires_at:0, ...patch}});
+    });
+    assert.deepEqual(calls, [['/v24.0/me','GET','Bearer '+token,null],
+      ['/v24.0/debug_token','GET','Bearer 123|fixture-private',token]]);
+    return result;
+  };
+  assert.equal(await inspect({granular_scopes:[{scope:'pages_manage_posts',target_ids:[pageId]}]}),'listed');
+  assert.equal(await inspect({granular_scopes:[{scope:'pages_manage_posts',target_ids:['9']}]}),'wrong_page');
+  assert.equal(await inspect({profile_id:'7'}),'wrong_page');
+  assert.equal(await inspect({is_valid:false}),'invalid');
+  assert.equal(await inspect({data_access_expires_at:1}),'invalid');
+  assert.equal(await inspect({expires_at:1}),'invalid');
+  assert.equal(await inspect({app_id:'456'}),'unknown');
+  assert.equal(await inspect({type:'USER'}),'unknown');
+  assert.equal(await inspect({scopes:['pages_read_engagement']}),'missing');
+  assert.equal(await inspect({scopes:null}),'unknown');
+  let attempts = 0;
+  const fail = async () => { attempts++; throw new Error(token); };
+  assert.equal(await metaPage.inspectPublishScope(env,fail),'unconfigured');
+  assert.equal(attempts,0);
+  assert.equal(await metaPage.inspectPublishScope(config,fail),'unknown');
+  assert.equal(attempts,1);
+});

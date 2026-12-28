@@ -5,6 +5,7 @@ import { routeLoader } from './helpers/load-route.mjs';
 function readinessFixture(roles, result) {
   let probes = 0;
   const load = routeLoader({
+    '@/lib/marketing/meta-page.mjs': { inspectPublishScope: async () => 'unconfigured' },
     '@/lib/dashboardSession': {
       dashboardSupabaseUrl: () => undefined,
       async getDashboardRequestIdentity(request) {
@@ -54,7 +55,7 @@ test('Readiness distinguishes a missing migration from revoked database access a
 test('A schema marker and configured settings never mark unavailable drivers as connected or expose values', async () => {
   const { load } = readinessFixture(['Admin'], {});
   const { readMarketingReadiness } = load('lib/marketing/readiness.ts');
-  const env = Object.fromEntries(['META_APP_ID', 'META_APP_SECRET', 'META_GRAPH_VERSION', 'MARKETING_CREDENTIALS_KEY', 'MARKETING_WORKER_SECRET', 'SUPABASE_SERVICE_ROLE_KEY'].map((name) => [name, 'fixture-secret-value']));
+  const env = Object.fromEntries(['META_PAGE_ID', 'META_PAGE_ACCESS_TOKEN', 'META_APP_ID', 'META_APP_SECRET', 'META_GRAPH_VERSION', 'MARKETING_CREDENTIALS_KEY', 'MARKETING_WORKER_SECRET', 'SUPABASE_SERVICE_ROLE_KEY'].map((name) => [name, 'fixture-secret-value']));
   env.LIVE_META_PUBLISH_ENABLED = 'true';
   const result = await readMarketingReadiness({ rpc: async () => ({ data: '20261110000100' }) }, env);
   assert.equal(result.schema, 'current');
@@ -62,6 +63,17 @@ test('A schema marker and configured settings never mark unavailable drivers as 
   assert.equal(result.integrations.meta.status, 'adapter_unavailable');
   assert.equal(result.integrations.publisher.status, 'worker_unavailable');
   assert.deepEqual(result.integrations.meta.missingSettings, []);
+  assert.doesNotMatch(JSON.stringify(result), /fixture-secret-value/);
+});
+
+test('Meta readiness lists missing Page read credentials even when publishing settings exist', async () => {
+  const { load } = readinessFixture(['Admin'], {});
+  const { readMarketingReadiness } = load('lib/marketing/readiness.ts');
+  const env = Object.fromEntries(['META_APP_ID', 'META_APP_SECRET', 'META_GRAPH_VERSION', 'MARKETING_CREDENTIALS_KEY'].map(name => [name, 'fixture-secret-value']));
+  env.META_PAGE_ACCESS_TOKEN = '  ';
+  const result = await readMarketingReadiness({rpc: async () => ({data:'20261110000100'})}, env);
+  assert.deepEqual(result.integrations.meta.missingSettings, ['META_PAGE_ID', 'META_PAGE_ACCESS_TOKEN']);
+  assert.equal(result.integrations.meta.status, 'adapter_unavailable');
   assert.doesNotMatch(JSON.stringify(result), /fixture-secret-value/);
 });
 

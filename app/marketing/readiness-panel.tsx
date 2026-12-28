@@ -8,11 +8,20 @@ import { dateTime, Panel } from "./components";
 
 type Readiness = Awaited<ReturnType<typeof readMarketingReadiness>>;
 const labels = {
-  meta: "Meta · Chưa có bộ kết nối đã xác minh",
+  meta: "Đăng bài lên Meta · Chưa bật",
   publisher: "Lịch đăng · Chưa có worker hoạt động",
   drive: "Google Drive · Chưa có OAuth riêng",
   agent: "AI Agent · Chưa có nhà cung cấp",
   render: "Video · Chưa có worker render",
+};
+
+const scopeLabels = {
+  unconfigured: "Chưa đủ cấu hình để kiểm tra quyền đăng bài.",
+  unknown: "Chưa xác minh được quyền đăng bài. Hãy kiểm tra ứng dụng Meta và token của Page.",
+  invalid: "Token không hợp lệ hoặc đã hết hạn.",
+  missing: "Token thiếu quyền pages_manage_posts.",
+  wrong_page: "Quyền đăng bài không khớp với Page đã chọn.",
+  listed: "Token có quyền pages_manage_posts. Vẫn cần xác minh vai trò trên Page và thử đăng trên Page thử nghiệm.",
 };
 
 export function ReadinessPanel() {
@@ -55,6 +64,7 @@ export function ReadinessPanel() {
       {result.liveMetaRequested && <p className="mk-notice">Đã đặt cờ Meta live. Bộ kết nối đã xác minh vẫn cần được cấu hình.</p>}
       <ul>{(Object.keys(labels) as Array<keyof typeof labels>).map((key) => <li key={key}>
         {labels[key]}
+        {key === "meta" && <p className="mk-muted">{scopeLabels[result.integrations.meta.publishScope] ?? scopeLabels.unknown}</p>}
         {result.integrations[key].missingSettings.length > 0 && <small> · Thiếu {result.integrations[key].missingSettings.join(", ")}</small>}
       </li>)}</ul>
     </div>}
