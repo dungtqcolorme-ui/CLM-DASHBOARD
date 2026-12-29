@@ -11,7 +11,7 @@ const labels = {
   meta: "Đăng bài lên Meta · Chưa bật",
   publisher: "Lịch đăng · Chưa có worker hoạt động",
   drive: "Google Drive · Chưa có OAuth riêng",
-  agent: "AI Agent · Chưa có nhà cung cấp",
+  agent: "Nghiên cứu Internet · Chưa cấu hình",
   render: "Video · Chưa có worker render",
 };
 

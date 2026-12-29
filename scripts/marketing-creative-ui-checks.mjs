@@ -1,11 +1,22 @@
 import assert from 'node:assert/strict';
-import {mkdir,readFile} from 'node:fs/promises';
+import {mkdir,readFile,writeFile,mkdtemp} from 'node:fs/promises';
 import path from 'node:path';
 /** Uses only the caller's disposable database and intercepted API/Storage. */
 export async function testCreativeWorkflow({page:p,db,base,actors,campaign,shot,studioCodexApi,tokenFor,command,mainCommand,report}) {
  const content=await mainCommand(p,actors[0],{action:'create_content',campaign_id:campaign.id,title:'Creative QA thủ công',caption:'Caption thủ công kiểm thử.',content_line:'Sharing',assignee_id:null,production_status:'not_started',production_due_at:null,review_due_at:null,proposed_publish_at:null});
  await p.goto(base+`/marketing/assets?campaign=${campaign.id}`);
  const png=await p.evaluate(()=>{const c=document.createElement('canvas');c.width=1080;c.height=1080;const x=c.getContext('2d');x.fillStyle='#136943';x.fillRect(0,0,1080,1080);return c.toDataURL('image/png').split(',')[1];});
+ const folder=await mkdtemp(path.resolve('tmp/marketing/drive-'));
+ await writeFile(path.join(folder,'example.png'),Buffer.from(png,'base64'));
+ await writeFile(path.join(folder,'skip.txt'),'unrelated');
+ await p.getByRole('button',{name:'Drive Folders',exact:true}).click();
+ await p.getByLabel('Thư mục trên máy').setInputFiles(folder);
+ await p.getByText(/Có 1 ảnh phù hợp trong 2 tệp/).waitFor();
+ await p.getByRole('combobox',{name:/Ảnh trong thư mục/}).selectOption('0');
+ assert.equal(await p.getByLabel('Tiêu đề ảnh',{exact:true}).inputValue(),'example');
+ assert.equal((await db.query('select count(*)::int as n from marketing_assets')).rows[0].n,0);
+ await shot(p,'drive-folder-selection');
+ await p.getByRole('button',{name:'Assets',exact:true}).click();
  await p.getByText('Upload ảnh gốc',{exact:true}).click();
  await p.getByLabel('File ảnh',{exact:true}).setInputFiles({name:'creative-qa.png',mimeType:'image/png',buffer:Buffer.from(png,'base64')});
  await p.getByLabel('Tiêu đề ảnh',{exact:true}).fill('Ảnh Creative QA');await p.getByLabel('Tác giả ảnh',{exact:true}).fill('Tác giả fixture');await p.getByLabel('Nguồn và bằng chứng quyền',{exact:true}).fill('Canvas tự tạo cho kiểm thử disposable, không phải quyền production.');await p.getByRole('button',{name:'Upload ảnh chờ duyệt',exact:true}).click();await p.getByText('Đã upload ảnh. Cần người duyệt quyền.',{exact:true}).waitFor();
@@ -155,6 +166,22 @@ export async function testCreativeWorkflow({page:p,db,base,actors,campaign,shot,
   assert.equal((await (await statusFor(actors[3],viewerId)).json()).answer,'Phản hồi riêng của Viewer.');
   await panel.getByRole('log').getByText(/Phản hồi Codex minh họa/).waitFor();
   await shot(p,'studio-codex-bridge');
+  await p.goto(base+'/marketing/agent');
+  await p.getByRole('button',{name:'Hỏi Codex',exact:true}).click();
+  await p.getByRole('button',{name:'Câu hỏi nghiên cứu',exact:true}).click();
+  const researchBox=p.getByRole('textbox',{name:'Câu hỏi nghiên cứu cho Codex'});
+  assert.match(await researchBox.inputValue(),/kiểm chứng/);
+  assert.equal(await relay('claim'),null);
+  await researchBox.fill('Kiểm tra nghiên cứu trên dữ liệu mô phỏng');
+  const responsePending=p.waitForResponse(r=>r.url().includes('/api/marketing/studio-codex')&&r.request().method()==='POST');
+  await p.getByRole('button',{name:'Gửi câu hỏi',exact:true}).click();
+  assert.ok((await responsePending).ok());
+  const researchJob=await relay('claim');
+  assert.equal(researchJob.prompt,'Kiểm tra nghiên cứu trên dữ liệu mô phỏng');
+  await relay('complete',{id:researchJob.id,lease:researchJob.lease,answer:'Kết quả nghiên cứu minh họa'});
+  await p.getByRole('log').getByText(/Kết quả nghiên cứu minh họa/).waitFor();
+  await shot(p,'research-codex');
+
   assert.equal((await db.query('select prompt from marketing_private.codex_jobs where id=$1',[id])).rows[0].prompt,null);
   report.checks.push('Studio shared pinned Codex thread accepts Admin and Viewer, processes FIFO one at a time, rejects wrong token and thread, isolates replies, preserves job on reload and erases processed prompt');
  } finally {

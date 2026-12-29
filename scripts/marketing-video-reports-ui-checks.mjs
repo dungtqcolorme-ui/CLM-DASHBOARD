@@ -47,6 +47,9 @@ export async function testVideoReportsWorkflow({ page, db, base, actors, team, c
   await button(page, "Đóng xem nguồn").click();
   await nativeSource.waitFor({ state: "detached" });
   await button(page, "Tạo timeline").click();
+  await button(page, "Ghép bản nháp tự động").click();
+  await page.getByText(/Đã ghép 1 clip/).waitFor();
+  await button(page, "Bỏ bản nháp timeline").click();
   await page.getByLabel("Nguồn cho clip").selectOption(source.id);
   await button(page, "Thêm clip").click();
   await page.getByLabel("Điểm vào nguồn (s)").fill("0.5");

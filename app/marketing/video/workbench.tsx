@@ -9,7 +9,7 @@ import { useMarketing } from "../workspace";
 import { TimelinePlayback } from "./playback";
 import { SourcesPanel, type VideoAPI } from "./sources";
 import { CaptionControls, ClipControls, OverlayControls } from "./timeline-controls";
-import { appendClip, aspects, blankTimeline } from "./timeline-model";
+import { appendClip, aspects, blankTimeline, roughCut } from "./timeline-model";
 import { useOperation, usePhaseFive, useVersionedDraft } from "./use-phase-five";
 import { phaseFiveCanWriteTeam } from "./access-scope";
 
@@ -69,6 +69,15 @@ function TimelineEditor({ project, sources, workspace, api, userId, accessVersio
       setTime(next[source.kind === "video" ? "clips" : "audio"].at(-1)?.start ?? 0);
     } catch (error) { setMessage((error as Error).message); }
   }
+  function assemble() {
+    try {
+      const next = roughCut(timeline, sources, Date.now(), () => crypto.randomUUID());
+      edit({ timeline: next });
+      setClipId(next.clips[0].id);
+      setTime(0);
+      setMessage(`Đã ghép ${next.clips.length} clip · ${Number(next.duration.toFixed(2))} giây. Xem lại trước khi lưu.`);
+    } catch (error) { setMessage((error as Error).message); }
+  }
   function variant() {
     void op.run(async () => {
       const next = await change({ action: "create_video_variant", id: project.id, expected_version: project.version, title: (project.title.slice(0, 155) + " · Biến thể") });
@@ -110,6 +119,11 @@ function TimelineEditor({ project, sources, workspace, api, userId, accessVersio
               <option value="">Chọn nguồn</option>{addable.map((source) => <option key={source.id} value={source.id}>{source.title}</option>)}
             </select></Field>
           </div>
+          {writable && !timeline.clips.length && !timeline.audio.length && !timeline.captions.length && !timeline.overlays.length &&
+            <div className="mk-stack">
+              <p className="mk-muted">Ghép tối đa 60 video theo thứ tự danh sách nguồn. Mỗi video dùng tối đa 3 giây đầu, tắt tiếng và phải còn quyền Facebook đã duyệt.</p>
+              <div className="mk-actions"><button type="button" disabled={conflict} onClick={assemble}>Ghép bản nháp tự động</button></div>
+            </div>}
           {writable && <div className="mk-actions">
             <button type="button" onClick={add} disabled={!sourceId}>Thêm clip</button>
             <button type="button" className="mk-primary" disabled={!draft || conflict} onClick={save}>Lưu timeline</button>

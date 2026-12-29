@@ -63,3 +63,24 @@ export function previewDeadlines(requestedAt: number, now: number, wallTime: num
   const refresh = requestedAt + expiresIn * 800;
   return { cutoff, refresh: refresh < rightsDeadline ? refresh : null };
 }
+
+/** Assemble a reviewable first cut without modifying any existing tracks. */
+export function roughCut(timeline: VideoTimeline, sources: VideoSource[], now: number, nextId: () => string) {
+  if (timeline.clips.length || timeline.audio.length || timeline.captions.length || timeline.overlays.length)
+    throw Error("Chỉ ghép tự động trên timeline trống.");
+  const eligible = sources.filter(source => source.kind === "video" && source.status === "ready"
+    && source.rights === "approved" && source.allowed_channels.includes("facebook")
+    && (source.valid_until === null || Date.parse(source.valid_until) > now)
+    && Number.isFinite(source.duration) && source.duration >= 0.1);
+  if (!eligible.length) throw Error("Chưa có video được duyệt quyền Facebook còn hiệu lực.");
+  let result = { ...timeline, duration: 0 };
+  for (const source of eligible.slice(0, 60)) {
+    const duration = Math.min(3, Math.floor(source.duration * 100) / 100, 180 - result.duration);
+    if (duration < 0.01) break;
+    result = appendClip(result, { ...source, duration }, nextId());
+    const clip = result.clips[result.clips.length - 1];
+    clip.muted = true;
+    result.duration = Math.max(result.duration, clip.start + clip.out_point);
+  }
+  return result;
+}

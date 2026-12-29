@@ -1,6 +1,20 @@
 "use client";
 import { useState } from "react";
-import { Capability, Empty, PageHeader, Panel } from "../components";
+import { PageHeader, Panel } from "../components";
 import { AssetLibrary, TemplateLibrary } from "../creative/library";
 import { BrandDna } from "../knowledge/dna";
-export default function AssetsPage() { const [tab, setTab] = useState("assets"); return <><PageHeader title="Asset & Template Library" description="Thư viện tài nguyên có nguồn, quyền sử dụng và lịch sử phiên bản. Chưa có kết nối Drive được xác minh." /><nav className="mk-tabs" aria-label="Thư viện tài nguyên">{[["assets", "Assets"], ["folders", "Drive Folders"], ["templates", "Templates"], ["brand", "Brand Kit"]].map(([key, label]) => <button key={key} aria-current={tab === key ? "page" : undefined} onClick={() => setTab(key)}>{label}</button>)}</nav>{tab === "brand" ? <BrandDna /> : tab === "assets" ? <AssetLibrary /> : tab === "templates" ? <TemplateLibrary /> : <Panel title={tab === "folders" ? "Kết nối Google Drive" : tab === "brand" ? "Brand Kit chính thức" : tab === "templates" ? "Mẫu thiết kế" : "Tài nguyên được cấp quyền"}>{tab === "folders" || tab === "assets" ? <Capability name="drive" /> : <Empty title={tab === "brand" ? "Chưa có Brand Kit được duyệt" : "Chưa có template editable"}>{tab === "brand" ? "Master Brand DNA do Admin quản lý. Không suy đoán font, palette hoặc quyền sử dụng tài nguyên." : "Template personal, team và official sẽ được bổ sung với quy trình quyền và duyệt ở Phase 3."}</Empty>}<p className="mk-muted">Kết nối tài khoản và chọn folder cần luồng OAuth riêng. Quyền đọc folder không tự cấp quyền xuất bản ảnh. Đồng bộ Drive chưa mở; ảnh tải trực tiếp được quản lý trong tab Assets.</p></Panel>}</>; }
+export default function AssetsPage() {
+  const [tab, setTab] = useState("assets");
+  return <>
+    <PageHeader title="Asset & Template Library" description="Quản lý tài nguyên, nguồn gốc, quyền sử dụng và lịch sử phiên bản." />
+    <nav className="mk-tabs" aria-label="Thư viện tài nguyên">
+      {[["assets", "Assets"], ["folders", "Drive Folders"], ["templates", "Templates"], ["brand", "Brand Kit"]].map(([key, label]) =>
+        <button key={key} aria-current={tab === key ? "page" : undefined} onClick={() => setTab(key)}>{label}</button>)}
+    </nav>
+    {tab === "brand" ? <BrandDna /> : tab === "templates" ? <TemplateLibrary /> : tab === "folders" ?
+      <Panel title="Nhập ảnh từ thư mục Google Drive">
+        <p>Chọn thư mục Google Drive đã đồng bộ trên máy. CLM chỉ đọc danh sách tệp trên thiết bị và chưa tự đồng bộ với Drive trực tuyến.</p>
+        <AssetLibrary key="folder" folder />
+      </Panel> : <AssetLibrary key="assets" />}
+  </>;
+}

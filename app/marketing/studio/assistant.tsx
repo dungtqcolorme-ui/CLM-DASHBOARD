@@ -82,7 +82,14 @@ function rememberPendingQuestion(key: string, job: CodexQuestion) {
   catch { /* The current tab can still follow the result. */ }
 }
 
-function StudioChat({ saved, profileId, codexAvailable }: {
+const researchPrompts = [
+  { label: "Câu hỏi nghiên cứu", question: "Đề xuất 5 câu hỏi nghiên cứu và cách kiểm chứng cho chủ đề " },
+  { label: "So sánh ý tưởng", question: "So sánh các ý tưởng sau theo đối tượng, bằng chứng cần có và rủi ro sai lệch. Ý tưởng gồm " },
+  { label: "Kiểm tra lập luận", question: "Phân biệt dữ kiện và giả định trong đoạn sau. Chỉ ra phần còn thiếu bằng chứng, không tự tạo nguồn. " },
+];
+
+export function StudioChat({ saved, profileId, codexAvailable, research = false }: {
+  research?: boolean;
   saved: boolean;
   profileId: string;
   codexAvailable: boolean;
@@ -206,7 +213,7 @@ function StudioChat({ saved, profileId, codexAvailable }: {
       <ColoroMotion key={turns.at(-1)?.id ?? "idle"} state={pending ? "thinking" : error ? "error" : turns.length ? "creative" : "idle"} compact />
       <p>{codexAvailable ? "Hỏi trực tiếp chat ColorME Marketing trong Codex. Chat dùng chung ngữ cảnh Marketing." : "Gợi ý theo quy tắc trong ứng dụng. Cầu nối Codex chưa bật cho tài khoản này."}</p>
     </div>
-    <div ref={log} className="mk-assistant-log" role="log" aria-label="Hội thoại Studio" aria-live="polite">
+    <div ref={log} className="mk-assistant-log" role="log" aria-label={research ? "Hội thoại nghiên cứu" : "Hội thoại Studio"} aria-live="polite">
       {turns.map((turn) => <div key={turn.id} className="mk-assistant-turn">
         <p><strong>Bạn</strong>{turn.question}</p>
         <p><strong>Coloro</strong>{turn.answer}</p>
@@ -216,10 +223,10 @@ function StudioChat({ saved, profileId, codexAvailable }: {
     {error && <p className="mk-error" role="alert">{error}</p>}
     {resumeJob && !pending && <button type="button" onClick={() => void run(resumeJob)}>Tiếp tục chờ phản hồi</button>}
     <div className="mk-assistant-prompts" aria-label="Chủ đề gợi ý">
-      {prompts.map((prompt) => <button type="button" key={prompt.label} disabled={Boolean(pending || resumeJob)} onClick={() => send(prompt.question)}>{prompt.label}</button>)}
+      {(research ? researchPrompts : prompts).map((prompt) => <button type="button" key={prompt.label} disabled={Boolean(pending || resumeJob) || (research && question.length + prompt.question.length > 1200)} onClick={() => research ? setQuestion(value => value.startsWith(prompt.question) ? value : prompt.question + value) : send(prompt.question)}>{prompt.label}</button>)}
     </div>
     <form className="mk-assistant-form" onSubmit={(event) => { event.preventDefault(); send(question); }}>
-      <label>Hỏi trợ lý Studio
+      <label>{research ? "Câu hỏi nghiên cứu cho Codex" : "Hỏi trợ lý Studio"}
         <textarea rows={2} maxLength={1200} disabled={Boolean(pending || resumeJob)} value={question} onChange={(event) => setQuestion(event.currentTarget.value)} />
       </label>
       <button type="submit" className="mk-primary" disabled={Boolean(pending || resumeJob) || !question.trim()}>Gửi câu hỏi</button>
