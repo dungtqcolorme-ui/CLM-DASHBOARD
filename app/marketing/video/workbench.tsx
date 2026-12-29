@@ -6,6 +6,7 @@ import type { MarketingContent } from "@/lib/marketing/types";
 import type { VideoCommand, VideoProject, VideoRenderJob, VideoSource, VideoWorkspace } from "@/lib/marketing/video-types";
 import { dateTime, Field, Panel } from "../components";
 import { useMarketing } from "../workspace";
+import { ReviewTools } from "./review-tools";
 import { TimelinePlayback } from "./playback";
 import { SourcesPanel, type VideoAPI } from "./sources";
 import { CaptionControls, ClipControls, OverlayControls } from "./timeline-controls";
@@ -148,8 +149,11 @@ function TimelineEditor({ project, sources, workspace, api, userId, accessVersio
         <OverlayControls timeline={timeline} edit={(next) => edit({ timeline: next })} writable={canEdit} />
       </div>
     </div>
+    {writable && !draft && !historical && !op.pending && project.timeline.clips.length > 0 &&
+      !issues.some(issue => issue.severity === "blocker") &&
+      <ReviewTools key={project.id + "/" + project.version} project={project} sources={sources} api={api} />}
     <section className="mk-phase-card">
-      <h3>Xuất video · NotConfigured</h3>
+      <h3>Xuất video trên máy chủ · Chưa cấu hình</h3>
       <p>Render, phiên âm và AI dựng thô chưa cấu hình. Bản xem trong trình duyệt dành cho biên tập.</p>
       {[...new Set(issues.filter((issue) => issue.severity === "blocker").map((issue) => issue.message))].map((issue) => <p key={issue}>{issue}</p>)}
       {writable && <button type="button" disabled={op.pending || !!draft || !!historical || !project.timeline.clips.length || issues.some((issue) => issue.severity === "blocker")} onClick={() => void op.run(async () => {

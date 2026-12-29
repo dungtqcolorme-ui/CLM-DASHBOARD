@@ -1,3 +1,4 @@
+import { execFileSync } from "node:child_process";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 
@@ -69,6 +70,12 @@ export async function testVideoReportsWorkflow({ page, db, base, actors, team, c
   await button(page, "Tạm dừng timeline").click();
   await fillSeek(page, 1);
   await button(page, "Tách tại đầu phát").click();
+  await page.getByLabel("Tệp phụ đề SRT").setInputFiles({name:"fixture.srt",mimeType:"text/plain",buffer:Buffer.from("1\n00:00:00,200 --> 00:00:02,800\nPhụ đề nhập thử\n")});
+  await button(page,"Nhập SRT vào clip").click();
+  await page.getByText(/Đã thêm 1 phụ đề/).waitFor();
+  assert.equal(await page.getByLabel("Nội dung phụ đề").inputValue(),"Phụ đề nhập thử");
+  assert.equal(await page.getByLabel("Đã đối chiếu với lời nói thật").isChecked(),false);
+  await button(page,"Xóa phụ đề").click();
   await button(page, "Thêm phụ đề cho clip đã chọn").click();
   await page.getByLabel("Nội dung phụ đề").fill("Phụ đề minh họa");
   await page.getByLabel("Đã đối chiếu với lời nói thật").check();
@@ -82,6 +89,21 @@ export async function testVideoReportsWorkflow({ page, db, base, actors, team, c
   assert.equal(project.timeline.captions[0].manually_verified, true);
   await openStudio(page);
   await page.getByRole("button", { name: /Footage minh họa.*Đã khóa/ }).waitFor();
+  const downloadReview = async (name,ext) => {
+    const ready = page.waitForEvent("download",{timeout:20000});
+    await button(page,name).click();
+    const file = await ready;
+    assert.ok(file.suggestedFilename().endsWith("-v2."+ext));
+    const output = "tmp/marketing/review-v2."+ext;
+    await file.saveAs(output);
+    return output;
+  };
+  assert.match(await readFile(await downloadReview("Tải phụ đề SRT","srt"),"utf8"),/Phụ đề minh họa/);
+  const webm=await downloadReview("Tải video WebM","webm");
+  const probe=JSON.parse(execFileSync("ffprobe",["-v","error","-count_frames","-show_streams","-of","json",webm],{encoding:"utf8"}));
+  assert.ok(probe.streams.some(s=>s.codec_name==="vp8" && s.width===1280 && Number(s.nb_read_frames)>20));
+  assert.ok(probe.streams.some(s=>s.codec_name==="opus" && Number(s.nb_read_frames)>20));
+  report.checks.push("SRT import, manual verification and download, playable local VP8/Opus WebM without a render job");
   const v1 = await page.getByLabel("Lịch sử timeline").locator("option").filter({ hasText: /^v1 ·/ }).getAttribute("value");
   await page.getByLabel("Lịch sử timeline").selectOption(v1);
   await page.getByText(/Đang xem lịch sử v1/).waitFor();

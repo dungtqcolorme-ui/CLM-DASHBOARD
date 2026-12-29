@@ -1,6 +1,7 @@
 "use client";
 
 import type { TimelineCaption, TimelineClip, TimelineOverlay, VideoSource, VideoTimeline } from "@/lib/marketing/video-types";
+import { ImportSubtitles } from "./review-tools";
 import { Field } from "../components";
 import { clipEnd, clipSpan, rounded, splitCaptions, splitClip, swapClips } from "./timeline-model";
 
@@ -81,7 +82,8 @@ export function CaptionControls({ timeline, clip, edit, writable }: {
     edit({ ...timeline, captions: timeline.captions.map((entry) => entry.id === caption.id ? { ...entry, ...values } : entry) });
   }
   return <section>
-    <h4>Phụ đề thủ công</h4>
+    <h4>Phụ đề</h4>
+    {writable && clip && !clip.locked && <ImportSubtitles key={clip.id} clip={clip} timeline={timeline} edit={edit} />}
     {writable && <button type="button" disabled={!clip || timeline.captions.length >= 200} onClick={() => {
       if (!clip) return;
       edit({ ...timeline, captions: [...timeline.captions, {
