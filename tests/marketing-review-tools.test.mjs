@@ -17,7 +17,7 @@ test("SRT trims to the selected source interval, shifts to timeline and requires
   assert.throws(()=>importSrt(srt,{...clip,locked:true},[]),/khóa/);
   assert.throws(()=>importSrt(srt.replace("03,000","63,000"),clip,[]),/thời gian/);
 });
-test("review download rejects changed sources, stale timelines and unsupported effects",()=>{
+test("review download rejects changed sources, stale timelines and excessive simultaneous decoders",()=>{
   const source={id:"a",kind:"video",version:1,reported_sha256:"sha",team_id:"t",status:"ready",rights:"approved",allowed_channels:["facebook"],duration:9};
   const project={id:"p",team_id:"t",version:1,timeline:{clips:[clip],audio:[],captions:[],overlays:[]}};
   const live={projects:[project],sources:[source]};
@@ -27,5 +27,8 @@ test("review download rejects changed sources, stale timelines and unsupported e
   }
   assert.throws(()=>checkReview({...project,version:2},[source],live));
   assert.equal(reviewLimit(project),"");
-  assert.ok(reviewLimit({timeline:{...project.timeline,overlays:[{}]}}));
+  const layers = Array.from({length:5},(_,track)=>({...clip,track,transition:"slide"}));
+  assert.equal(reviewLimit({timeline:{...project.timeline,clips:layers,audio:layers,overlays:[{}]}}),"");
+  assert.ok(reviewLimit({timeline:{...project.timeline,clips:[...layers,clip]}}));
+  assert.equal(reviewLimit({timeline:{...project.timeline,clips:[...layers,{...clip,start:5}]}}),"");
 });

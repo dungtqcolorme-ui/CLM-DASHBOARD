@@ -1,6 +1,6 @@
-import type { VideoProject, VideoSource, VideoWorkspace } from "@/lib/marketing/video-types";
+import type { TimelineClip, TimelineOverlay, VideoProject, VideoSource, VideoWorkspace } from "@/lib/marketing/video-types";
 import { videoPreflight } from "@/lib/marketing/video-domain";
-import { clipEnd } from "./timeline-model";
+import { activeClips, clipEnd, sourceTime } from "./timeline-model";
 import type { VideoAPI } from "./sources";
 
 export function checkReview(project: VideoProject, original: VideoSource[], live: VideoWorkspace) {
@@ -19,11 +19,75 @@ export function checkReview(project: VideoProject, original: VideoSource[], live
 
 export function reviewLimit({ timeline: t }: VideoProject) {
   if (!t.clips.length) return "Hãy thêm video trước khi xuất.";
-  if (t.audio.length || t.overlays.length || t.clips.some(c => c.transition !== "cut" || c.track !== 0))
-    return "WebM hỗ trợ một track video cắt thẳng, không có lớp phủ hoặc track âm thanh riêng.";
-  const clips = [...t.clips].sort((a,b) => a.start - b.start);
-  if (clips.some((c,i) => i && c.start < clipEnd(clips[i-1]))) return "Các clip không được chồng lên nhau.";
+  for (const lane of [t.clips,t.audio]) {
+    if (lane.some(c => activeClips(lane,c.start).length > 5))
+      return "Hỗ trợ tối đa 5 clip hình và 5 clip âm thanh cùng lúc.";
+  }
   return "";
+}
+
+function paintOverlay(ctx: CanvasRenderingContext2D, layer: TimelineOverlay, time: number) {
+  if (time < layer.start || time >= layer.end) return;
+  const entry = Math.min(1,(time-layer.start)/0.3);
+  ctx.save();
+  ctx.translate(layer.x,layer.y);
+  if (layer.animation === "slide") ctx.translate((1-entry)*layer.width/2,0);
+  if (layer.animation === "scale") {
+    ctx.translate(layer.width/2,layer.height/2);
+    ctx.scale(entry,entry);
+    ctx.translate(-layer.width/2,-layer.height/2);
+  }
+  ctx.globalAlpha = layer.opacity * (layer.animation === "fade" ? entry : 1);
+  ctx.fillStyle = layer.fill;
+  if (layer.type === "shape") ctx.fillRect(0,0,layer.width,layer.height);
+  else {
+    ctx.beginPath();
+    ctx.rect(0,0,layer.width,layer.height);
+    ctx.clip();
+    ctx.font = layer.font_size + "px " + getComputedStyle(document.body).fontFamily;
+    ctx.textBaseline = "top";
+    let y = 0;
+    for (const paragraph of layer.text.split(/\r?\n/)) {
+      let line = "";
+      for (const word of paragraph.split(/(\s+)/)) {
+        if (line && ctx.measureText(line+word).width > layer.width) {
+          ctx.fillText(line,0,y);
+          y += layer.font_size*1.3;
+          line = "";
+        }
+        line += word;
+      }
+      ctx.fillText(line,0,y);
+      y += layer.font_size*1.3;
+      if (y >= layer.height) break;
+    }
+  }
+  ctx.restore();
+}
+
+type Layer = { player: HTMLMediaElement; gain: GainNode; node: MediaElementAudioSourceNode };
+
+function release(layer: Layer) {
+  layer.player.pause();
+  layer.node.disconnect();
+  layer.gain.disconnect();
+  layer.player.removeAttribute("src");
+  layer.player.load();
+}
+
+function drawClip(ctx: CanvasRenderingContext2D, player: HTMLVideoElement, clip: TimelineClip, time: number) {
+  const {width,height} = ctx.canvas;
+  const blend = clip.transition_duration ? Math.min(1,(time-clip.start)/clip.transition_duration) : 1;
+  const ratio = (clip.fit === "cover" ? Math.max : Math.min)(width/player.videoWidth,height/player.videoHeight);
+  const w = player.videoWidth*ratio, h = player.videoHeight*ratio;
+  ctx.save();
+  if (clip.transition === "dissolve") ctx.globalAlpha = blend;
+  if (clip.transition === "slide") ctx.translate((1-blend)*width,0);
+  ctx.beginPath();
+  ctx.rect(0,0,width,height);
+  ctx.clip();
+  ctx.drawImage(player,(width-w)*clip.position_x,(height-h)*clip.position_y,w,h);
+  ctx.restore();
 }
 
 export async function recordReview(project: VideoProject, sources: VideoSource[], request: VideoAPI["request"],
@@ -45,14 +109,14 @@ export async function recordReview(project: VideoProject, sources: VideoSource[]
   const stream = canvas.captureStream(25);
   stream.addTrack(output.stream.getAudioTracks()[0]);
   const urls = new Map<string,string>();
-  const player = document.createElement("video");
-  player.playsInline = true;
-  const gain = audio.createGain();
-  audio.createMediaElementSource(player).connect(gain).connect(output);
+  const layers = new Map<string,Layer>();
   const chunks: Blob[] = [];
   let recorder: MediaRecorder | undefined;
-  const clips = [...t.clips].sort((a,b) => a.start - b.start);
-  const wait = (event: string) => new Promise<void>((resolve,reject) => {
+  const all = [...t.clips,...t.audio];
+  const boundaries = [...new Set([0,t.duration,...all.flatMap(c=>[c.start,clipEnd(c)])])]
+    .filter(time=>time<=t.duration).sort((a,b)=>a-b);
+  const wait = (player: HTMLMediaElement,event: string) => new Promise<void>((resolve,reject) => {
+    signal.throwIfAborted();
     const timeout = AbortSignal.any([signal,AbortSignal.timeout(12000)]);
     function finish() {
       player.removeEventListener(event,finish);
@@ -82,47 +146,69 @@ export async function recordReview(project: VideoProject, sources: VideoSource[]
     }
     const rec = recorder = new MediaRecorder(stream,{mimeType:"video/webm;codecs=vp8,opus",videoBitsPerSecond:3000000});
     rec.ondataavailable = e => { if (e.data.size) chunks.push(e.data); };
-    let previous = 0;
-    for (const clip of [...clips,null]) {
+    for (let index=0; index<boundaries.length-1; index++) {
       signal.throwIfAborted();
+      const start = boundaries[index], end = boundaries[index+1];
+      const video = activeClips(t.clips,start);
+      const active = [...video,...activeClips(t.audio,start)];
+      // Exclude decoder setup from the recorded timeline. Reuse continuing layers.
       if (rec.state === "recording") rec.pause();
-      player.pause();
-      if (clip) {
-        const loaded = wait("loadeddata");
-        player.src = urls.get(clip.source_id)!;
-        await loaded;
-        if (player.duration + 0.05 < clip.out_point) throw Error("Tệp nguồn ngắn hơn đoạn đã chọn.");
-        if (clip.in_point > 0) {
-          const seeked = wait("seeked");
-          player.currentTime = clip.in_point;
-          await seeked;
+      for (const [id,layer] of layers) {
+        layer.player.pause();
+        if (!active.some(c=>c.id===id)) {
+          release(layer);
+          layers.delete(id);
         }
       }
-      const end = clip ? clipEnd(clip) : t.duration;
-      if (end <= previous) continue;
+      await Promise.all(active.map(async clip => {
+        let layer = layers.get(clip.id);
+        if (!layer) {
+          const player = document.createElement(video.includes(clip) ? "video" : "audio");
+          if (player instanceof HTMLVideoElement) player.playsInline = true;
+          const node = audio.createMediaElementSource(player), gain = audio.createGain();
+          node.connect(gain).connect(output);
+          layer = {player,gain,node};
+          layers.set(clip.id,layer);
+          const loaded = wait(player,"loadeddata");
+          player.src = urls.get(clip.source_id)!;
+          await loaded;
+          if (player.duration+0.05 < clip.out_point) throw Error("Tệp nguồn ngắn hơn đoạn đã chọn.");
+        }
+        const position = sourceTime(clip,start);
+        if (Math.abs(layer.player.currentTime-position)>0.008) {
+          const seeked = wait(layer.player,"seeked");
+          layer.player.currentTime = position;
+          await seeked;
+        }
+        layer.gain.gain.value = 0;
+      }));
+      signal.throwIfAborted();
+      await Promise.all(active.map(c=>layers.get(c.id)!.player.play()));
       if (rec.state === "inactive") rec.start();
       else rec.resume();
-      let started = false;
       const begin = performance.now();
       while (true) {
         signal.throwIfAborted();
-        if (document.hidden || player.error || rec.state === "inactive") throw Error("Hãy giữ tab video mở khi xuất.");
-        const time = previous + (performance.now()-begin)/1000;
+        if (document.hidden || rec.state === "inactive") throw Error("Hãy giữ tab video mở khi xuất.");
+        const time = start+(performance.now()-begin)/1000;
         if (time >= end) break;
-        ctx.fillStyle = "#000";
+        ctx.fillStyle = "#151721";
         ctx.fillRect(0,0,canvas.width,canvas.height);
-        if (clip && time >= clip.start) {
-          const elapsed = time - clip.start;
-          gain.gain.value = clip.muted ? 0 : clip.volume * Math.min(1,clip.fade_in ? elapsed/clip.fade_in : 1,clip.fade_out ? (end-time)/clip.fade_out : 1);
-          if (!started) { await player.play(); started = true; }
-          const ratio = (clip.fit === "cover" ? Math.max : Math.min)(canvas.width/player.videoWidth,canvas.height/player.videoHeight);
-          const w = player.videoWidth*ratio, h = player.videoHeight*ratio;
-          ctx.drawImage(player,(canvas.width-w)*clip.position_x,(canvas.height-h)*clip.position_y,w,h);
+        for (const clip of active) {
+          const {player,gain} = layers.get(clip.id)!;
+          if (player.error || player.readyState < 2) throw Error("Không thể phát một lớp nguồn.");
+          gain.gain.value = clip.muted ? 0 : clip.volume * Math.min(1,
+            clip.fade_in ? (time-clip.start)/clip.fade_in : 1,
+            clip.fade_out ? (clipEnd(clip)-time)/clip.fade_out : 1);
+          if (player instanceof HTMLVideoElement) drawClip(ctx,player,clip,time);
         }
+        ctx.save();
+        ctx.scale(canvas.width/t.width,canvas.height/t.height);
+        for (const overlay of t.overlays) paintOverlay(ctx,overlay,time);
+        ctx.restore();
         progress("Đang ghi WebM · " + Math.floor(100*time/t.duration) + "%");
-        await new Promise(resolve => setTimeout(resolve, 32));
+        await new Promise(resolve => setTimeout(resolve,Math.min(32,(end-time)*1000)));
       }
-      previous = end;
     }
     await new Promise<void>((resolve,reject) => {
       rec.onstop = () => resolve();
@@ -134,9 +220,7 @@ export async function recordReview(project: VideoProject, sources: VideoSource[]
   } finally {
     if (recorder && recorder.state !== "inactive") recorder.stop();
     stream.getTracks().forEach(track=>track.stop());
-    player.pause();
-    player.removeAttribute("src");
-    player.load();
+    layers.forEach(release);
     urls.forEach(url=>URL.revokeObjectURL(url));
     await audio.close();
   }

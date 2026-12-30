@@ -142,6 +142,40 @@ export async function testVideoReportsWorkflow({ page, db, base, actors, team, c
   await shot(page, "video-timeline-phase5");
   report.checks.push("Phase 5 native playback used private Storage bytes with a source-time seek. Rights, trim, split, caption, lock, version history, draft conflict, variant and render NotConfigured persisted through API and SQL.");
 
+  // Exercise the saved vertical variant with overlapping video, separate audio and timed overlays.
+  const wav = footagePath + ".wav";
+  execFileSync("ffmpeg",["-loglevel","error","-f","lavfi","-i","sine=frequency=880:duration=2","-y",wav]);
+  await page.getByLabel("Tệp nguồn").setInputFiles(wav);
+  await page.getByLabel("Tên nguồn",{exact:true}).fill("Âm kiểm thử");
+  await page.getByLabel("Tác giả nguồn").fill("QA");
+  await page.getByLabel("Xuất xứ nguồn").fill("Tín hiệu kiểm thử cục bộ");
+  await button(page,"Tải nguồn riêng tư").click();
+  await page.getByText("Đã tải nguồn riêng tư.", { exact: true }).waitFor();
+  const sound=(await db.query("select * from marketing_video_sources where title='Âm kiểm thử'")).rows[0];
+  await commandVideo(page,admin,{action:"review_video_source",id:sound.id,expected_version:sound.version,
+    rights:"approved",reason:"Nguồn kiểm thử",allowed_channels:["facebook"],valid_until:"2099-12-01T00:00:00.000Z"});
+  const [first,second]=variant.timeline.clips;
+  const shape={id:crypto.randomUUID(),type:"shape",start:0.4,end:1.6,x:100,y:100,width:400,height:200,
+    text:"",font_size:68,fill:"#ff0000",opacity:1,animation:"fade",locked:false};
+  const layered={...variant.timeline,clips:[first,{...second,track:1,start:0.5,transition:"slide",transition_duration:0.3}],
+    audio:[{...second,id:crypto.randomUUID(),source_id:sound.id,in_point:0,out_point:1,start:2,muted:false,volume:1}],
+    overlays:[shape,{...shape,id:crypto.randomUUID(),type:"text",text:"Kiểm tra",y:440,fill:"#ffffff",animation:"scale"}]};
+  await commandVideo(page,admin,{action:"save_video_project",id:variant.id,expected_version:3,title:"Nhiều lớp",timeline:layered});
+  await openStudio(page);
+  await page.getByLabel("Timeline / biến thể").selectOption(variant.id);
+  await page.getByRole("heading",{name:/Tải bản xem lại · v4/}).waitFor();
+  const output="tmp/marketing/review-layers.webm";
+  const downloaded=page.waitForEvent("download",{timeout:20000});
+  await button(page,"Tải video WebM").click();
+  await (await downloaded).saveAs(output);
+  const pixels=(at,crop)=>execFileSync("ffmpeg",["-loglevel","error","-i",output,"-ss",at,"-vframes","1","-vf","crop="+crop,"-pix_fmt","rgb24","-f","rawvideo","pipe:1"]);
+  const red=pixels("1","16:16:100:100");
+  assert.ok(red[0]>200 && red[1]<50 && red[2]<50,"Red overlay must be visible");
+  assert.ok(pixels("1","280:120:64:280").some(v=>v>210),"Vietnamese text must be visible");
+  assert.ok(pixels("2.4","16:16:100:100")[0]<75,"Overlay must disappear");
+  const pcm=execFileSync("ffmpeg",["-loglevel","error","-i",output,"-ss","2.3","-t","0.3","-ac","1","-f","s16le","pipe:1"]);
+  assert.ok(new Int16Array(pcm.buffer,pcm.byteOffset,pcm.length/2).some(v=>Math.abs(v)>400),"Separate audio must play after video ends");
+  report.checks.push("Portrait WebM has overlapping clips, timed shape, Vietnamese text and independent audio");
   const vietnamDate = (time) => new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Ho_Chi_Minh" }).format(new Date(time));
   const now = Date.now();
   async function build(p, title, start, kind = "weekly") {

@@ -81,7 +81,7 @@ export function ReviewTools({project,sources,api}:{project:VideoProject;sources:
   }
   return <section className="mk-phase-card">
     <h3>Tải bản xem lại · v{project.version}</h3>
-    <p className="mk-muted">{limit || "Giữ tab mở khi ghi WebM theo thời gian thực. Cạnh dài 1280 px, tối đa 256 MiB nguồn. Phụ đề tải riêng dưới dạng SRT."}</p>
+    <p className="mk-muted">{limit || "WebM gồm các lớp video, chữ, hình và âm thanh. Giữ tab mở khi ghi. Cạnh dài 1280 px, tối đa 256 MiB nguồn. Tải phụ đề riêng dưới dạng SRT."}</p>
     <div className="mk-actions">
       <button type="button" disabled={busy||!!limit} onClick={()=>void save("webm")}>Tải video WebM</button>
       {!!project.timeline.captions.length && <button type="button" disabled={busy} onClick={()=>void save("srt")}>Tải phụ đề SRT</button>}
